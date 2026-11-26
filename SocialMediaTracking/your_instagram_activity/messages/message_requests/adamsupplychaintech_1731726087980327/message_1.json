@@ -1,0 +1,29 @@
+{
+  "participants": [
+    {
+      "name": "Adam | Supply Chain & Tech"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Adam | Supply Chain & Tech",
+      "timestamp_ms": 1785411537996,
+      "content": "Tertarik kaa \u00f0\u009f\u0098\u0084",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3952472129555448040"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Adam | Supply Chain & Tech",
+  "is_still_participant": true,
+  "thread_path": "message_requests/adamsupplychaintech_1731726087980327",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Ale"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791028058875,
+      "content": "Bisa sekaliii\u00e2\u009c\u00a8",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ale",
+      "timestamp_ms": 1791025378099,
+      "content": "haloo kak mau bertanya kalau misal status mahasiswa saya masih aktif tapi sudah tidak ada kelas dan sudah sidang akhir apakah bisa apply? terima kasih \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3999614687578828491"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ale",
+  "is_still_participant": true,
+  "thread_path": "inbox/ale_1116100660887824",
+  "magic_words": [
+    
+  ]
+}

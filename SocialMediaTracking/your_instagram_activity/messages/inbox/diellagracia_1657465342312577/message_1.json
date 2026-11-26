@@ -1,0 +1,100 @@
+{
+  "participants": [
+    {
+      "name": "Diella Gracia"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771334661692,
+      "content": "Happy sinciaaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765423659627,
+      "content": "Wahh siap ka diella..\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Diella Gracia",
+      "timestamp_ms": 1765366982752,
+      "content": "Hello, aku gak bs ikutttt. 13-14 ada acara gerejaa\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765366590299,
+      "content": "Kaka dieeell yoga session yuuk pas di makrabb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765350864072,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3784359647802163663"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100779082,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782248243062281929"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100677433,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245663816996431"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100646657,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245468496653199"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100628815,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245325781269011"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100594986,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782244990966698692"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Diella Gracia",
+  "is_still_participant": true,
+  "thread_path": "inbox/diellagracia_1657465342312577",
+  "magic_words": [
+    
+  ]
+}

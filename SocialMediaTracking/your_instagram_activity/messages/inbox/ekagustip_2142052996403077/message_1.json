@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Eka Gusti P"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794984008250,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794984007660,
+      "content": "Hi, Kak! Dengan Minjur disini\u00e2\u0098\u00ba\u00ef\u00b8\u008f. Kalau Kakak ingin cerita lebih lanjut atau sedang mencari ruang untuk jeda, memahami apa yang sedang dirasakan, boleh banget ngobrol dengan Minjur  melalui WhatsApp kami yaa.\n\nKakak bisa langsung hubungi Minjur di 0823-2121-8313. We'll be happy to listen! \u00f0\u009f\u0099\u008c\u00e2\u0098\u00ba\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Eka Gusti P",
+      "timestamp_ms": 1794983362933,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794983359351,
+      "content": "Eka Gusti P replied to an ad. View ad(https://www.instagram.com/p/De1p-7Bgbm3/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Eka Gusti P",
+  "is_still_participant": true,
+  "thread_path": "inbox/ekagustip_2142052996403077",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Sri Mutia Tjahjani"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sri Mutia Tjahjani",
+      "timestamp_ms": 1773031201860,
+      "content": "Terima kasih KK Kia",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773030656081,
+      "content": "Waaa\u00f0\u009f\u00a5\u00b0 happy birthdaay Gitaa\u00f0\u009f\u00a4\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sri Mutia Tjahjani",
+  "is_still_participant": true,
+  "thread_path": "inbox/srimutiatjahjani_1740429510683386",
+  "magic_words": [
+    
+  ]
+}

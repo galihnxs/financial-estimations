@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Velicia Elliora"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788708607478,
+      "content": "Velicia Elliora replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Velicia Elliora",
+      "timestamp_ms": 1788708606786,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Velicia Elliora",
+  "is_still_participant": true,
+  "thread_path": "inbox/veliciaelliora_1104799055312385",
+  "magic_words": [
+    
+  ]
+}

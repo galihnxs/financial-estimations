@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "dhiyaa.fa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "dhiyaa.fa",
+      "timestamp_ms": 1770106972105,
+      "content": "okayy thank youu min\u00f0\u009f\u0092\u0095",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770085652615,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770085652345,
+      "content": "0812-8184-5723",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770085627858,
+      "content": "Untuk kolaborasi bisa konek ke ka Kia yaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770085614785,
+      "content": "Hallo ka Dhiya, terimakasih sudah mengunjungi TemanJourney",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dhiyaa.fa",
+      "timestamp_ms": 1770014228277,
+      "content": "Halo tim @temanjourney_id,\n\nPerkenalkan saya Dhiya dari tim Event & Community Dibimbing, platform pembelajaran dan persiapan karir digital untuk anak muda. Saat ini Dibimbing tertarik mengajak kolaborasi bersama tim @temanjourney_id dalam bentuk kolaborasi event terkait pengembangan karir. \n\nKira-kira adakah nomor yang bisa dihubungi agar kami dapat membahas hal ini lebih lanjut?\n\nTerima kasih sebelumnya\u00e2\u0098\u00ba\u00ef\u00b8\u008f\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "dhiyaa.fa",
+  "is_still_participant": true,
+  "thread_path": "inbox/dhiyaafa_17933885265160355",
+  "magic_words": [
+    
+  ]
+}

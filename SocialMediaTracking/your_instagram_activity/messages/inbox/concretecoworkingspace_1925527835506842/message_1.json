@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "Concrete Co-Working Space"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771038158002,
+      "content": "Terima kasih kembalii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Concrete Co-Working Space",
+      "timestamp_ms": 1771036475519,
+      "content": "Thank you kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770984614107,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770984613757,
+      "content": "Boleeeh yaa, ke Riskia 081281845723",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Concrete Co-Working Space",
+      "timestamp_ms": 1770781717560,
+      "content": "Halo Teman Joutney\u00f0\u009f\u0091\u008b\nPerkenalkan, aku Riri dari Concrete (coworking & office space di West Jakarta).\n\nAku tertarik dengan konsep bisnis Kakak, dan ingin menawarkan kemungkinan kerja sama penggunaan private office di tempat kami.\nKami terbuka untuk skema sewa maupun revenue sharing, dengan catatan ada financial projection agar bisa kami sesuaikan dengan value ruang office kami.\n\nKalau Kakak berkenan, boleh aku lanjutkan infonya via email / WhatsApp ya?\nTerima kasih sebelumnya \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Concrete Co-Working Space",
+  "is_still_participant": true,
+  "thread_path": "inbox/concretecoworkingspace_1925527835506842",
+  "magic_words": [
+    
+  ]
+}

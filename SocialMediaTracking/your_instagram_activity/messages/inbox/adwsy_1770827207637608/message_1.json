@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "ADWSY"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1768624901725,
+      "content": "Halooo, boleh kak  Dipersilahkan apabila ada yang ingin ditanyakan ya kak\u00e2\u0098\u00ba\u00ef\u00b8\u008f\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "ADWSY",
+      "timestamp_ms": 1768564050398,
+      "content": "Halo Admin, saya mau tanya\u00c2\u00b2 soal Career Compas. Apakah bisa melalui DM?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "ADWSY",
+  "is_still_participant": true,
+  "thread_path": "inbox/adwsy_1770827207637608",
+  "magic_words": [
+    
+  ]
+}

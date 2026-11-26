@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "oysi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788713977951,
+      "content": "oysi replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "oysi",
+      "timestamp_ms": 1788713975681,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "oysi",
+  "is_still_participant": true,
+  "thread_path": "inbox/oysi_1109626805068915",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "phatalina"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773760533874,
+      "content": "bit.ly/CareerReadingPsikolog",
+      "share": {
+        "link": "http://bit.ly/CareerReadingPsikolog",
+        "share_text": "bit.ly/CareerReadingPsikolog"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773760529710,
+      "content": "Haloo kak, untuk Bundling asesmen + sesi konseling bersama Psikolog untuk harganya bisa di cek di link berikut yaa \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "phatalina",
+      "timestamp_ms": 1773655565396,
+      "content": "Berapa harganya ?",
+      "share": {
+        "link": "https://www.instagram.com/p/DVmUCuyACc1/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "phatalina",
+  "is_still_participant": true,
+  "thread_path": "inbox/phatalina_1905144977554746",
+  "magic_words": [
+    
+  ]
+}

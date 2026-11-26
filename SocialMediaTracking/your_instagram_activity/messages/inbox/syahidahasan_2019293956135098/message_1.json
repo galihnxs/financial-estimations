@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Syahida Hasan"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Syahida Hasan",
+      "timestamp_ms": 1778230353227,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778165248431,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3891854566715750665"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Syahida Hasan",
+      "timestamp_ms": 1778156173123,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Syahida Hasan",
+  "is_still_participant": true,
+  "thread_path": "inbox/syahidahasan_2019293956135098",
+  "magic_words": [
+    
+  ]
+}

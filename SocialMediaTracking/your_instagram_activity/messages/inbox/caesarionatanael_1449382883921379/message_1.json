@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "caesario natanael"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791028412370,
+      "content": "Kalau di bulan oktober paling di tgl 7 dan 21 Oktober Kakk, kamu kosong?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791028042998,
+      "content": "Biasanya hari Rabu yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "caesario natanael",
+      "timestamp_ms": 1791017421202,
+      "content": "i see, itu wajib ya kak dan untuk harinya bebas kah?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791015367118,
+      "content": "Secara umum WFH yaa, hanya saja akan ada 1 x seminggu - 1 x per dua minggu ke kantor + lunch ditanggung yaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "caesario natanael",
+      "timestamp_ms": 1791012958036,
+      "content": "halo kak apakah internnya bisa wfh?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "caesario natanael",
+  "is_still_participant": true,
+  "thread_path": "inbox/caesarionatanael_1449382883921379",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "SMAN 3 Jakarta (Teladan)"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790908140497,
+      "content": "Layanan kami mencakup:\n\u00e2\u0080\u00a2\u00e2\u0081\u00a0  \u00e2\u0081\u00a0Edukasi & Workshop: termasuk Gadget Addiction Prevention, Parent-Child Connection, dan Puberty Ready / Sexual Education\n\u00e2\u0080\u00a2\u00e2\u0081\u00a0  \u00e2\u0081\u00a0\u00e2\u0081\u00a0Asesmen Psikologi : Pemetaan potensi, minat bakat, serta kesiapan belajar siswa menuju jenjang yang lebih tinggi, atau penjurusan perkuliahan.\n\u00e2\u0080\u00a2\u00e2\u0081\u00a0 \u00e2\u0081\u00a0Konseling & Pendampingan\n\nUntuk lebih lanjut, apakah kami dapat set jadwal zoom bersama \natau dapat mengunjungi sekolah Bapak/Ibu?\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0098\u008a\u00e2\u009c\u00a8 Terima kasih.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790908133453,
+      "files": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/sman3jakartateladan_3117415718462949/files/1418613717049179.pdf",
+          "creation_timestamp": 1790908131
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790908123071,
+      "content": "[Kerja Sama Profit Sharing Teman Sekolah]\n\nPerkenalkan, kami dari Teman Journey, sebuah biro psikologi di Jakarta Selatan yang didirikan oleh para alumni Fakultas Psikologi Universitas Indonesia. Kami berfokus pada layanan kesehatan mental dan pengembangan potensi anak, remaja, serta lingkungan sekolah.\n\nIzin kami ingin menyampaikan proposal Dukungan Psikologis untuk Sekolah sekaligus mengajak SMAN 3 Jakarta untuk berkolaborasi sebagai mitra Teman Sekolah, dimana sekolah akan mendapatkan dampak dan benefit sebagai Teman Sekolah kami. Kami sendiri telah mengirimkan proposal melalui email sekolah Bapak/Ibu.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "SMAN 3 Jakarta (Teladan)",
+  "is_still_participant": true,
+  "thread_path": "inbox/sman3jakartateladan_3117415718462949",
+  "magic_words": [
+    
+  ]
+}

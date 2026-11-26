@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Amalia Putri | Public Speaker | Youth Development"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amalia Putri | Public Speaker | Youth Development",
+      "timestamp_ms": 1786490032504,
+      "share": {
+        "link": "https://www.instagram.com/stories/poetriamalia_/3961687901125919927"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amalia Putri | Public Speaker | Youth Development",
+  "is_still_participant": true,
+  "thread_path": "inbox/amaliaputripublicspeakeryouthdevelopment_2880414045670927",
+  "magic_words": [
+    
+  ]
+}

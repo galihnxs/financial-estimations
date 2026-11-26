@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "\u00d8\u00a7\u00d9\u008e\u00d9\u008a\u00d9\u008a \u00e2\u0099\u00a1 \u00ef\u00b8\u008e"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d8\u00a7\u00d9\u008e\u00d9\u008a\u00d9\u008a \u00e2\u0099\u00a1 \u00ef\u00b8\u008e",
+      "timestamp_ms": 1787743558534,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u0080\u008e\u00d8\u00a7\u00d9\u008e\u00d9\u008a\u00d9\u008a \u00e2\u0099\u00a1 \u00ef\u00b8\u008e\u00e2\u0080\u008e",
+  "is_still_participant": true,
+  "thread_path": "message_requests/aayy_28209492832019991",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Dista Maria Zefanya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775648889480,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DW3ptOIkq6V/?carousel_share_child_media_id=3870745832207855253_64868760354",
+        "share_text": "Our teman, Dista tell her story about Sabbatical journey.\n\nSabbatical is may not for everyone, \nbut the experience is exceptional.\n\nWhat about you?\nWhat is your story?\n\n#resign #sabbatical #temanjourney #burnout #meaningfuljourneys",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775647168372,
+      "content": "Anda mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dista Maria Zefanya",
+  "is_still_participant": true,
+  "thread_path": "inbox/distamariazefanya_2027207885342108",
+  "magic_words": [
+    
+  ]
+}

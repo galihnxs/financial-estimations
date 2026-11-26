@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "Rangga"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779843815700,
+      "content": "Mas aranggaa minal aidin\u00e2\u0080\u00a6",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777979906551,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3890299722376867231"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777979803614,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3890298870161368113"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rangga",
+      "timestamp_ms": 1777508466581,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rangga",
+  "is_still_participant": true,
+  "thread_path": "inbox/rangga_2017036669691326",
+  "magic_words": [
+    
+  ]
+}

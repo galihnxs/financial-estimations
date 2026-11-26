@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Wijayadi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788934194932,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b Khusus September 2026, ada special price \u00f0\u009f\u008e\u0089 Rp750.000/peserta. Promonya berlaku selama bulan September dan kuotanya terbatas untuk 6 orang aja yaa.\n\nKalau kakak lagi ingin lebih tahu potensi dan arah karier yang cocok, boleh banget ikutan \u00f0\u009f\u0098\u008a Kalau tertarik, langsung isi formnya di sini ya: bit.ly/CareerMaxxing2026",
+      "share": {
+        "link": "http://bit.ly/CareerMaxxing2026",
+        "share_text": "Halo kak \u00f0\u009f\u0091\u008b Khusus September 2026, ada special price \u00f0\u009f\u008e\u0089 Rp750.000/peserta. Promonya berlaku selama bulan September dan kuotanya terbatas untuk 6 orang aja yaa.\n\nKalau kakak lagi ingin lebih tahu potensi dan arah karier yang cocok, boleh banget ikutan \u00f0\u009f\u0098\u008a Kalau tertarik, langsung isi formnya di sini ya: bit.ly/CareerMaxxing2026"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788933361955,
+      "content": "Wijayadi replied to an ad. View ad(https://www.instagram.com/p/DdBuFBMAK5T/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Wijayadi",
+      "timestamp_ms": 1788933361559,
+      "content": "Berapa biayanya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Wijayadi",
+  "is_still_participant": true,
+  "thread_path": "inbox/wijayadi_4101630203304373",
+  "magic_words": [
+    
+  ]
+}

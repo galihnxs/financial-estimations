@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "Cat Family (Mom and Kitten)"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Cat Family (Mom and Kitten)",
+      "timestamp_ms": 1773654443327,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cat Family (Mom and Kitten)",
+      "timestamp_ms": 1773654442068,
+      "content": "Baik, terimak kasih untuk infotmasinya kak \u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773652472861,
+      "content": "Selamat pagi kak, terima kasih sudah menghubungi Teman Journey \u00f0\u009f\u0098\u008a\n\nUntuk menjadi Associate Psychologist, kakak bisa mengirimkan CV/ portofolio ke email kami di [temanjourney2023@gmail.com] Jika ada kebutuhan, kami akan menghubungi kakak kembali ya. Terima kasih \u00f0\u009f\u0099\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Cat Family (Mom and Kitten)"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cat Family (Mom and Kitten)",
+      "timestamp_ms": 1773625684863,
+      "content": "Selamat pagi kak, \nMohon maaf mengganggu waktunya\n\nSaya izin bertanya jika ingin menjadi associate psychologist untuk Psikolog Umum bagaimana ya caranya? \n\nMohon informasinya kak dan terima kasih \u00f0\u009f\u0099\u008f\u00e2\u0098\u00ba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cat Family (Mom and Kitten)",
+  "is_still_participant": true,
+  "thread_path": "inbox/catfamilymomandkitten_18076530209573621",
+  "magic_words": [
+    
+  ]
+}

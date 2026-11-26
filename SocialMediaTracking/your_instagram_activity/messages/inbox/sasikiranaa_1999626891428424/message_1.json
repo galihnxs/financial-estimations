@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "sasikiranaa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "sasikiranaa",
+      "timestamp_ms": 1777980138780,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sasikiranaa",
+      "timestamp_ms": 1777980118324,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777979805043,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "sasikiranaa"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3890298870161368113"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sasikiranaa",
+  "is_still_participant": true,
+  "thread_path": "inbox/sasikiranaa_1999626891428424",
+  "magic_words": [
+    
+  ]
+}

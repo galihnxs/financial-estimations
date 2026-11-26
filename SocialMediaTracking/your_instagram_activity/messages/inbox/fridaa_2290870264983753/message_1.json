@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "fridaa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460096536,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785422659108,
+      "content": "fridaa replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fridaa",
+      "timestamp_ms": 1785422657537,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fridaa",
+  "is_still_participant": true,
+  "thread_path": "inbox/fridaa_2290870264983753",
+  "magic_words": [
+    
+  ]
+}

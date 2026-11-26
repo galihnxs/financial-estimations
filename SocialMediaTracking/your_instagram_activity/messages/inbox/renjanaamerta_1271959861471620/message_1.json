@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "name": "Renjana Amerta"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Renjana Amerta",
+      "timestamp_ms": 1782006702100,
+      "content": "Kak\nIni bedanya gimana antara keduanya?",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3923619617336121125"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Renjana Amerta",
+  "is_still_participant": true,
+  "thread_path": "inbox/renjanaamerta_1271959861471620",
+  "magic_words": [
+    
+  ]
+}

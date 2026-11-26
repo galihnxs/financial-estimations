@@ -1,0 +1,57 @@
+{
+  "participants": [
+    {
+      "name": "linn\u00e2\u0080\u00a2"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789695271970,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3988575281766102432"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "linn\u00e2\u0080\u00a2",
+      "timestamp_ms": 1789665211005,
+      "share": {
+        "link": "https://www.instagram.com/stories/diniiiiyaaaa/3988322915049521216"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "linn\u00e2\u0080\u00a2",
+      "timestamp_ms": 1788698516626,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788698501561,
+      "content": "linn\u00e2\u0080\u00a2 replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "linn\u00e2\u0080\u00a2",
+      "timestamp_ms": 1788698500830,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "linn\u00e2\u0080\u00a2",
+  "is_still_participant": true,
+  "thread_path": "inbox/linn_1991200948262814",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "agisanastasya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788841618008,
+      "content": "Haloo, tentu \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati membantu. Kakak sedang mencari informasi terkait layanan konseling psikolog, seperti pilihan sesi, biaya, atau cara booking?\n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788841419322,
+      "content": "agisanastasya replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "agisanastasya",
+      "timestamp_ms": 1788841418790,
+      "content": "Bagaimana saya bisa mendapatkan bantuan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "agisanastasya",
+  "is_still_participant": true,
+  "thread_path": "inbox/agisanastasya_26801799599518186",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "participants": [
+    {
+      "name": "iceberg1443"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773064290946,
+      "content": "Berikut yaah contoh nyaa\n\nhttps://www.coreitera.com/packages/pkg-career-compass-complete/sample-report",
+      "share": {
+        "link": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report",
+        "share_text": "Berikut yaah contoh nyaa\n\nhttps://www.coreitera.com/packages/pkg-career-compass-complete/sample-report"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "iceberg1443",
+      "timestamp_ms": 1773062675225,
+      "content": "ya mau",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772767724449,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "iceberg1443",
+  "is_still_participant": true,
+  "thread_path": "inbox/iceberg1443_17937895968160355",
+  "magic_words": [
+    
+  ]
+}

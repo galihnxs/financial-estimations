@@ -1,0 +1,30 @@
+{
+  "participants": [
+    {
+      "name": "Pengguna Instagram"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Pengguna Instagram",
+      "timestamp_ms": 1778214434992,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pengguna Instagram",
+      "timestamp_ms": 1778172809640,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pengguna Instagram",
+  "is_still_participant": true,
+  "thread_path": "inbox/penggunainstagram_17947371522160355",
+  "magic_words": [
+    
+  ]
+}

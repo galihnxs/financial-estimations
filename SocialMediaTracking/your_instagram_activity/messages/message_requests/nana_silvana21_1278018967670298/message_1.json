@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "nana_silvana21"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "nana_silvana21",
+      "timestamp_ms": 1787534007204,
+      "content": "Halo ...\nmaaf menggangu waktunya \n\nSelamat pagi Bapak / Ibu,  saya izin bertanya. Apakah saat ini ada informasi mengenai lowongan pekerjaan yang sedang tersedia? Jika ada, boleh saya minta informasinya terkait posisi dan persyaratannya? Terima kasih sebelumnya, Bapak/ Ibu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nana_silvana21",
+  "is_still_participant": true,
+  "thread_path": "message_requests/nana_silvana21_1278018967670298",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,55 @@
+{
+  "participants": [
+    {
+      "name": "Anjani Mutter"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769760277704,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3821348568763078565"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Anjani Mutter",
+      "timestamp_ms": 1769702378729,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Anjani Mutter",
+      "timestamp_ms": 1769702360921,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769690492954,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Anjani Mutter"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3820763039185109476"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Anjani Mutter",
+  "is_still_participant": true,
+  "thread_path": "inbox/anjanimutter_1935947201139812",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Widyadhana"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Widyadhana",
+      "timestamp_ms": 1791262776764,
+      "content": "Iya kak terima kasih kembalii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791262576560,
+      "content": "Halo kaaak terima kasih yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Widyadhana",
+      "timestamp_ms": 1791128190072,
+      "content": "Halo Tim Teman Journey,\n  \n\u00e2\u0080\u008bPerkenalkan, nama saya Argya Wahyu Widyadhana. Sebelumnya mohon maaf karena mengirim pesan selarut ini, karena poster intern application Tim Teman Journey baru lewat di saya. Saya ingin membagikan salah satu konten tulisan saya tentang krisis hidup sebagai salah satu ketentuan dari intern apllication yang diberikan.\n\nSelain itu, saya juga ingin mengonfirmasikan bahwa saya telah mengirimkan email lamaran untuk posisi Creative Intern. \u00e2\u0080\u008bEmail dikirimkan dari alamat: argyawidyadhana@gmail.com\n\n\u00e2\u0080\u008bMohon untuk dapat diperiksa. Terima kasih atas perhatian dan kesempatannya\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Widyadhana",
+      "timestamp_ms": 1791128092504,
+      "content": "Widyadhana mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DI1Gm0cyiEw/?carousel_share_child_media_id=3617826917220717986_73332362803",
+        "share_text": "",
+        "original_content_owner": "terbitbersemi"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Widyadhana",
+  "is_still_participant": true,
+  "thread_path": "inbox/widyadhana_2152696012312070",
+  "magic_words": [
+    
+  ]
+}

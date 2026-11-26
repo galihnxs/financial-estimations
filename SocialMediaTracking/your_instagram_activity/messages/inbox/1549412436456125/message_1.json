@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "\u00e2\u009d\u00a4\u00f0\u009f\u0092\u009b\u00f0\u009f\u0092\u009a"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00e2\u009d\u00a4\u00f0\u009f\u0092\u009b\u00f0\u009f\u0092\u009a",
+      "timestamp_ms": 1788701452150,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00e2\u009d\u00a4\u00f0\u009f\u0092\u009b\u00f0\u009f\u0092\u009a",
+      "timestamp_ms": 1788701449079,
+      "content": "\u00e2\u009d\u00a4\u00f0\u009f\u0092\u009b\u00f0\u009f\u0092\u009a mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc7t15hAZPn/?id=3979976311694267367_64868760354",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u009d\u00a4\u00f0\u009f\u0092\u009b\u00f0\u009f\u0092\u009a",
+  "is_still_participant": true,
+  "thread_path": "inbox/1549412436456125",
+  "magic_words": [
+    
+  ]
+}

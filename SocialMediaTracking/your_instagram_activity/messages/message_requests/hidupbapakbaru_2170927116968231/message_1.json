@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Hidup Bapak Baru"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hidup Bapak Baru",
+      "timestamp_ms": 1792150681741,
+      "content": "Hidup mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hidup Bapak Baru",
+  "is_still_participant": true,
+  "thread_path": "message_requests/hidupbapakbaru_2170927116968231",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

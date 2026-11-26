@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "ana"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789973852317,
+      "content": "Halo, Kak Ana! Minjur izin menyapa lagi, yaa.\n\nKemarin Kakak sempat tanya pricelist Teman Journey. Kalau masih ingin tahu lebih lanjut, atau ingin cerita sedikit tentang kebutuhannya, Minjur dengan senang hati bantu jelaskan, yaa.\n\nKakak lebih nyaman lanjut ngobrol di DM sini atau lewat WhatsApp, nih?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789870389858,
+      "content": "Halo kak, boleh banget \u00f0\u009f\u0098\u008a Minjur bantu info lebih detail yaa. Boleh share nomor WhatsApp yang bisa dihubungi, kak? Nanti Minjur bantu lanjutkan via WhatsApp ya \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "ana",
+      "timestamp_ms": 1789866819881,
+      "content": "hall9 kak, boleh info pricelist?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "ana",
+  "is_still_participant": true,
+  "thread_path": "inbox/ana_4551946371708552",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Grhaoffice | BMS Office Blok M"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Grhaoffice | BMS Office Blok M",
+      "timestamp_ms": 1783748443127,
+      "content": "Hi, ada yang bisa kami bantu?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1783748442372,
+      "content": "You opened this chat through an ad. View ad(https://www.instagram.com/p/DUFDB8kjOsN/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Grhaoffice | BMS Office Blok M",
+      "timestamp_ms": 1771321267605,
+      "content": "Halo kak. Boleh. Sebelumnya dengan kakak siapa ya?\nDari pribadi atau perusahaan mana kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771253798970,
+      "content": "Boleh minta info special price Virtual Officenya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Grhaoffice | BMS Office Blok M",
+  "is_still_participant": true,
+  "thread_path": "inbox/grhaofficebmsofficeblokm_17936761329157193",
+  "magic_words": [
+    
+  ]
+}

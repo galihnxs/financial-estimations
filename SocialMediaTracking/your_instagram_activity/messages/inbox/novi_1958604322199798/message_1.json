@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Novi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1774347179317,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3859826276115320067"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Novi",
+  "is_still_participant": true,
+  "thread_path": "inbox/novi_1958604322199798",
+  "magic_words": [
+    
+  ]
+}

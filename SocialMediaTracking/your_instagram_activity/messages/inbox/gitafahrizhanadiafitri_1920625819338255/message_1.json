@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Gita Fahrizha Nadia Fitri"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765353048685,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3784377963665095537"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gita Fahrizha Nadia Fitri",
+  "is_still_participant": true,
+  "thread_path": "inbox/gitafahrizhanadiafitri_1920625819338255",
+  "magic_words": [
+    
+  ]
+}

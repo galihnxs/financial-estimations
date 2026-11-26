@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Arif Habibi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1782086445485,
+      "content": "Bisa memilih sendiri kakk\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Arif Habibi",
+      "timestamp_ms": 1780732154724,
+      "content": "Hai kak, selamat siang. Kebetulan saya adalah mentee telering, dan tertarik dengan informasi mengenai konseling yang bekerjasama antara telering dan teman journey. Mau tanya dong kak, jadwal konselingnya apakah kita bisa memilih ya? Takutnya bentrok dengan jam kerja kantor kak \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Arif Habibi",
+  "is_still_participant": true,
+  "thread_path": "inbox/arifhabibi_4312861942360248",
+  "magic_words": [
+    
+  ]
+}

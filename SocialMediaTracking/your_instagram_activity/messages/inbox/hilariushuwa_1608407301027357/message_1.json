@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Hilarius Huwa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hilarius Huwa",
+      "timestamp_ms": 1792076403474,
+      "content": "Sama2 Kak..\nTerima kasih \u00f0\u009f\u0098\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1792073087933,
+      "content": "Waah baikk terima kasih Kak Markus\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00e2\u009c\u00a8",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hilarius Huwa",
+      "timestamp_ms": 1792072883167,
+      "content": "Halo Kak,\nSalam kenal,\nSaya Markus dari Omah Joglo Gendis\n\nKalau berkenan create event untuk Teman Journey di daerah Sawangan dan sekitarnya, \nboleh venue kami jadi opsi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hilarius Huwa",
+  "is_still_participant": true,
+  "thread_path": "inbox/hilariushuwa_1608407301027357",
+  "magic_words": [
+    
+  ]
+}

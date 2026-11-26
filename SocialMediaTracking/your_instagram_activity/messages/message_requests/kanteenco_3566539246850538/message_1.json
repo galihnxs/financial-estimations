@@ -1,0 +1,91 @@
+{
+  "participants": [
+    {
+      "name": "KANTEEN & CO."
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793526923615,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793526682758,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793456381242,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793444085351,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793444079269,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793432625860,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793432622054,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793432615396,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793424930534,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793424926983,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793424916090,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "KANTEEN & CO.",
+      "timestamp_ms": 1793361907260,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "KANTEEN & CO.",
+  "is_still_participant": true,
+  "thread_path": "message_requests/kanteenco_3566539246850538",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "h a n \u00f0\u009f\u008d\u0089"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775105679054,
+      "content": "Untuk saat ini belum ada kaak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "h a n \u00f0\u009f\u008d\u0089",
+      "timestamp_ms": 1775104757728,
+      "content": "Halo kak, izin tanya kalau volunteer batch 2 itu sistemnya paid dan ada fee nya kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "h a n \u00f0\u009f\u008d\u0089",
+  "is_still_participant": true,
+  "thread_path": "inbox/han_1970052401055503",
+  "magic_words": [
+    
+  ]
+}

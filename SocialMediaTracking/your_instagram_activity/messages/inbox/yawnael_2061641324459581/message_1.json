@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "yawnael"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788714720501,
+      "content": "yawnael replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788714720189,
+      "content": "yawnael replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yawnael",
+      "timestamp_ms": 1788714719733,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yawnael",
+      "timestamp_ms": 1788714719253,
+      "content": "yawnael mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc7t15hAZPn/?id=3979976311694267367_64868760354",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yawnael",
+  "is_still_participant": true,
+  "thread_path": "inbox/yawnael_2061641324459581",
+  "magic_words": [
+    
+  ]
+}

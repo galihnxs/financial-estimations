@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Rijal Aridho"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Rijal Aridho",
+      "timestamp_ms": 1785461168006,
+      "content": "Pagi kak, saya domisili Kalideres Jakarta Barat, dan tertarik menjadi volunteer di tanggal 13 Agustus kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460697183,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rijal Aridho",
+      "timestamp_ms": 1785455620763,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rijal Aridho",
+      "timestamp_ms": 1785455620122,
+      "content": "Rijal mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DbaBKsYAMN8/?id=3952476755859653500_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rijal Aridho",
+  "is_still_participant": true,
+  "thread_path": "inbox/rijalaridho_1759303355200875",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "participants": [
+    {
+      "name": "Amalia Jiandra Tiasari"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amalia Jiandra Tiasari",
+      "timestamp_ms": 1770093407304,
+      "content": "Emberrrree",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770087524345,
+      "content": "Ini endeusss",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Jiandra Tiasari",
+      "timestamp_ms": 1769690588028,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769690283182,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3820761339703518217"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amalia Jiandra Tiasari",
+  "is_still_participant": true,
+  "thread_path": "inbox/amaliajiandratiasari_1566511958068634",
+  "magic_words": [
+    
+  ]
+}

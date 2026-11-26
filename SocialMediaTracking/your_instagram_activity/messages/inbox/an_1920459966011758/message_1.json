@@ -1,0 +1,59 @@
+{
+  "participants": [
+    {
+      "name": "an"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773112919333,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773112918910,
+      "content": "Untuk detail pricelist bisa hubungi nomor berikut ya kak\u00f0\u009f\u0099\u008c, 0812-3523-0008",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "an",
+      "timestamp_ms": 1772971282233,
+      "content": "boleh kirim harganya ka?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772919691335,
+      "content": "Halo kak, betul ya\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00e2\u0098\u00ba\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "an",
+      "timestamp_ms": 1772859481427,
+      "content": "ini konsul psikolog bener?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "an",
+      "timestamp_ms": 1772859469797,
+      "content": "hallo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "an",
+  "is_still_participant": true,
+  "thread_path": "inbox/an_1920459966011758",
+  "magic_words": [
+    
+  ]
+}

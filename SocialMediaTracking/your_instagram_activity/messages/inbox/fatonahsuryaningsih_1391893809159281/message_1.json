@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Fatonah Suryaningsih"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788484247726,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788484246975,
+      "content": "Haloo Kak Fafaa,\n\nterima kasih yaah atas undangan kerjamasama nyaa\u00f0\u009f\u0098\u008d\n\nUntuk lebih lanjut, dapat berkontak dengan Desya Mazaya marketing kami yaah di +62 813-3838-3235",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fatonah Suryaningsih",
+      "timestamp_ms": 1788443520826,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b\nPerkenalkan aku Fafa dari Melanox Indonesia\u00e2\u009c\u00a8\n\nKami sangat tertarik untuk berkolaborasi bersama. Apakah ada nomer WhatsApp yang bisa dihubungi agar aku bisa jelaskan detail kerjasamanya. Thank you & ditunggu kabar baiknya \u00f0\u009f\u008c\u00b7\n\nhttps://www.instagram.com/melanoxidn/\n\nThank you! \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "https://www.instagram.com/_u/melanoxidn",
+        "profile_share_username": "melanoxidn",
+        "profile_share_name": "MELANOX"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fatonah Suryaningsih",
+  "is_still_participant": true,
+  "thread_path": "inbox/fatonahsuryaningsih_1391893809159281",
+  "magic_words": [
+    
+  ]
+}

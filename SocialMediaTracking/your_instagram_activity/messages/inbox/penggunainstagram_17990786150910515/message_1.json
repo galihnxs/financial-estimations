@@ -1,0 +1,42 @@
+{
+  "participants": [
+    {
+      "name": "Pengguna Instagram"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766121929701,
+      "content": "cobaa daftar dulu yaah\u00f0\u009f\u0098\u008a mana tau kita ada event di bandungg",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pengguna Instagram",
+      "timestamp_ms": 1765547099690,
+      "content": "Ka kalo domisili bandung apakah bisa?",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3785753106689740026"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765153088758,
+      "content": "Semangat kak\u00e2\u009c\u00a8",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pengguna Instagram",
+  "is_still_participant": true,
+  "thread_path": "inbox/penggunainstagram_17990786150910515",
+  "magic_words": [
+    
+  ]
+}

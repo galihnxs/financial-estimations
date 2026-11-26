@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "iamsynee"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "iamsynee",
+      "timestamp_ms": 1785467311754,
+      "content": "Saya mau ikut Volunteer nya min tapi takut gak di acc hehehe",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460260808,
+      "content": "Senayan",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "iamsynee",
+      "timestamp_ms": 1785424796242,
+      "content": "Ini jakarta mana min?",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3952455440349138599"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785424618410,
+      "content": "iamsynee replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "iamsynee",
+  "is_still_participant": true,
+  "thread_path": "inbox/iamsynee_1780531902946059",
+  "magic_words": [
+    
+  ]
+}

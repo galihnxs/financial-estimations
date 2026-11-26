@@ -1,0 +1,30 @@
+{
+  "participants": [
+    {
+      "name": "Zahra Natty F. Hutasuhut"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771029331474,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DUt-mNaErlf/?carousel_share_child_media_id=3831994162582042975_64868760354",
+        "share_text": "What love means to you?",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Zahra Natty F. Hutasuhut",
+  "is_still_participant": true,
+  "thread_path": "inbox/zahranattyfhutasuhut_1969636364435633",
+  "magic_words": [
+    
+  ]
+}

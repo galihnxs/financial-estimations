@@ -1,0 +1,72 @@
+{
+  "participants": [
+    {
+      "name": "OSIS SMA Negeri 14 Jakarta"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "OSIS SMA Negeri 14 Jakarta",
+      "timestamp_ms": 1768882934353,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1768872189457,
+      "content": "Selamat pagi kak, terima kasih infonya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "OSIS SMA Negeri 14 Jakarta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "OSIS SMA Negeri 14 Jakarta",
+      "timestamp_ms": 1768827310811,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "OSIS SMA Negeri 14 Jakarta",
+      "timestamp_ms": 1768827310198,
+      "content": "Selamat malam!\nKaka dapat hubungi kontak WhatsApp berikut:\n\nAmanda - SEKRETARIS III\n\u00e2\u0098\u008e\u00ef\u00b8\u008f: +62 856-9359-6359\n\nTerimakasih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1768799476650,
+      "content": "Baik ka, sekali lagi terima kasih atas responnya yaa \u00f0\u009f\u00a4\u0097\n\nSelanjutnya, apakah aku boleh minta nomor CP kakak? Agar nanti aku follow up broadcast dan lainnya by WhatsApp aja kak\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb\u00e2\u0098\u00ba\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "OSIS SMA Negeri 14 Jakarta",
+      "timestamp_ms": 1768788950171,
+      "content": "Selamat pagi, terimakasih banyak atas informasinya! Kami akan melakukan penyebaran poster dan Broadcast ke siswa/i kelas X, XI, XII SMAN 14 Jakarata. Namun kami hanya dapat merepost poster acara untuk media partner.\n\nTerimakasih, kami tunggu posternya!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1768621448227,
+      "content": "Halo kak, izin memperkenalkan diri sebentar ya.\n\nPerkenalkan, aku Rana Asyillah dari Teman Journey, biro psikologi di area Tebet yang fokus pada konsultasi dan pengembangan diri dengan pendekatan personal, empatik, dan berbasis data. \n\nDalam rangka memperkenalkan program baru kami yaitu Career Compass kepada Siswa/Siswi, kami akan mengadakan event bertajuk Career Reading 2026 yang akan dilaksanakan pada:\n\nHari/tanggal: Sabtu, 31 Januari 2026 \nLokasi: Mamaya Cafe, Blok M. \n\nEvent ini kami rancang sebagai ruang jeda yang hangat dan interaktif. \n\nSehubungan dengan itu, kami ingin mengajak Osis SMA Negeri 14 Jakarta untuk mendukung penyebaran informasi acara ini. Kami ingin menanyakan apakah ada terms and conditionnya untuk distribusi/repost poster event kami?\n\nSekali lagi terima kasih Kak\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "OSIS SMA Negeri 14 Jakarta",
+  "is_still_participant": true,
+  "thread_path": "inbox/osissmanegeri14jakarta_1851140386289043",
+  "magic_words": [
+    
+  ]
+}

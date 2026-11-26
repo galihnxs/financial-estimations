@@ -1,0 +1,30 @@
+{
+  "participants": [
+    {
+      "name": "Official Account Na Willa Film"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1774759283216,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DWdFJuSEjuR/?carousel_share_child_media_id=3863266713756908433_64868760354",
+        "share_text": "Kapan terakhir kali kamu mengeluarkan kerikil dari sepatumu?\n\n#innerchild #nawilla #burnout #authenticity #healing",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Official Account Na Willa Film",
+  "is_still_participant": true,
+  "thread_path": "inbox/officialaccountnawillafilm_1936309214426438",
+  "magic_words": [
+    
+  ]
+}

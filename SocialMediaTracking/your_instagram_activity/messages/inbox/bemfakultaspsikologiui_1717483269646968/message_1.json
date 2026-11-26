@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "BEM Fakultas Psikologi UI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765796202858,
+      "content": "terima kasih teman psiko\u00f0\u009f\u00a4\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "BEM Fakultas Psikologi UI",
+  "is_still_participant": true,
+  "thread_path": "inbox/bemfakultaspsikologiui_1717483269646968",
+  "magic_words": [
+    
+  ]
+}

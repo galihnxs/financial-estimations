@@ -1,0 +1,75 @@
+{
+  "participants": [
+    {
+      "name": "Frans Sitanggang"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778682400287,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3896192741005207280"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778682394267,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3896192686085044745"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Frans Sitanggang",
+      "timestamp_ms": 1778680818771,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Frans Sitanggang",
+      "timestamp_ms": 1778680674412,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Frans Sitanggang",
+      "timestamp_ms": 1778680363360,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778672949355,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3896113346613742439"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778672435205,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DYRvXM8kkj4/?carousel_share_child_media_id=3896103455287298296_64868760354",
+        "share_text": "Our teman, frans tells his story about the life of traveler. \n\nBehind the viral clips are long transits and sleepless nights. It's not always easy, but when you work with passion, every struggle is worth the adventure.\n\nWhat about you? What is your story?\n\n#contentcreator #traveller #temanjourney #meaningfuljourneys #journeyoflife",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Frans Sitanggang",
+  "is_still_participant": true,
+  "thread_path": "inbox/franssitanggang_1974802867242710",
+  "magic_words": [
+    
+  ]
+}

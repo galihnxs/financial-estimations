@@ -1,0 +1,113 @@
+{
+  "participants": [
+    {
+      "name": "Hwarang FIB UI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769598601310,
+      "content": "Terima kasih kembali, kak. Semoga sukses acaranya~~",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769598586725,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769598585799,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769595918198,
+      "content": "Terima kasih kak\u00f0\u009f\u00a4\u008d",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Hwarang FIB UI"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769595916532,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Hwarang FIB UI"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3819969811213094443"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769592693200,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769490109068,
+      "content": "Silakan, kak. \u00e2\u0098\u00ba\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769443031643,
+      "content": "Baik, terimakasih infonya kak Eloisa. Izin menghubungi contact person yang tertera di bio untuk follow up broadcast dan poster by WhatsApp ya kak \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008f (edited)",
+      "is_geoblocked_for_viewer": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769443010532,
+      "content": "Baik, terimakasih infonya kak. Izin menghubungi contact person yang tertera di bio untuk follow up broadcast dan poster by WhatsApp ya kak \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hwarang FIB UI",
+      "timestamp_ms": 1769432451981,
+      "content": "Selamat malam, Kak Rana. \n\nSebelumnya terima kasih sudah menghubungi Hwarang, perkenalkan saya Eloisa dari Humas Hwarang.\n\nTerkait publikasi bisa langsung dikirim saja poster dan bc nya. Nanti akan kami repost dan sebarkan ke grup angkatan kami.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1768466710194,
+      "content": "Halo kak, izin memperkenalkan diri sebentar ya.\n\nPerkenalkan, aku Rana Asyillah dari Teman Journey, biro psikologi di area Tebet yang fokus pada konsultasi dan pengembangan diri dengan pendekatan personal, empatik, dan berbasis data. \n\nDalam rangka memperkenalkan program baru kami yaitu Career Compass kepada mahasiswa, kami akan mengadakan event bertajuk Career Reading 2026 yang akan dilaksanakan pada:\n\nHari/tanggal: Sabtu, 31 Januari 2026 \nLokasi: Mamaya Cafe, Blok M. \n\nEvent ini kami rancang sebagai ruang jeda yang hangat dan interaktif. \n\nSehubungan dengan itu, kami ingin mengajak Hima Program Studi Bahasa dan Kebudayaan Korea Universitas Indonesia untuk mendukung penyebaran informasi acara ini. Kami ingin menanyakan apakah ada terms and conditionnya untuk distribusi/repost poster event kami?\n\nSekali lagi terima kasih Kak\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hwarang FIB UI",
+  "is_still_participant": true,
+  "thread_path": "inbox/hwarangfibui_1819508806118848",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "participants": [
+    {
+      "name": "DINI PADILA"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773107083975,
+      "content": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report",
+      "share": {
+        "link": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report",
+        "share_text": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773107078124,
+      "content": "Contoh laporannya bisa cek di link berikut ya kak \u00f0\u009f\u0091\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DINI PADILA",
+      "timestamp_ms": 1772895203677,
+      "content": "ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772851682739,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "DINI PADILA",
+  "is_still_participant": true,
+  "thread_path": "inbox/dinipadila_1956204012445040",
+  "magic_words": [
+    
+  ]
+}

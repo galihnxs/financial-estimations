@@ -1,0 +1,38 @@
+{
+  "participants": [
+    {
+      "name": "Fahri RS"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1767966281273,
+      "content": "Selamat malam kak, terimakasih sudah menghubungi Teman Journey. Kami siap mendampingi perjalanan pribadi, relasi, maupun transisi hidup Kakak dengan nyaman dan profesional. Ada yang bisa dibantu kak? \u00e2\u0098\u00ba\u00ef\u00b8\u008f\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb (edited)",
+      "is_geoblocked_for_viewer": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1767966230899,
+      "content": "Selamat malam kak, terimakasih sudah menghubungi Teman Journey.\nKami siap mendampingi perjalanan pribadi, relasi, maupun transisi hidup Kakak dengan nyaman dan profesional. Ada yang bisa dibantu kak? \u00e2\u0098\u00ba\u00ef\u00b8\u008f\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fahri RS",
+      "timestamp_ms": 1767748818370,
+      "content": "Halo, saya ingin tanya mengenai konsultasi psikolog",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fahri RS",
+  "is_still_participant": true,
+  "thread_path": "inbox/fahrirs_1817661839622756",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Adelina Anggraini"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769690424288,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3820762492180784688"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Adelina Anggraini",
+  "is_still_participant": true,
+  "thread_path": "inbox/adelinaanggraini_1972744260792557",
+  "magic_words": [
+    
+  ]
+}

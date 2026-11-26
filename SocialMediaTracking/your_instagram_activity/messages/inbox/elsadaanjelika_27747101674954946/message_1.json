@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "elsadaanjelika"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788852125974,
+      "content": "Haloo kak, untuk konseling dan asesmennya berbayar yaa. Kalau kakak lagi mau cari layanan yang sesuai, boleh banget cerita sedikit kebutuhannya, nanti minjur bantu arahkan  yaah\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "elsadaanjelika",
+      "timestamp_ms": 1788851945334,
+      "content": "Halo ka ini grtis apa gimana ya",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3981387716604046545"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785474198900,
+      "content": "elsadaanjelika replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "elsadaanjelika",
+      "timestamp_ms": 1785474197638,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "elsadaanjelika",
+  "is_still_participant": true,
+  "thread_path": "inbox/elsadaanjelika_27747101674954946",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Arintyas \u00e2\u009c\u00a8"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Arintyas \u00e2\u009c\u00a8",
+      "timestamp_ms": 1785886774791,
+      "content": "Selamat Pagi kak, izin bertanya untuk lowongan pekerjaan psikolog umum apakah ada ya? Terimakasih \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Arintyas \u00e2\u009c\u00a8",
+  "is_still_participant": true,
+  "thread_path": "message_requests/arintyas_1566490828346336",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

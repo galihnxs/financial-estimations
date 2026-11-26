@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "\u00e1\u0084\u0080\u00e1\u0085\u00a1\u00e1\u0086\u00af\u00e1\u0084\u0090\u00e1\u0085\u00b5\u00e1\u0084\u008f\u00e1\u0085\u00a1 \u00e1\u0084\u0085\u00e1\u0085\u00b5\u00e1\u0084\u008b\u00e1\u0085\u00a1"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00e1\u0084\u0080\u00e1\u0085\u00a1\u00e1\u0086\u00af\u00e1\u0084\u0090\u00e1\u0085\u00b5\u00e1\u0084\u008f\u00e1\u0085\u00a1 \u00e1\u0084\u0085\u00e1\u0085\u00b5\u00e1\u0084\u008b\u00e1\u0085\u00a1",
+      "timestamp_ms": 1788711844078,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00e1\u0084\u0080\u00e1\u0085\u00a1\u00e1\u0086\u00af\u00e1\u0084\u0090\u00e1\u0085\u00b5\u00e1\u0084\u008f\u00e1\u0085\u00a1 \u00e1\u0084\u0085\u00e1\u0085\u00b5\u00e1\u0084\u008b\u00e1\u0085\u00a1",
+      "timestamp_ms": 1788711843371,
+      "content": "\u00e1\u0084\u0080\u00e1\u0085\u00a1\u00e1\u0086\u00af\u00e1\u0084\u0090\u00e1\u0085\u00b5\u00e1\u0084\u008f\u00e1\u0085\u00a1 mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc7t15hAZPn/?id=3979976311694267367_64868760354",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e1\u0084\u0080\u00e1\u0085\u00a1\u00e1\u0086\u00af\u00e1\u0084\u0090\u00e1\u0085\u00b5\u00e1\u0084\u008f\u00e1\u0085\u00a1 \u00e1\u0084\u0085\u00e1\u0085\u00b5\u00e1\u0084\u008b\u00e1\u0085\u00a1",
+  "is_still_participant": true,
+  "thread_path": "inbox/galtikalia_4673900256171158",
+  "magic_words": [
+    
+  ]
+}

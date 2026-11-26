@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "sasha_nasution"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772508178023,
+      "content": "Halo kak, untuk hari Minggu saat ini kami tidak melayani sesi offline ya. Tapi tetap bisa sesi online  \u00f0\u009f\u0099\u008c Kalau kakak mau, boleh infoin kebutuhannya untuk sesi apa? Nanti minjur bantu cek jadwal yang tersedia ya \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sasha_nasution",
+      "timestamp_ms": 1772328102224,
+      "content": "Halo hr minggu buka gak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sasha_nasution",
+  "is_still_participant": true,
+  "thread_path": "inbox/sasha_nasution_2089936259060564",
+  "magic_words": [
+    
+  ]
+}

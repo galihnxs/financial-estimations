@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Samuel Christ"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Samuel Christ",
+      "timestamp_ms": 1790586147090,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Samuel Christ",
+      "timestamp_ms": 1790586146355,
+      "content": "Anda mengirim balasan pribadi ke komentar di postingan Instagram Anda.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Samuel Christ",
+  "is_still_participant": true,
+  "thread_path": "message_requests/samuelchrist_2320953555388487",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

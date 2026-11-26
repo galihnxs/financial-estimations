@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "imqiseu"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "imqiseu",
+      "timestamp_ms": 1791166277814,
+      "content": "baik, terima kasih kakk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791164424433,
+      "content": "Remote working + ada 2 hari WFO Free Lunch di kantor Tebet tiap bulan ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "imqiseu",
+      "timestamp_ms": 1791044111060,
+      "content": "mau bertanya mengenai internship dilaksanakannya wfo/wfa/wfh ya kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791031709369,
+      "content": "Haloo, Kak dari informasi tersebut ada yang masih ingin ditanyakan agar Minjur busa bantu?\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791029437834,
+      "content": "imqiseu replied to an ad. View ad(https://www.instagram.com/p/DeBf4YLAGka/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "imqiseu",
+      "timestamp_ms": 1791029437259,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "imqiseu",
+  "is_still_participant": true,
+  "thread_path": "inbox/imqiseu_4437191759852900",
+  "magic_words": [
+    
+  ]
+}

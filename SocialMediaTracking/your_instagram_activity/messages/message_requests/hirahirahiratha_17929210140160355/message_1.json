@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "hirahirahiratha"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "hirahirahiratha",
+      "timestamp_ms": 1766491329710,
+      "content": "ka paid internshipnya masih bisa ga yaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "hirahirahiratha",
+  "is_still_participant": true,
+  "thread_path": "message_requests/hirahirahiratha_17929210140160355",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

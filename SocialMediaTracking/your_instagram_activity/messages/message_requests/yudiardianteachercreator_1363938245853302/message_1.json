@@ -1,0 +1,103 @@
+{
+  "participants": [
+    {
+      "name": "Yudi Ardian | Teacher Creator"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786618124467,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786618074691,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786618048988,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786617925847,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786481883745,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480315619,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480310969,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480296431,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480287766,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480273730,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480260665,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480252624,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480247700,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yudi Ardian | Teacher Creator",
+      "timestamp_ms": 1786480228937,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yudi Ardian | Teacher Creator",
+  "is_still_participant": true,
+  "thread_path": "message_requests/yudiardianteachercreator_1363938245853302",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

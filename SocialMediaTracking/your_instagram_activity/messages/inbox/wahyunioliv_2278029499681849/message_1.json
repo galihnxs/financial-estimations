@@ -1,0 +1,66 @@
+{
+  "participants": [
+    {
+      "name": "wahyuni.oliv"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "wahyuni.oliv",
+      "timestamp_ms": 1788318110944,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "wahyuni.oliv",
+      "timestamp_ms": 1788318110656,
+      "content": "0817-7996-5528",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788317363427,
+      "content": "Okee kak, boleh banget \u00f0\u009f\u0098\u008a Minjur bantu yaa. Boleh share nomor WhatsApp yang bisa dihubungi, kak? Nanti Minjur bantu lanjutkan via WhatsApp ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "wahyuni.oliv",
+      "timestamp_ms": 1788247164581,
+      "content": "Semua info tentang konseling",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788246554226,
+      "content": "Haloo, tentu \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati membantu. Kakak sedang mencari informasi terkait layanan konseling psikolog, seperti pilihan sesi, biaya, atau cara booking?\n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788246502955,
+      "content": "wahyuni.oliv replied to an ad. View ad(https://www.instagram.com/p/DcbMZEeAHeB/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "wahyuni.oliv",
+      "timestamp_ms": 1788246501663,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "wahyuni.oliv",
+  "is_still_participant": true,
+  "thread_path": "inbox/wahyunioliv_2278029499681849",
+  "magic_words": [
+    
+  ]
+}

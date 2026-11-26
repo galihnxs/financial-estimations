@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "Agnes Manalu"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Agnes Manalu",
+      "timestamp_ms": 1785460353339,
+      "content": "Pagi ka, saya domisili di tangerang dan saya tertarik untuk event yang di jakarta tanggal 13 agustus ka",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460279513,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785427803095,
+      "content": "Agnes Manalu replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Agnes Manalu",
+      "timestamp_ms": 1785427800594,
+      "content": "Selamat malam ka, aku boleh izin daftar? Kalo berkenan aku kirim cv ku",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Agnes Manalu",
+      "timestamp_ms": 1785427799991,
+      "content": "Agnes mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DbaBKsYAMN8/?id=3952476755859653500_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Agnes Manalu",
+  "is_still_participant": true,
+  "thread_path": "inbox/agnesmanalu_1707886240516155",
+  "magic_words": [
+    
+  ]
+}

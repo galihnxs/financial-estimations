@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "today.is_wanda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "today.is_wanda",
+      "timestamp_ms": 1785461442995,
+      "content": "domisili medan kak, untuk di tanggal 2 itu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460702107,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785456323111,
+      "content": "todayiswandazz replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "today.is_wanda",
+      "timestamp_ms": 1785456322257,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "today.is_wanda",
+  "is_still_participant": true,
+  "thread_path": "inbox/todayis_wanda_899514206107754",
+  "magic_words": [
+    
+  ]
+}

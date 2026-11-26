@@ -1,0 +1,47 @@
+{
+  "participants": [
+    {
+      "name": "Pengguna Instagram"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772773131037,
+      "content": "Silahkan di cek di link berikut ya kak \u00f0\u009f\u0091\u0089 https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw",
+      "share": {
+        "link": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw",
+        "share_text": "Silahkan di cek di link berikut ya kak \u00f0\u009f\u0091\u0089 https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pengguna Instagram",
+      "timestamp_ms": 1772771590935,
+      "content": "Boleh kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772767697594,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\napakah kakak mau melihat contoh laporannyaa?"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pengguna Instagram",
+  "is_still_participant": true,
+  "thread_path": "inbox/penggunainstagram_17854531371626735",
+  "magic_words": [
+    
+  ]
+}

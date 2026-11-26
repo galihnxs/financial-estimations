@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Quarter Life Projects"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Quarter Life Projects",
+      "timestamp_ms": 1774852903789,
+      "content": "Bisa dishare ke Ivan ya\nwa.me/6281227907110",
+      "share": {
+        "link": "http://wa.me/6281227907110",
+        "share_text": "Bisa dishare ke Ivan ya\nwa.me/6281227907110"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Quarter Life Projects",
+      "timestamp_ms": 1774852864460,
+      "content": "Halo, Kak. Bisakah kami tau informasi lebih lengkap untuk kami pertimbangkan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773610760061,
+      "content": "Halo, perkenalkan saya Kia, dari @temanjourney_id \u00f0\u009f\u0098\u008a mau mengajak quarterlife.project untuk kolaborasi, \nboleh tahu kah siapa yang dapat kami hubungi lebih lanjut?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Quarter Life Projects",
+  "is_still_participant": true,
+  "thread_path": "inbox/quarterlifeprojects_18075940313410417",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "AURELIA"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "AURELIA",
+      "timestamp_ms": 1770880579635,
+      "content": "Berikut detail katalog dan pricelist kami ya, Kak \u00f0\u009f\u0098\u008a\nJika ada pertanyaan atau kebutuhan khusus, jangan ragu untuk menginformasikan. Semoga kita bisa bekerja sama ke depannya \u00f0\u009f\u00a4\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "AURELIA",
+      "timestamp_ms": 1770880578155,
+      "files": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/aurelia_1906955484027431/files/884620601211200.pdf",
+          "creation_timestamp": 1770880576
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770631489373,
+      "content": "Boleeh terima kasih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "AURELIA",
+      "timestamp_ms": 1770631469458,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b\nperkenalkan, aku aurel dari printive studio. Kami menyediakan jasa cetak kebutuhan event seperti lanyard, name tag dan wirstband yg dapat di sesuaikan dengan kebutuhan acara. apabila berkenan, kami bisa kirimkan katalog produk & pricelist untuk kebutuhan acara Teman Journey. Terima kasih kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770612908084,
+      "content": "Haloo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "AURELIA",
+      "timestamp_ms": 1770612154803,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b\nPerkenalkan sebelumnya aku Aurel tim dari PrintiveStudio ingin menawarkan Jasa cetak seperti lanyard, Nametag, dan wristband/Gelang event untuk mendukung kebutuhan acara yang akan di selenggarakan. Kami siap menyesuaikan desain, jumlah, dan spesifikasi sesuai dengan kebutuhan event. Jika berkenan, kami dapat mengirimkan Katalog kami & detail harga sebagai vendor pendukung event kakak\n\nTerima kasih\nAurel - Printivestudio",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "AURELIA",
+  "is_still_participant": true,
+  "thread_path": "inbox/aurelia_1906955484027431",
+  "magic_words": [
+    
+  ]
+}

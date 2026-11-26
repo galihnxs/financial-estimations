@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Tengku Riska A, S.Psi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788697076690,
+      "content": "Tengku Riska A, S.Psi replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Tengku Riska A, S.Psi",
+      "timestamp_ms": 1788697076127,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tengku Riska A, S.Psi",
+  "is_still_participant": true,
+  "thread_path": "inbox/tengkuriskaaspsi_27964821813210992",
+  "magic_words": [
+    
+  ]
+}

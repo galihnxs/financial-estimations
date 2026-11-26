@@ -1,0 +1,38 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009d\u0090\u0083\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7\u00f0\u009d\u0090\u00a2 \u00f0\u009d\u0090\u0080\u00f0\u009d\u0090\u00ab\u00f0\u009d\u0090\u009d\u00f0\u009d\u0090\u00a2\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009d\u0090\u0083\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7\u00f0\u009d\u0090\u00a2 \u00f0\u009d\u0090\u0080\u00f0\u009d\u0090\u00ab\u00f0\u009d\u0090\u009d\u00f0\u009d\u0090\u00a2\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7",
+      "timestamp_ms": 1791278722354,
+      "content": "Hallo, Min. Maaf mau tanya, aku baru banget barusan baca dan ternyata deadlinenya usah lewat (re: yaitu kemarin). Apakah masih ada kesempatan buat daftar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00f0\u009d\u0090\u0083\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7\u00f0\u009d\u0090\u00a2 \u00f0\u009d\u0090\u0080\u00f0\u009d\u0090\u00ab\u00f0\u009d\u0090\u009d\u00f0\u009d\u0090\u00a2\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7",
+      "timestamp_ms": 1791278721907,
+      "content": "\u00f0\u009d\u0090\u0083\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7\u00f0\u009d\u0090\u00a2 mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DeBe_0UEpjf/?carousel_share_child_media_id=3999614050794868272_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009d\u0090\u0083\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7\u00f0\u009d\u0090\u00a2 \u00f0\u009d\u0090\u0080\u00f0\u009d\u0090\u00ab\u00f0\u009d\u0090\u009d\u00f0\u009d\u0090\u00a2\u00f0\u009d\u0090\u009a\u00f0\u009d\u0090\u00a7",
+  "is_still_participant": true,
+  "thread_path": "message_requests/daniardian_2401744720357582",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

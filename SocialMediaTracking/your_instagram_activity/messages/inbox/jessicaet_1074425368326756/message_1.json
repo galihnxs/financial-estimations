@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Jessica ET"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jessica ET",
+      "timestamp_ms": 1785938404558,
+      "content": "Terima kasih kak \u00f0\u009f\u0098\u008a\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785892498954,
+      "content": "Terima kasih Kak Jessica\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc kamis sedang melakukan sorting list untuk saat ini\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessica ET",
+      "timestamp_ms": 1785833653806,
+      "content": "Selamat sore bapak/ibu dari tim teman journey. Perkenalkan, saya Jessica Elizabeth. Saya telah melamar kedalam posisi associate psychologist via link yang tertera pada hari ini. Saya sangat menanti dan antusias untuk bekerja sama dengan teman journey. Semoga lamaran saya dapat dipertimbangkan oleh Tim anda. Terima kasih \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Jessica ET",
+      "timestamp_ms": 1785833653207,
+      "content": "Jessica mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Da7JfpYSDVw/",
+        "share_text": "Bertumbuh bersama, berdampak lebih luas. Teman Journey sedang membuka kesempatan untuk menjadi Associate Psychologist. Yuk, jadi bagian dari perjalanan ini!\n\nFor more info: 082321218313",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jessica ET",
+  "is_still_participant": true,
+  "thread_path": "inbox/jessicaet_1074425368326756",
+  "magic_words": [
+    
+  ]
+}

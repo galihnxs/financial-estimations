@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Adam Ramadhani"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785470823889,
+      "content": "Adam Ramadhani replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Adam Ramadhani",
+      "timestamp_ms": 1785470823080,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Adam Ramadhani",
+  "is_still_participant": true,
+  "thread_path": "inbox/adamramadhani_1767381930941341",
+  "magic_words": [
+    
+  ]
+}

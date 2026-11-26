@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "a p i n g"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791184594333,
+      "content": "Halo kak, informasi terkait apa yang bisa Minjur bantu?\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791183179395,
+      "content": "\u00e2\u0080\u008e\u00e2\u0080\u008e\u00d8\u00a3\u00e2\u0080\u008e replied to an ad. View ad(https://www.instagram.com/p/DeELzpKgnix/)\u00e2\u0080\u008e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "a p i n g",
+      "timestamp_ms": 1791183179024,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "a p i n g",
+  "is_still_participant": true,
+  "thread_path": "inbox/aping_1529499722317675",
+  "magic_words": [
+    
+  ]
+}

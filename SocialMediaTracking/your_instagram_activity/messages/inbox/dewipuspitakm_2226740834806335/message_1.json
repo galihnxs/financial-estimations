@@ -1,0 +1,121 @@
+{
+  "participants": [
+    {
+      "name": "dewipuspitakm"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "dewipuspitakm",
+      "timestamp_ms": 1780328421121,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1780327301609,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "dewipuspitakm"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3909989208916413292"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dewipuspitakm",
+      "timestamp_ms": 1779973853302,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970652230,
+      "content": "Our pleasuree",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "dewipuspitakm"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dewipuspitakm",
+      "timestamp_ms": 1779970641772,
+      "content": "thankyou banyak kak atas kesempatannyaaa!",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dewipuspitakm",
+      "timestamp_ms": 1779970631478,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dewipuspitakm",
+      "timestamp_ms": 1779970630583,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970607040,
+      "content": "Halo Dewi, congrats yaah,\nlove your energy to learn,\nand welcome to our journey!\n\nKebetulan besok, Jumat, 29 Mei 2026 kita akan adakan briefing pukul 17.00 WITA, \nLink zoom nya akan dishare oleh Rana, admin kami yaa!\n\nSee youu!",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "dewipuspitakm"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970270332,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "dewipuspitakm"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3906996036166662341"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970017228,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "dewipuspitakm",
+  "is_still_participant": true,
+  "thread_path": "inbox/dewipuspitakm_2226740834806335",
+  "magic_words": [
+    
+  ]
+}

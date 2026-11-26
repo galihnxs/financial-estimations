@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Aisyah Tadzkia Faiz"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Aisyah Tadzkia Faiz",
+      "timestamp_ms": 1788432357788,
+      "content": "Halo, selamat sore. Perkenalkan nama saya Aisyah Tadzkia. Maaf tiba2 DM, saya mau tanya, biro teman journey indonesia sedang membuka lowongan untuk background psikologi tidak yaa? Jika iya saya ingin sekali bergabung dengan biro ini. Terima kasih sebelumnya, mohon infonya ya kaa\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aisyah Tadzkia Faiz",
+  "is_still_participant": true,
+  "thread_path": "message_requests/aisyahtadzkiafaiz_29007270312194111",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,44 @@
+{
+  "participants": [
+    {
+      "name": "Pengguna Instagram"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777538965343,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3886541189978154623"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772947314034,
+      "content": "WKWKWK mama laurenn",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pengguna Instagram",
+      "timestamp_ms": 1772939214232,
+      "content": "hawa\u00c2\u00b2nya kaya peramal tarot ki\u00f0\u009f\u00a5\u00b9",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3847876099955682903"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pengguna Instagram",
+  "is_still_participant": true,
+  "thread_path": "inbox/penggunainstagram_1987085679350401",
+  "magic_words": [
+    
+  ]
+}

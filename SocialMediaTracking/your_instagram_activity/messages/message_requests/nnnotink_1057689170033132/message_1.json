@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "nnnotink"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "nnnotink",
+      "timestamp_ms": 1785324495340,
+      "content": "halo, malem kak. aku boleh minta  info pricelist untuk layanan konseling karir/career guidance? thank youu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nnnotink",
+  "is_still_participant": true,
+  "thread_path": "message_requests/nnnotink_1057689170033132",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

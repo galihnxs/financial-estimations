@@ -1,0 +1,38 @@
+{
+  "participants": [
+    {
+      "name": "indclaudiaa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "indclaudiaa",
+      "timestamp_ms": 1788750620720,
+      "content": "halo selamat pagi kak.. apakah masih bisa apply dihari ini kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "indclaudiaa",
+      "timestamp_ms": 1788750619907,
+      "content": "indclaudiaa mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc5qTfmSjZv/",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "indclaudiaa",
+  "is_still_participant": true,
+  "thread_path": "message_requests/indclaudiaa_1363746252579231",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

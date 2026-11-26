@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "bebiiwina"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "bebiiwina",
+      "timestamp_ms": 1784968745389,
+      "content": "Ka gmn caranya kalau mau apply asisiate psikolog?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "bebiiwina",
+  "is_still_participant": true,
+  "thread_path": "message_requests/bebiiwina_37271281675820236",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

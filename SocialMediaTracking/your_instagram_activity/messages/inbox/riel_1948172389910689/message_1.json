@@ -1,0 +1,29 @@
+{
+  "participants": [
+    {
+      "name": "Riel"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772691682937,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\n Apakah kakak mau melihat contoh laporannyaa?",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\n Apakah kakak mau melihat contoh laporannyaa?"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Riel",
+  "is_still_participant": true,
+  "thread_path": "inbox/riel_1948172389910689",
+  "magic_words": [
+    
+  ]
+}

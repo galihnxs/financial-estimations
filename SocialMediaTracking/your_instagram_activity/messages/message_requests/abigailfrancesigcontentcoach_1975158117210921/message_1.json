@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Abigail Frances | IG + Content Coach"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Abigail Frances | IG + Content Coach",
+      "timestamp_ms": 1774867723964,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Abigail Frances | IG + Content Coach",
+      "timestamp_ms": 1774867723696,
+      "content": "Anda mengirim balasan pribadi ke komentar di postingan Instagram Anda.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Abigail Frances | IG + Content Coach",
+  "is_still_participant": true,
+  "thread_path": "message_requests/abigailfrancesigcontentcoach_1975158117210921",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "stefanieaipassa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "stefanieaipassa",
+      "timestamp_ms": 1786505817223,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "stefanieaipassa",
+      "timestamp_ms": 1786497441170,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786497421666,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "stefanieaipassa"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961749756900996406"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "stefanieaipassa",
+      "timestamp_ms": 1786495998278,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "stefanieaipassa",
+  "is_still_participant": true,
+  "thread_path": "inbox/stefanieaipassa_1024951597112529",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "Gramedia Jalma"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Gramedia Jalma",
+      "timestamp_ms": 1770091147202,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770034202996,
+      "content": "Okee thank you yaa",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Gramedia Jalma"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gramedia Jalma",
+      "timestamp_ms": 1770003447762,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Gramedia Jalma",
+      "timestamp_ms": 1770003447240,
+      "content": "Halo, Kawan Jalma! Bisa hubungi Communication Strategist kami Kak Shuli di nomor WhatsApp ini yaa: +6285121012742 \u00f0\u009f\u00a7\u009a\u00f0\u009f\u008f\u00bc\u00e2\u0080\u008d\u00e2\u0099\u0080\u00ef\u00b8\u008f\u00e2\u009c\u00a8",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769956305287,
+      "content": "Haloo Gramedia Jalma, are u open for collaboration?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Gramedia Jalma",
+  "is_still_participant": true,
+  "thread_path": "inbox/gramediajalma_17933809113160355",
+  "magic_words": [
+    
+  ]
+}

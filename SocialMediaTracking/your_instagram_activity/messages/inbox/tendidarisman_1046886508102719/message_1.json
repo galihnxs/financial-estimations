@@ -1,0 +1,24 @@
+{
+  "participants": [
+    {
+      "name": "Tendi Darisman"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Tendi Darisman",
+      "timestamp_ms": 1786624576496,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tendi Darisman",
+  "is_still_participant": true,
+  "thread_path": "inbox/tendidarisman_1046886508102719",
+  "magic_words": [
+    
+  ]
+}

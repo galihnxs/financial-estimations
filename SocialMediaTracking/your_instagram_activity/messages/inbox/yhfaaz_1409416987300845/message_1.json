@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "yhfa||az"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790922810005,
+      "content": "Haloo Kak \u00f0\u009f\u0098\u008a\n\nTerima kasih sudah menghubungi Teman Journey yaa. Boleh tahu Kakak saat ini sedang ingin mencari konseling untuk membahas hal atau concern apa yaa? Kalau berkenan, boleh diceritakan sedikit. Nanti Minjur bantu arahkan ke layanan dan psikolog yang sesuai yaa \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790922468753,
+      "content": "yhfa||az replied to an ad. View ad(https://www.instagram.com/p/Dd9V_Ewg2Gm/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yhfa||az",
+      "timestamp_ms": 1790922468315,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yhfa||az",
+  "is_still_participant": true,
+  "thread_path": "inbox/yhfaaz_1409416987300845",
+  "magic_words": [
+    
+  ]
+}

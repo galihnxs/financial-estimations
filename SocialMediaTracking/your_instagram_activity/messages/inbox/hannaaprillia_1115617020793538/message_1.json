@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Hanna Aprillia"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788708464397,
+      "content": "Hanna Aprillia replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hanna Aprillia",
+      "timestamp_ms": 1788708463813,
+      "content": "Bagaimana saya bisa mendapatkan bantuan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hanna Aprillia",
+  "is_still_participant": true,
+  "thread_path": "inbox/hannaaprillia_1115617020793538",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "participants": [
+    {
+      "name": "Fajar Izzul Muslimin"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fajar Izzul Muslimin",
+      "timestamp_ms": 1786491994257,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fajar Izzul Muslimin",
+  "is_still_participant": true,
+  "thread_path": "inbox/fajarizzulmuslimin_4399643113698725",
+  "magic_words": [
+    
+  ]
+}

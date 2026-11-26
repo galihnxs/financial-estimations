@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009f\u00a7\u00a2fadlyzaki"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009f\u00a7\u00a2fadlyzaki",
+      "timestamp_ms": 1784535282167,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009f\u00a7\u00a2fadlyzaki",
+  "is_still_participant": true,
+  "thread_path": "message_requests/fadlyzaki_1655358182240179",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

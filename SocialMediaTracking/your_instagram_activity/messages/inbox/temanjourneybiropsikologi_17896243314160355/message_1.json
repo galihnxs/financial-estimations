@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790213287795,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc9_7nwkz8D/?carousel_share_child_media_id=3980618322337058895_54090892635",
+        "share_text": "",
+        "original_content_owner": "wellme.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769338584050,
+      "share": {
+        "link": "https://www.instagram.com/p/DTUwPrUgDmZ/",
+        "original_content_owner": "dnvb.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Teman Journey | Biro Psikologi",
+  "is_still_participant": true,
+  "thread_path": "inbox/temanjourneybiropsikologi_17896243314160355",
+  "magic_words": [
+    
+  ]
+}

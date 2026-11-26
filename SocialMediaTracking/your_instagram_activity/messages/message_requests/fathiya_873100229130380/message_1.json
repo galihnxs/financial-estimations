@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "fathiya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "fathiya",
+      "timestamp_ms": 1791084310500,
+      "content": "Selamat pagi kak, izin bertanya untuk lowongan Paid Internship yang saat ini dibuka, apakah magang dilakukan secara WFA atau WFO ya kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fathiya",
+  "is_still_participant": true,
+  "thread_path": "message_requests/fathiya_873100229130380",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "f. zahrani"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "f. zahrani",
+      "timestamp_ms": 1788694934448,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788694924452,
+      "content": "f. zahrani replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "f. zahrani",
+      "timestamp_ms": 1788694923792,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "f. zahrani",
+  "is_still_participant": true,
+  "thread_path": "inbox/fzahrani_1063774129741475",
+  "magic_words": [
+    
+  ]
+}

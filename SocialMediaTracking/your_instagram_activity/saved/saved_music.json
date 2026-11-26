@@ -1,0 +1,730 @@
+[
+  {
+    "timestamp": 1794546116,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Hannah Montana"
+      },
+      {
+        "label": "Artis",
+        "value": "Rex Orange County"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1790584041,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Head In The Clouds"
+      },
+      {
+        "label": "Artis",
+        "value": "Sugartapes"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 1
+      }
+    ]
+  },
+  {
+    "timestamp": 1790584034,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "This Feeling"
+      },
+      {
+        "label": "Artis",
+        "value": "Giulio Cercato"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 8
+      }
+    ]
+  },
+  {
+    "timestamp": 1790584029,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Catch Vibes"
+      },
+      {
+        "label": "Artis",
+        "value": "Kiri T"
+      },
+      {
+        "label": "Judul",
+        "value": "Catch Vibes"
+      },
+      {
+        "label": "Artis",
+        "value": "Kiri T"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 41
+      }
+    ]
+  },
+  {
+    "timestamp": 1790584022,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "We Got The Vision"
+      },
+      {
+        "label": "Artis",
+        "value": "Ecklectic Music"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 3
+      }
+    ]
+  },
+  {
+    "timestamp": 1789806657,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Baby Came Home 2 / Valentines"
+      },
+      {
+        "label": "Artis",
+        "value": "The Neighbourhood"
+      },
+      {
+        "label": "Judul",
+        "value": "Baby Came Home 2 / Valentines"
+      },
+      {
+        "label": "Artis",
+        "value": "The Neighbourhood"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1789629732,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "do flowers bloom where you walk?"
+      },
+      {
+        "label": "Artis",
+        "value": "Elysia"
+      },
+      {
+        "label": "Judul",
+        "value": "do flowers bloom where you walk?"
+      },
+      {
+        "label": "Artis",
+        "value": "Elysia"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1788232195,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Something Just Like This"
+      },
+      {
+        "label": "Artis",
+        "value": "One Voice Children's Choir"
+      },
+      {
+        "label": "Judul",
+        "value": "Something Just Like This"
+      },
+      {
+        "label": "Artis",
+        "value": "One Voice Children's Choir"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780558189,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Viva la Vida"
+      },
+      {
+        "label": "Artis",
+        "value": "Royal Philharmonic Orchestra"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780544185,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Wanna Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want To Have Fun (Album Version)"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "HEY NOW (GIRLS JUST WANT TO HAVE FUN)"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Hey Now (Girls Just Want to Have Fun)"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Wanna Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Wanna Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want to Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want To Have Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Judul",
+        "value": "Girls Just Want To Have Fun (Album Version)"
+      },
+      {
+        "label": "Artis",
+        "value": "Cyndi Lauper"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780539522,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Bossa Antigua"
+      },
+      {
+        "label": "Artis",
+        "value": "Paul Desmond"
+      },
+      {
+        "label": "Judul",
+        "value": "Bossa Antigua"
+      },
+      {
+        "label": "Artis",
+        "value": "Paul Desmond"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780456474,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Feel That"
+      },
+      {
+        "label": "Artis",
+        "value": "The Regime"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780456458,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Steppin' Out"
+      },
+      {
+        "label": "Artis",
+        "value": "Kool & The Gang"
+      },
+      {
+        "label": "Judul",
+        "value": "Steppin' Out"
+      },
+      {
+        "label": "Artis",
+        "value": "Kool & The Gang"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780456445,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Exciting Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "UniqueSound"
+      },
+      {
+        "label": "Judul",
+        "value": "Fun and Exciting"
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Judul",
+        "value": "Exciting Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Judul",
+        "value": "Exciting Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Judul",
+        "value": "Exciting Fun "
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Judul",
+        "value": "Exciting Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Judul",
+        "value": "Exciting Fun"
+      },
+      {
+        "label": "Artis",
+        "value": "Uniquesound"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780447824,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Green Peppers"
+      },
+      {
+        "label": "Artis",
+        "value": "Herb Alpert & The Tijuana Brass"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1780447819,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "365 Flavors"
+      },
+      {
+        "label": "Artis",
+        "value": "The California Honeydrops"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 1773465355,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Risk It All (vocal)"
+      },
+      {
+        "label": "Artis",
+        "value": "Party Tyme"
+      },
+      {
+        "label": "Judul",
+        "value": "Risk It All"
+      },
+      {
+        "label": "Artis",
+        "value": "Bruno Mars"
+      },
+      {
+        "label": "Judul",
+        "value": "Risk It All"
+      },
+      {
+        "label": "Artis",
+        "value": "Bruno Mars"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 43
+      }
+    ]
+  },
+  {
+    "timestamp": 1773464891,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "AURA"
+      },
+      {
+        "label": "Artis",
+        "value": "Ogryzek"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 21
+      }
+    ]
+  },
+  {
+    "timestamp": 1770557032,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Someone To Stay"
+      },
+      {
+        "label": "Artis",
+        "value": "Vancouver Sleep Clinic"
+      },
+      {
+        "label": "Judul",
+        "value": "Someone To Stay"
+      },
+      {
+        "label": "Artis",
+        "value": "Vancouver Sleep Clinic"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 174
+      }
+    ]
+  },
+  {
+    "timestamp": 1769621738,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Yokohama with Tama (\u00e3\u0083\u00a8\u00e3\u0082\u00b3\u00e3\u0083\u008f\u00e3\u0083\u009e\u00e3\u0083\u00bb\u00e3\u0082\u00a6\u00e3\u0082\u00a3\u00e3\u0082\u00ba\u00e3\u0083\u00bb\u00e3\u0082\u00bf\u00e3\u0083\u009e)"
+      },
+      {
+        "label": "Artis",
+        "value": "Japanese City Pop"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 16
+      }
+    ]
+  },
+  {
+    "timestamp": 1769003754,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Tarot"
+      },
+      {
+        "label": "Artis",
+        "value": ".Feast"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 141
+      }
+    ]
+  },
+  {
+    "timestamp": 1769003324,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Die On This Hill"
+      },
+      {
+        "label": "Artis",
+        "value": "Smudge"
+      },
+      {
+        "label": "Judul",
+        "value": "Die On This Hill"
+      },
+      {
+        "label": "Artis",
+        "value": "SIENNA SPIRO"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 161
+      }
+    ]
+  },
+  {
+    "timestamp": 1767763397,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 36
+      }
+    ]
+  },
+  {
+    "timestamp": 1765516912,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Judul",
+        "value": "Pictures of You"
+      },
+      {
+        "label": "Artis",
+        "value": "Prep"
+      },
+      {
+        "label": "Judul",
+        "value": "Pictures Of You"
+      },
+      {
+        "label": "Artis",
+        "value": "PREP"
+      },
+      {
+        "label": "Waktu mulai",
+        "timestamp_value": 0
+      }
+    ]
+  }
+]

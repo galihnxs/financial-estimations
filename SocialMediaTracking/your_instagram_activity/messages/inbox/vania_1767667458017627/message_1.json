@@ -1,0 +1,601 @@
+{
+  "participants": [
+    {
+      "name": "vania"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1795172515788,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1795168458820,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4034345779145213904"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794904420862,
+      "content": "Anda mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794895115176,
+      "content": "Anda mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793963071806,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DfZdKeXytTh/?id=4024376005187261665_64868760354",
+        "share_text": "Halo, mari berkenalan dengan Kak Vania Sayyidah, psikolog Teman Journey.\n\nBersama Kak Vania, kamu dapat bercerita perlahan di ruang yang aman, tanpa dihakimi. \n\nMari berjeda dan bertumbuh bersama Teman Journey.\n\n\u00f0\u009f\u0093\u00a9 Siap memulai perjalanmu?\nPesan sesi konseling bersama Kak Vania melalui link di bio.",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1793454776855,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1793454497473,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1793454477726,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1793454464857,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793454368486,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020100882213509734"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449748252,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020064559255672207"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449738610,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020057100256432107"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449729626,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020048689833278180"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449719977,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020047305721509912"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449709297,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020019565455134328"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449700728,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020015634645657885"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449666738,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019998661958355687"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449605548,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019878905670419628"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793449597034,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019865073828913446"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793442935458,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019848123706912860"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793442894832,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020010803159765739"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793442886120,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020009462106597374"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793442876855,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020007398550958191"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793432393133,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019920719844659998"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793424337505,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019855906816811154"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793423636003,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019844888841584254"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793423612888,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019826863484569971"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793423607993,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4019826324021591375"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793290368279,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4018581735545694629"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793290299312,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1792228867032,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4009828240361446564"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1792216971783,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DelaasMEs28/?carousel_share_child_media_id=4009727226606177724_64868760354",
+        "share_text": "\u00f0\u009f\u008e\u0083Teman Cerita Halloween Special\u00f0\u009f\u008e\u0083\n\nWe\u00e2\u0080\u0099re all just figuring it out as we go. The fear of choosing wrong, of falling behind, of a future that refuses to take shape. These ghosts don\u00e2\u0080\u0099t only show up on Halloween. They follow us everywhere.\n\nSo this Halloween, let\u00e2\u0080\u0099s face them together. \nNot alone, but with fellow travelers on the same journey. \nKita Tidak Pernah Benar-Benar Siap Menjadi Dewasa\n\nBook launching & reading bersama Megakasia Sudirman creator dibalik @lyfeat30s dan sesi refleksi intimate bersama Teman Psikolog Journey @nblazalia  @vaniasyy @riskiamurad :\n\n\u00f0\u009f\u0097\u0093\u00ef\u00b8\u008f Sabtu, 31 Oktober 2026\n\u00f0\u009f\u0093\u008d TMG Hotel, Tebet\n\u00e2\u008f\u00b0 11.00-12.15 WIB\n\n\u00e2\u0080\u00a2Limited seats\n\u00e2\u0080\u00a2Klik link di bio\n\nSudah punya bukunya? DM kami untuk harga spesial!\n\n#KitaTidakPernahBenarBenarSiapMenjadiDewasa #LyfeAt30s #TemanPsikologJourney #TemanJourney #GagasMedia EventJakarta",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791206509064,
+      "content": "Okeee beut",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791206507048,
+      "content": "Beneeerr",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1791201087763,
+      "content": "analogi2 kaya gini oke ga si",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1791201087317,
+      "content": "vania mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DeHEN3gsP7r/?id=4001185339085487851_1788930008",
+        "share_text": "Ketika kamu sudah berusaha jadi baik dan tetap ada yang menyakitimu, mungkin problemnya memang bukan di kamu. Jadi berhenti menyalahkan diri ya\u00e2\u009c\u00a8\n\nJangan lupa follow untuk update konten-konten lainnnya\u00f0\u009f\u0098\u0089",
+        "original_content_owner": "ibunda.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791098494865,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DeEFVBXM-Jt/?id=4000345803816428141_64868760354",
+        "share_text": "Gimana nih dengan kalian? apakah sudah merasa di jalur yang tepat? atau sedang dalam kondisi yang kak Vania sebutkan di atas?\n\nyuk sharing di kolom komentar.",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791032664760,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3999793963028619111"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1790583751768,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DdtPIrWzhq3/",
+        "share_text": "Mungkin ada cerita yang selama ini hanya berputar di kepala. Mungkin juga ada yang belum pernah benar-benar punya tempat untuk diceritakan.\n\nDi Ruang Bercerita Titik Sadrah, kita bertemu @husnafaizah dari @ibunda.id untuk berbagi, mendengarkan, dan memberi ruang bagi cerita yang pernah kita lewati.\n\nBersama @frf.jakarta dan @ibunda.id mari bercerita tentang apa yang pernah membuat kita patah, apa yang membuat kita bertahan, dan bagaimana kita akhirnya belajar melepaskan.\n\nSatu cerita mungkin sederhana. Tapi bisa berarti bagi seseorang.\n\n\u00f0\u009f\u0093\u0085 04 Oktober 2026\n\u00f0\u009f\u0093\u008d@berkalacoffee Taman Literasi Blok M\n\u00f0\u009f\u0092\u00b5 Rp50.000 \u00e2\u0080\u0094 sudah termasuk cemilan & minuman\n\nMari bertemu, berbagi cerita, dan menemukan titik untuk berhenti sejenak bersama di Ruang Bercerita Titik Sadrah.\n\nDaftarkan diri kalian melalui:\n\u00f0\u009f\u008c\u0090 https://bit.ly/RuangBerceritaTitikSadrah",
+        "original_content_owner": "antara.suara"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789621135600,
+      "content": "Anda mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669760233,
+      "content": "Iyaaa ini terutama angkatan kemarin pandemi, kebutuhan interaksi sosial langsung minim terpenuhi yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669722988,
+      "content": "Hemm iyyaasi\u00e2\u0080\u00a6",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788669667049,
+      "content": "even then, lebih suka lagi kalo ketemu langsung",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788669655014,
+      "content": "kecuali kalo udah nyasar langsung ke komunitas gitchuu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788669641196,
+      "content": "kalo dari temenku kemaren buat gitu dan umum emang yang ikut ga banyak, trus marginnya dikit siihh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788669602234,
+      "content": "HAHAHAH",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788669599499,
+      "content": "sebenernya masih kaak, cuman emang ngga banyakk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669593463,
+      "content": "Lah salah akun - kia",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669583996,
+      "content": "tapi orang orang kayaknya pada senang yg ketemu langsung",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669565950,
+      "content": "kepikirann",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669544427,
+      "content": "masih in ga yah webinar bginii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788669528333,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc5vZM5km-A/?carousel_share_child_media_id=3979418965251980891_60220752930",
+        "share_text": "",
+        "original_content_owner": "mentalhub.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788580554603,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788580288716,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3979221132058448084"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788580064245,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1788398267826,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788308993747,
+      "content": "Bagus niih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788308993376,
+      "content": "Anda mengirim lampiran.",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "vania"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/p/DcvsCMfo7nV/?carousel_share_child_media_id=3976583998241530980_1788930008",
+        "share_text": "",
+        "original_content_owner": "ibunda.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788229843778,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/Dcul58pyDH-/?id=3976282230871306750_64868760354",
+        "share_text": "Merasa lelah karena sering berperang dengan perasaan sendiri? \u00f0\u009f\u00a5\u00b9\n\nMeregulasi emosi bukan tentang bagaimana cara \u00e2\u0080\u009cmenekan atau menahan \u00e2\u0080\u009d rasa sedih atau marah. Melainkan bagaimana kita memeluk perasaan itu, mendengarkan apa yang ingin mereka sampaikan, lalu melepaskannya dengan perlahan tanpa menyakiti diri sendiri.\n\nProses ini tidak mudah jika dilakukan sendirian, dan itu sangat wajar. \n\nJika kamu butuh ruang aman untuk belajar mengenali dan meregulasi emosimu, Kak Vania Sayyidah W. A. P. - Psikolog  dari Teman Journey siap menemani perjalananmu.\n\nSesi konseling bulan ini masih terbuka untukmu. Hubungi kami melalui DM atau link di bio, ya\u00f0\u009f\u0098\u008a",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787733303546,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3972102872783580749"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1787576981271,
+      "content": "kakk mau info, itu di bagian list psikolog bagian kak amanda yang jadwal tulisannya masih hari, hari",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "vania",
+      "timestamp_ms": 1787576876366,
+      "content": "okaa terima kasih kaak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787576594435,
+      "content": "Kak Vania, kami izin tuk invite ke grup Psikolog yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787476230952,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DcYFaoosSRT/?id=3969946892098413651_64868760354",
+        "share_text": "Kalimat dambaan semua Psikolog\n\n#temanjourney #psikolog #mindful #burnout #overthinking",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786702231618,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962973395222672525"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786696097483,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3963416094664955237"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786695659974,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786643920326,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962664156981780922"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786643875943,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962974161399872507"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "vania",
+  "is_still_participant": true,
+  "thread_path": "inbox/vania_1767667458017627",
+  "magic_words": [
+    
+  ]
+}

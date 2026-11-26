@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "sabrina"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789786846978,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3989343597963141243"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sabrina",
+      "timestamp_ms": 1789779081118,
+      "share": {
+        "link": "https://www.instagram.com/stories/adinprajoko/3988775441007849058"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sabrina",
+  "is_still_participant": true,
+  "thread_path": "inbox/sabrina_1614183116717570",
+  "magic_words": [
+    
+  ]
+}

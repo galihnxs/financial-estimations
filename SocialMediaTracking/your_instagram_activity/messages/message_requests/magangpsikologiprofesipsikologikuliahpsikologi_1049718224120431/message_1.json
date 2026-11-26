@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "MAGANG PSIKOLOGI| PROFESI PSIKOLOGI| KULIAH PSIKOLOGI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "MAGANG PSIKOLOGI| PROFESI PSIKOLOGI| KULIAH PSIKOLOGI",
+      "timestamp_ms": 1784534329197,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "MAGANG PSIKOLOGI| PROFESI PSIKOLOGI| KULIAH PSIKOLOGI",
+  "is_still_participant": true,
+  "thread_path": "message_requests/magangpsikologiprofesipsikologikuliahpsikologi_1049718224120431",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

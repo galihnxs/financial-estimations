@@ -1,0 +1,42 @@
+{
+  "participants": [
+    {
+      "name": "sediyakala"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793458792498,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020146121993276951"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1793458784291,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/4020146039868772347"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sediyakala",
+      "timestamp_ms": 1793447452937,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sediyakala",
+  "is_still_participant": true,
+  "thread_path": "inbox/sediyakala_1625428815738815",
+  "magic_words": [
+    
+  ]
+}

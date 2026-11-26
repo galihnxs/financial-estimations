@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Rachmah T.Y.B"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765352602534,
+      "content": "Hi Kak Rachmah\nBagaimana kabarnya hari ini? \nSilahkan bercerita dan berbagi kepada Teman Journey senyaman mungkin ya \u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rachmah T.Y.B",
+      "timestamp_ms": 1765328368169,
+      "content": "Teman",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rachmah T.Y.B",
+  "is_still_participant": true,
+  "thread_path": "inbox/rachmahtyb_1892317855495236",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f",
+      "timestamp_ms": 1788754985553,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f",
+      "timestamp_ms": 1788754982854,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788754968056,
+      "content": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f",
+      "timestamp_ms": 1788754967474,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "jinny\u00e2\u009c\u00a7\u00ef\u00bd\u00a5\u00ef\u00be\u009f",
+  "is_still_participant": true,
+  "thread_path": "inbox/jinny_1022204354192970",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Saura Silalahi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789007895552,
+      "content": "Haloo kak \u00f0\u009f\u0098\u008a. Ada yang bisa di bantu kak? atau Kakak sedang mencari informasi terkait layanan konseling psikolog? Atau ingin tanya yang lain, Minjur dengan senang hati membantu\n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c (edited)",
+      "is_geoblocked_for_viewer": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789007865009,
+      "content": "Haloo kak \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati membantu. Ada yang bisa di bantu kak? atau Kakak sedang mencari informasi terkait layanan konseling psikolog? Atau ingin tanya yang lain \n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788959196475,
+      "content": "Saura Silalahi replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Saura Silalahi",
+      "timestamp_ms": 1788959195994,
+      "content": "Bagaimana saya bisa mendapatkan bantuan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Saura Silalahi",
+  "is_still_participant": true,
+  "thread_path": "inbox/saurasilalahi_1082201478076532",
+  "magic_words": [
+    
+  ]
+}

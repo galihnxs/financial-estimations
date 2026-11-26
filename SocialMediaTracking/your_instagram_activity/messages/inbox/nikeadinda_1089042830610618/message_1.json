@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "nikeadinda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791284747408,
+      "content": "Kalau boleh tahu siapa kah yang akan tes Kaak?\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00e2\u009c\u00a8\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791284696782,
+      "content": "Halo Kakk, ada sekaliii Kaak, \ndi tanggal 18 Oktober ini ada Tes Minat Bakat yaah untuk anak SMP / SMA\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0098\u008a\u00e2\u009c\u00a8",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nikeadinda",
+      "timestamp_ms": 1791284312712,
+      "content": "disini ada test minat bakan untuk anak smp?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nikeadinda",
+  "is_still_participant": true,
+  "thread_path": "inbox/nikeadinda_1089042830610618",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "participants": [
+    {
+      "name": "glo"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "glo",
+      "timestamp_ms": 1786487725706,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "glo",
+      "timestamp_ms": 1786467304842,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "glo",
+  "is_still_participant": true,
+  "thread_path": "message_requests/glo_1057833680440885",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

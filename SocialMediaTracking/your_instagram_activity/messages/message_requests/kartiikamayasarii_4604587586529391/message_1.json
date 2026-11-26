@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "K\u00c3\u00a4rtiik\u00c3\u00a4 Mayasarii"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "K\u00c3\u00a4rtiik\u00c3\u00a4 Mayasarii",
+      "timestamp_ms": 1786618746958,
+      "share": {
+        "link": "https://www.instagram.com/stories/kartiikamayasarii/3962767474608905692"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "K\u00c3\u00a4rtiik\u00c3\u00a4 Mayasarii",
+      "timestamp_ms": 1786511434777,
+      "share": {
+        "link": "https://www.instagram.com/stories/kartiikamayasarii/3961867409342196540"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "K\u00c3\u00a4rtiik\u00c3\u00a4 Mayasarii",
+  "is_still_participant": true,
+  "thread_path": "message_requests/kartiikamayasarii_4604587586529391",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

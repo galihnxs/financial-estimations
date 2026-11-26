@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "Putri Widya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1792212542607,
+      "content": "Halo, Kak! Salam kenal, aku Minjur dari Teman Journey \u00e2\u0098\u00ba\n\nUntuk informasi biaya dan layanan konseling offline, Minjur bisa bantu jelaskan lebih lanjut melalui WhatsApp ya, Kak.\n\nKakak bisa langsung menghubungi kami di sini:\nhttps://wa.me/6282321218313",
+      "share": {
+        "link": "https://wa.me/6282321218313",
+        "share_text": "Halo, Kak! Salam kenal, aku Minjur dari Teman Journey \u00e2\u0098\u00ba\n\nUntuk informasi biaya dan layanan konseling offline, Minjur bisa bantu jelaskan lebih lanjut melalui WhatsApp ya, Kak.\n\nKakak bisa langsung menghubungi kami di sini:\nhttps://wa.me/6282321218313"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Putri Widya",
+      "timestamp_ms": 1792211971586,
+      "content": "Kk mau tnya biaya konsultasi offline brapa ya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Putri Widya",
+  "is_still_participant": true,
+  "thread_path": "inbox/putriwidya_1554170863424741",
+  "magic_words": [
+    
+  ]
+}

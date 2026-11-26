@@ -1,0 +1,109 @@
+{
+  "participants": [
+    {
+      "name": "Sari Putri"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1788591039324,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788587706986,
+      "content": "Akan di lanjutkan melalui WhatsApp ya kak \u00e2\u0098\u00ba",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Sari Putri"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1788587109754,
+      "content": "Mau tau pricelist nya kak",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3979274428109941576"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1788585651710,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1788585650775,
+      "content": "0895362034999",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788578272566,
+      "content": "Haloo kak, tentu yaa \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati membantu. Boleh konfirmasi lagi nomor WhatApp yang aktif kak?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788561731257,
+      "content": "Sari Putri replied to an ad. View ad(https://www.instagram.com/p/Dc2dyzkANVz/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1788561730525,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1783828788008,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1783828787223,
+      "content": "0895362034998",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1783826560033,
+      "content": "Halo Kak! \u00f0\u009f\u0098\u008a\n\nTeman Journey akan mengadakan Wellness Check-in: 1-on-1 with Psikolog pada Minggu, 19 Juli 2026 secara online. Sesi ini merupakan ruang aman untuk ngobrol bersama psikolog selama 30 menit, dengan kuota yang sangat terbatas (hanya 4 slot).\n\nMohon maaf ya, Kak. Saat ini akun Instagram kami sedang mengalami pembatasan, jadi belum bisa mengirim informasi registrasi melalui DM.\n\nKalau Kakak berkenan, boleh kirim nomor WhatsApp aktif? Nanti Minjur kirimkan informasi lengkap beserta link registrasinya lewat WA ya. \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sari Putri",
+      "timestamp_ms": 1783816387892,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sari Putri",
+  "is_still_participant": true,
+  "thread_path": "inbox/sariputri_1746694476639925",
+  "magic_words": [
+    
+  ]
+}

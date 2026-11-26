@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Nabila Maitsa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770984286822,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3831327507505919781"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nabila Maitsa",
+  "is_still_participant": true,
+  "thread_path": "inbox/nabilamaitsa_1959139055483642",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "oshkosho."
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "oshkosho.",
+      "timestamp_ms": 1775126478276,
+      "content": "Hallo! Kann ich hierzu mehr Informationen bekommen?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "oshkosho.",
+      "timestamp_ms": 1775126477871,
+      "content": "oshkosho. mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DWidfIlgA7e/?carousel_share_child_media_id=3864781113108991710_64868760354",
+        "share_text": "Regist before 5th of April \n\n#volunteer #youngadult #campuss #careerjourney #temanjourney",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "oshkosho.",
+  "is_still_participant": true,
+  "thread_path": "inbox/oshkosho_2026698875395104",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "Khalis Muhammad"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Khalis Muhammad",
+      "timestamp_ms": 1786545653817,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Khalis Muhammad",
+      "timestamp_ms": 1786545580457,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Khalis Muhammad",
+      "timestamp_ms": 1786545495933,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Khalis Muhammad",
+  "is_still_participant": true,
+  "thread_path": "inbox/khalismuhammad_1393331989388201",
+  "magic_words": [
+    
+  ]
+}

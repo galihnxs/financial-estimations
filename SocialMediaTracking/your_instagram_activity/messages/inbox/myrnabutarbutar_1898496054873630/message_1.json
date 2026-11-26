@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Myrna Butar Butar"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772244979728,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa memilih:\n\n\u00f0\u009f\u0094\u00b9 Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\natau\n\n\u00f0\u009f\u0094\u00b9 untuk hari Minggu, 1 Maret nanti : \n\nBundling asesmen + sesi konseling bersama Psikolog di\n\nbit.ly/CareerReadingPsikolog\n\nDari dua pilihan di atas, Kakak ingin ambil yang mana? \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa memilih:\n\n\u00f0\u009f\u0094\u00b9 Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\natau\n\n\u00f0\u009f\u0094\u00b9 untuk hari Minggu, 1 Maret nanti : \n\nBundling asesmen + sesi konseling bersama Psikolog di\n\nbit.ly/CareerReadingPsikolog\n\nDari dua pilihan di atas, Kakak ingin ambil yang mana? \u00f0\u009f\u0098\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Myrna Butar Butar",
+      "timestamp_ms": 1772237168903,
+      "content": "Hello, can I get more info on this?",
+      "share": {
+        "link": "https://www.instagram.com/p/DTsbg4hAEAZ/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Myrna Butar Butar",
+  "is_still_participant": true,
+  "thread_path": "inbox/myrnabutarbutar_1898496054873630",
+  "magic_words": [
+    
+  ]
+}

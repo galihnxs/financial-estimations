@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Muhammad Chamil Yogi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Muhammad Chamil Yogi",
+      "timestamp_ms": 1786627573182,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Muhammad Chamil Yogi",
+  "is_still_participant": true,
+  "thread_path": "message_requests/muhammadchamilyogi_1725659928634955",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

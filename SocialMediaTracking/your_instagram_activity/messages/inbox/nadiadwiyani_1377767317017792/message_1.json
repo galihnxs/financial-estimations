@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Nadia Dwiyani"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nadia Dwiyani",
+      "timestamp_ms": 1786342977349,
+      "content": "+34 667009399",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786158768504,
+      "content": "Hi Kak \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb tentu, kami bantu yaa \u00f0\u009f\u0098\u008a\n\nUntuk memudahkan proses registrasi dan penjadwalan konsultasi, boleh minta nomor WhatsApp yang bisa dihubungi ya, Kak? Nanti minjur akan lanjut menghubungi Kakak melalui WhatsApp \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nadia Dwiyani",
+      "timestamp_ms": 1786102693906,
+      "content": "Hi teman journey, aku ingin bertanya untuk registrasi dan jadwal konsultasi. Thank you.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nadia Dwiyani",
+  "is_still_participant": true,
+  "thread_path": "inbox/nadiadwiyani_1377767317017792",
+  "magic_words": [
+    
+  ]
+}

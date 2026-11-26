@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "Monica R. Andriany | Educator | MC | Moderator"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778853521186,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3897628217566216781"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Monica R. Andriany | Educator | MC | Moderator",
+      "timestamp_ms": 1778853378286,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Monica R. Andriany | Educator | MC | Moderator",
+      "timestamp_ms": 1778537389696,
+      "content": "Reacted \u00f0\u009f\u0098\u00a2 to your message ",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Monica R. Andriany | Educator | MC | Moderator",
+      "timestamp_ms": 1778536894730,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778383385972,
+      "content": "Yaah kakk maaf ndak keliatan kemarinn\u00f0\u009f\u00a5\u00b9",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0098\u00a2",
+          "actor": "Monica R. Andriany | Educator | MC | Moderator"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Monica R. Andriany | Educator | MC | Moderator",
+      "timestamp_ms": 1778284676720,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Monica R. Andriany | Educator | MC | Moderator",
+  "is_still_participant": true,
+  "thread_path": "inbox/monicarandrianyeducatormcmoderator_1953811382675189",
+  "magic_words": [
+    
+  ]
+}

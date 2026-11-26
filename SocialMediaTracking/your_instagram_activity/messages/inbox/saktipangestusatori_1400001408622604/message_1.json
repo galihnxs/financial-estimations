@@ -1,0 +1,98 @@
+{
+  "participants": [
+    {
+      "name": "SAKTI PANGESTU SATORI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782473143561,
+      "content": "Nanti saya post ulang kakak mohon maaf kayanya tadi masa Storynya udah anis \u00f0\u009f\u0098\u00ad\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1782424851565,
+      "content": "kenapa ga bisa di repost yah\u00f0\u009f\u00a5\u00b9\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782402233868,
+      "content": "Boleh banget kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782402218656,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1782399358727,
+      "content": "Waahh kakk\u00e2\u0080\u00a6ndak kelihatan mention an nyaa\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00e2\u009c\u00a8 ingin merepost",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "SAKTI PANGESTU SATORI"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782236344321,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/lifeatsaktips/3926005081036695390"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782232286804,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/lifeatsaktips/3925970593212692911"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "SAKTI PANGESTU SATORI",
+      "timestamp_ms": 1782232134466,
+      "share": {
+        "link": "https://www.instagram.com/stories/lifeatsaktips/3925969629361631279"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "SAKTI PANGESTU SATORI",
+  "is_still_participant": true,
+  "thread_path": "inbox/saktipangestusatori_1400001408622604",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Pradhipto Bagas Wicaksono"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789620479821,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk Tes Minat Bakat bulan September ini lagi ada special price dan kuotanya terbatas untuk 6 orang yaa! \n\nKalau kakak tertarik, boleh langsung isi formnya di sini ya:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok, minjur bantu arahkan \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "http://bit.ly/CareerMaxxing2026",
+        "share_text": "Halo kak \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk Tes Minat Bakat bulan September ini lagi ada special price dan kuotanya terbatas untuk 6 orang yaa! \n\nKalau kakak tertarik, boleh langsung isi formnya di sini ya:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok, minjur bantu arahkan \u00f0\u009f\u0098\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789619687235,
+      "content": "Pradhipto Bagas Wicaksono replied to an ad. View ad(https://www.instagram.com/p/DdWy8JHArrD/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Pradhipto Bagas Wicaksono",
+      "timestamp_ms": 1789619686524,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Pradhipto Bagas Wicaksono",
+  "is_still_participant": true,
+  "thread_path": "inbox/pradhiptobagaswicaksono_1601445611619263",
+  "magic_words": [
+    
+  ]
+}

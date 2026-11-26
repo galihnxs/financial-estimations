@@ -1,0 +1,40 @@
+{
+  "participants": [
+    {
+      "name": "Reza Maulana"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Reza Maulana",
+      "timestamp_ms": 1793888931845,
+      "content": "Untuk position content creator",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Reza Maulana",
+      "timestamp_ms": 1793888918229,
+      "content": "Mau dong daftar",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Reza Maulana",
+      "timestamp_ms": 1793888915326,
+      "content": "Min",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Reza Maulana",
+  "is_still_participant": true,
+  "thread_path": "message_requests/rezamaulana_1554597450024470",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

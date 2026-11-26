@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Dhani | home, life & family"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765349758519,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3784350376368730375"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dhani | home, life & family",
+  "is_still_participant": true,
+  "thread_path": "inbox/dhanihomelifefamily_1747795176610748",
+  "magic_words": [
+    
+  ]
+}

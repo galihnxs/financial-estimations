@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Wafiq Azizah"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786529916974,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962022482056206055"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Wafiq Azizah",
+      "timestamp_ms": 1786497693359,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Wafiq Azizah",
+      "timestamp_ms": 1786496976289,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Wafiq Azizah",
+      "timestamp_ms": 1786496934721,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Wafiq Azizah",
+  "is_still_participant": true,
+  "thread_path": "inbox/wafiqazizah_1739342193986486",
+  "magic_words": [
+    
+  ]
+}

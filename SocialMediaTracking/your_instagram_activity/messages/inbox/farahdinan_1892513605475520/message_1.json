@@ -1,0 +1,54 @@
+{
+  "participants": [
+    {
+      "name": "Farah Dinan"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766458538441,
+      "content": "Silahkan kak \u00f0\u009f\u00a4\u0097",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766458534221,
+      "content": "https://www.instagram.com/p/DSlvpCdEr3p/?igsh=OHRkM2txdmkzMWdy",
+      "share": {
+        "link": "https://www.instagram.com/p/DSlvpCdEr3p/?carousel_share_child_media_id=3793647789449330153_64868760354",
+        "share_text": "Untuk diriku,\nUntuk ibuku \n\ndan untuk semua ibu dan calon ibu hebat di luar sana\n\nSelamat Hari ibu \n\nTerima kasih sudah selalu kuat dan menebar cinta dan doa yang hangat setiap harinya.",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766417569407,
+      "content": "Stay tune ya kak Farah\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Farah Dinan",
+      "timestamp_ms": 1766413792780,
+      "content": "Ini postnya gabisa di feed aja ya biar bs di share\u00f0\u009f\u0098\u00a2\u00f0\u009f\u00a5\u00b9",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3793215054918336425"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Farah Dinan",
+  "is_still_participant": true,
+  "thread_path": "inbox/farahdinan_1892513605475520",
+  "magic_words": [
+    
+  ]
+}

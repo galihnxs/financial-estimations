@@ -1,0 +1,29 @@
+{
+  "participants": [
+    {
+      "name": "\u00e0\u00ad\u00a8\u00e0\u00a7\u008e"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00e0\u00ad\u00a8\u00e0\u00a7\u008e",
+      "timestamp_ms": 1791074289811,
+      "content": "Halo kakk mau bertanya, ini wfo atau wfh yaa?",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3999614687578828491"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e0\u00ad\u00a8\u00e0\u00a7\u008e",
+  "is_still_participant": true,
+  "thread_path": "message_requests/2t_1644409310354785",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

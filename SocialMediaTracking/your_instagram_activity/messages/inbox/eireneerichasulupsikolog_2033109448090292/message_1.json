@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Eirene Ericha Sulu, Psikolog"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772183307717,
+      "content": "Anda mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772182268726,
+      "content": "Yeayy semangatt kak eirene!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Eirene Ericha Sulu, Psikolog",
+      "timestamp_ms": 1772181719990,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772180440075,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3841647241015208260"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Eirene Ericha Sulu, Psikolog",
+  "is_still_participant": true,
+  "thread_path": "inbox/eireneerichasulupsikolog_2033109448090292",
+  "magic_words": [
+    
+  ]
+}

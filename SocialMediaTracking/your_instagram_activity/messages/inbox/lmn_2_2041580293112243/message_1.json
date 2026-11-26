@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "lmn_2"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785474601907,
+      "content": "lmn_2 replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "lmn_2",
+      "timestamp_ms": 1785474600994,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "lmn_2",
+  "is_still_participant": true,
+  "thread_path": "inbox/lmn_2_2041580293112243",
+  "magic_words": [
+    
+  ]
+}

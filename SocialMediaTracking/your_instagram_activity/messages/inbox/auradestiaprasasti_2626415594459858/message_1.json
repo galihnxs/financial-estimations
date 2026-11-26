@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Aura Destia Prasasti"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Aura Destia Prasasti",
+      "timestamp_ms": 1786551437669,
+      "share": {
+        "link": "https://www.instagram.com/stories/auradestyapr/3962203012542415331"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aura Destia Prasasti",
+  "is_still_participant": true,
+  "thread_path": "inbox/auradestiaprasasti_2626415594459858",
+  "magic_words": [
+    
+  ]
+}

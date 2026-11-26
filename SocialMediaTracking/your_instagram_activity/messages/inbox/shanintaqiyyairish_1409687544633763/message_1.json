@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Shanin Taqiyya Irish"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791165800634,
+      "content": "Haloo. Kerjanya remote working + WFO di kantor Tebet 2x setiap bulan ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Shanin Taqiyya Irish",
+      "timestamp_ms": 1791095819730,
+      "content": "permisi kak ingin bertanya untuk intership yg dibuka apakah wfa/wfo ya kak??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Shanin Taqiyya Irish",
+  "is_still_participant": true,
+  "thread_path": "inbox/shanintaqiyyairish_1409687544633763",
+  "magic_words": [
+    
+  ]
+}

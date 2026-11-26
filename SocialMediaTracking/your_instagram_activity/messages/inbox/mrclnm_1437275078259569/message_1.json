@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "mrclnm"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "mrclnm",
+      "timestamp_ms": 1788267661719,
+      "content": "Baik terima kasih kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788267553414,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788267552818,
+      "content": "082321218313",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788267550239,
+      "content": "Halo kak, boleh banget ya. Berikut nomor aktif layanan kami \u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mrclnm",
+      "timestamp_ms": 1788260709410,
+      "content": "Halo kak boleh minta info kontak WhatsApp yang dapat dihubungi?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "mrclnm",
+  "is_still_participant": true,
+  "thread_path": "inbox/mrclnm_1437275078259569",
+  "magic_words": [
+    
+  ]
+}

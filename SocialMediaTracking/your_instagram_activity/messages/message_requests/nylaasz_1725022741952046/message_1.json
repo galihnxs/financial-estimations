@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "nylaasz"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "nylaasz",
+      "timestamp_ms": 1786702674712,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nylaasz",
+  "is_still_participant": true,
+  "thread_path": "message_requests/nylaasz_1725022741952046",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

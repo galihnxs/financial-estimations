@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "name": "Tri Sudarto Sirajuddin"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Tri Sudarto Sirajuddin",
+      "timestamp_ms": 1786482228636,
+      "share": {
+        "link": "https://www.instagram.com/stories/trissdd/3961622443915503764"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Tri Sudarto Sirajuddin",
+  "is_still_participant": true,
+  "thread_path": "message_requests/trisudartosirajuddin_1319209123355277",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

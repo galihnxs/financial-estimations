@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "KMSR ITB"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766323132943,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3792235215700791587"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "KMSR ITB",
+  "is_still_participant": true,
+  "thread_path": "inbox/kmsritb_1898188901574037",
+  "magic_words": [
+    
+  ]
+}

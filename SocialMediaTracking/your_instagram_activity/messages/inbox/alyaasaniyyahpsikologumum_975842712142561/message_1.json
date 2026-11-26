@@ -1,0 +1,72 @@
+{
+  "participants": [
+    {
+      "name": "Alyaa Saniyyah | Psikolog Umum"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Alyaa Saniyyah | Psikolog Umum",
+      "timestamp_ms": 1784689875842,
+      "content": "Baik, terima kasih kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1784687630592,
+      "content": "Iya Kak, tidak apa-apa yaa \u00f0\u009f\u0098\u008a \u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alyaa Saniyyah | Psikolog Umum",
+      "timestamp_ms": 1784603627024,
+      "content": "Ah baik, karena di form terdapat 2 dokumen lain yang wajib diunggah yaitu SIP dan SIPP. Karena saya punya SILP, saya unggah SILP ini keduanya saja tidak apa kah? karena formnya required untuk keduanya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1784602530592,
+      "content": "Selamat pagi, Kak Alyaa \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb\n\nMohon maaf baru merespons follow-up dari Kakak yaa \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb\n\nTerkait dokumen SIP yang dimaksud, bukan SSP (Surat Sebutan Psikolog) ya, Kak. SIP yang dimaksud adalah Surat Izin Praktik Psikolog, yaitu dokumen izin praktik yang dimiliki oleh Psikolog.\n\nSemoga membantu yaa, Kak. Terima kasih sudah menghubungi Teman Journey \u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alyaa Saniyyah | Psikolog Umum",
+      "timestamp_ms": 1784598673047,
+      "content": "Selamat pagi, izin follow up terkait pertanyaan saya, apakah SIP seperti SSP yaitu Surat Sebutan Psikolog? Terima kasih mohon bantuannya \u00f0\u009f\u0099\u008f\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alyaa Saniyyah | Psikolog Umum",
+      "timestamp_ms": 1784521013241,
+      "photos": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/alyaasaniyyahpsikologumum_975842712142561/photos/1033309765974231.jpg",
+          "creation_timestamp": 1784521010
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alyaa Saniyyah | Psikolog Umum",
+      "timestamp_ms": 1784520990437,
+      "content": "Selamat siang, saya Alyaa Saniyyah seorang Psikolog Umum yang tertarik untuk bergabung bersama Teman Journey sebagai Associate Psychologist setelah melihat Teman Journey sedang open recruitment saat ini. Sebelumnya saya izin bertanya terkait upload dokumen di form pengisian, maksud dari dokumen SIP itu seperti apa ya? Terima kasih atas bantuannya\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alyaa Saniyyah | Psikolog Umum",
+  "is_still_participant": true,
+  "thread_path": "inbox/alyaasaniyyahpsikologumum_975842712142561",
+  "magic_words": [
+    
+  ]
+}

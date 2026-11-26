@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "cipacipapu"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788143005297,
+      "content": "Halo Kak, tentu \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati bantu. Kakak sedang mencari informasi terkait layanan konseling psikolog, seperti pilihan sesi, biaya, atau cara booking?\n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787982687983,
+      "content": "cipacipapu replied to an ad. View ad(https://www.instagram.com/p/DcbMZEeAHeB/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "cipacipapu",
+      "timestamp_ms": 1787982686385,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "cipacipapu",
+  "is_still_participant": true,
+  "thread_path": "inbox/cipacipapu_1687272816148982",
+  "magic_words": [
+    
+  ]
+}

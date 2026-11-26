@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "chittachalid"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777979906545,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3890299722376867231"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777979803754,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3890298870161368113"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "chittachalid",
+  "is_still_participant": true,
+  "thread_path": "inbox/chittachalid_1627824461937658",
+  "magic_words": [
+    
+  ]
+}

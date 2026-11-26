@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Ayu Andriati"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788695557112,
+      "content": "Ayu Andriati replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ayu Andriati",
+      "timestamp_ms": 1788695556705,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ayu Andriati",
+  "is_still_participant": true,
+  "thread_path": "inbox/ayuandriati_2388304211977537",
+  "magic_words": [
+    
+  ]
+}

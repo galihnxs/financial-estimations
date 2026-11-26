@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "\u00d9\u0081\u00d9\u0088\u00d8\u00aa\u00d9\u008a \u00e0\u00ad\u00a8\u00e0\u00ad\u00a7"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d9\u0081\u00d9\u0088\u00d8\u00aa\u00d9\u008a \u00e0\u00ad\u00a8\u00e0\u00ad\u00a7",
+      "timestamp_ms": 1786183963701,
+      "content": "putrimiranda446@gmail.com kk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786182377534,
+      "content": "Boleh tahu alamat email nya kakk?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d9\u0081\u00d9\u0088\u00d8\u00aa\u00d9\u008a \u00e0\u00ad\u00a8\u00e0\u00ad\u00a7",
+      "timestamp_ms": 1786167831818,
+      "content": "kak link yg dkirim lewat gmail kok saya blm ada ya kak?, link yg dkirim bg peserta capacity building di samosir kmren kk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u0080\u008e\u00d9\u0081\u00d9\u0088\u00d8\u00aa\u00d9\u008a \u00e0\u00ad\u00a8\u00e0\u00ad\u00a7\u00e2\u0080\u008e",
+  "is_still_participant": true,
+  "thread_path": "inbox/fwty21_1049688144593458",
+  "magic_words": [
+    
+  ]
+}

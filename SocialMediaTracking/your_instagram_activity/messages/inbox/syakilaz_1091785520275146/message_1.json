@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Syakila Z"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Syakila Z",
+      "timestamp_ms": 1785499193865,
+      "content": "Kedoya Utara dan kegiatan di tanggal 13 Agustus 2026 kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785464665415,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Syakila Z",
+      "timestamp_ms": 1785464587079,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Syakila Z",
+  "is_still_participant": true,
+  "thread_path": "inbox/syakilaz_1091785520275146",
+  "magic_words": [
+    
+  ]
+}

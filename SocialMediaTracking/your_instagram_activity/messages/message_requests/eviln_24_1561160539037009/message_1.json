@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "eviln_24"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "eviln_24",
+      "timestamp_ms": 1785580653782,
+      "content": "Associate psikolog",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "eviln_24",
+      "timestamp_ms": 1785580633896,
+      "content": "Kak loker associate utk off/ on?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "eviln_24",
+  "is_still_participant": true,
+  "thread_path": "message_requests/eviln_24_1561160539037009",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

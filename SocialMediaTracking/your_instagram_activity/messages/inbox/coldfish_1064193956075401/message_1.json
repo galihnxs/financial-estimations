@@ -1,0 +1,38 @@
+{
+  "participants": [
+    {
+      "name": "Cold Fish"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785384004342,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785384003132,
+      "content": "Halo Kak, ada yaa. Untuk informasi layanan dan lainnya bisa langsung hubungi WhatsApp Teman Journey di 0823-2121-8313 ya, Kak. \u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Cold Fish",
+      "timestamp_ms": 1785335216668,
+      "content": "Halo, ini emang gaada nomer whatsappnya ya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Cold Fish",
+  "is_still_participant": true,
+  "thread_path": "inbox/coldfish_1064193956075401",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "participants": [
+    {
+      "name": "account deactivated"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788423901676,
+      "content": "Sudah ya kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "account deactivated",
+      "timestamp_ms": 1788423143027,
+      "content": "Sudah di hubungi ka?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "account deactivated",
+      "timestamp_ms": 1788422363467,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "account deactivated",
+      "timestamp_ms": 1788422363272,
+      "content": "089655111270",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788422129787,
+      "content": "Okee kak, boleh banget \u00f0\u009f\u0098\u008a Minjur bantu yaa. Boleh share nomor WhatsApp yang bisa dihubungi, kak? Nanti Minjur bantu lanjutkan via WhatsApp ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "account deactivated",
+      "timestamp_ms": 1788422101990,
+      "content": "Sesi dan biaya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788421526252,
+      "content": "Haloo \u00f0\u009f\u0098\u008a\nAda yang bisa dibantu kak? Apakah Kakak sedang mencari informasi terkait layanan konseling psikolog, seperti pilihan sesi, biaya, atau cara booking?\n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "account deactivated",
+      "timestamp_ms": 1788420979008,
+      "content": "Hallo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "account deactivated",
+  "is_still_participant": true,
+  "thread_path": "inbox/accountdeactivated_1777228076655702",
+  "magic_words": [
+    
+  ]
+}

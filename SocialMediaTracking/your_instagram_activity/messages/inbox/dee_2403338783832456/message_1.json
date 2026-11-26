@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "dee\u00f0\u009f\u00a6\u008b"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "dee\u00f0\u009f\u00a6\u008b",
+      "timestamp_ms": 1786496530952,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786494581337,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "dee\u00f0\u009f\u00a6\u008b"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dee\u00f0\u009f\u00a6\u008b",
+      "timestamp_ms": 1786490751991,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "dee\u00f0\u009f\u00a6\u008b",
+  "is_still_participant": true,
+  "thread_path": "inbox/dee_2403338783832456",
+  "magic_words": [
+    
+  ]
+}

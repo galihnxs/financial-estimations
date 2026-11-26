@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "\u00ce\u0099\u00ce\u00bc\u00ce\u00b1\u00ce\u00bd\u00ce\u00bf\u00cf\u0085\u00ce\u00ad\u00ce\u00bb\u00ce\u00b1"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789316683835,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3985399598592199023"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00ce\u0099\u00ce\u00bc\u00ce\u00b1\u00ce\u00bd\u00ce\u00bf\u00cf\u0085\u00ce\u00ad\u00ce\u00bb\u00ce\u00b1",
+      "timestamp_ms": 1789300024217,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00ce\u0099\u00ce\u00bc\u00ce\u00b1\u00ce\u00bd\u00ce\u00bf\u00cf\u0085\u00ce\u00ad\u00ce\u00bb\u00ce\u00b1",
+  "is_still_participant": true,
+  "thread_path": "inbox/imanouela_1792094905332873",
+  "magic_words": [
+    
+  ]
+}

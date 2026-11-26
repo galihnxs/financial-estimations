@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Kiky"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786490023812,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961687832851001960"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Kiky",
+      "timestamp_ms": 1786488625831,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kiky",
+  "is_still_participant": true,
+  "thread_path": "inbox/kiky_1600613818360441",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,60 @@
+block,metric,value
+audience_insights,Rentang Tanggal,26 Agu - 23 Nov
+audience_insights,Pengikut,3.843
+audience_insights,Delta Pengikut,"+26,6% vs 28 Mei - 25 Agu"
+audience_insights,Mengikuti,1.040
+audience_insights,Berhenti mengikuti,231
+audience_insights,Keseluruhan pengikut,809
+audience_insights,Persentase Pengikut berdasarkan Kota,"Jakarta: 16,4%, Depok: 4,2%, Bandung: 4%, Bekasi: 3,9%, Surabaya: 3,3%"
+audience_insights,Persentase Pengikut berdasarkan Negara,"Indonesia: 98,9%, Malaysia: 0,2%, Australia: 0,1%, Singapura: 0,1%, Jepang: 0%"
+audience_insights,Persentase Pengikut berdasarkan Usia untuk Semua Jenis Kelamin,"13-17 tahun: 1,4%, 18-24 tahun: 21,2%, 25-34 tahun: 43,6%, 35-44 tahun: 22,4%, 45-54 tahun: 7,8%, 55-64 tahun: 2,1%, 65 tahun ke atas: 1%"
+audience_insights,Persentase Pengikut berdasarkan Usia untuk Laki-Laki,"13-17 tahun: 0,8%, 18-24 tahun: 12,8%, 25-34 tahun: 41,9%, 35-44 tahun: 29,5%, 45-54 tahun: 10%, 55-64 tahun: 2,5%, 65 tahun ke atas: 2%"
+audience_insights,Persentase Pengikut berdasarkan Usia untuk Perempuan,"13-17 tahun: 1,2%, 18-24 tahun: 19,3%, 25-34 tahun: 45,2%, 35-44 tahun: 23,7%, 45-54 tahun: 7,5%, 55-64 tahun: 2,1%, 65 tahun ke atas: 0,6%"
+audience_insights,Persentase Pengikut Total untuk Laki-Laki,"31,8%"
+audience_insights,Persentase Pengikut Total untuk Perempuan,"68,1%"
+audience_insights,Aktivitas Pengikut Di Hari Senin,2.590
+audience_insights,Aktivitas Pengikut di hari Selasa,2.607
+audience_insights,Aktivitas Pengikut Di Hari Rabu,2.612
+audience_insights,Aktivitas Pengikut Di Hari Kamis,2.620
+audience_insights,Aktivitas Pengikut Di Hari Jumat,2.626
+audience_insights,Aktivitas Pengikut Di Hari Sabtu,2.640
+audience_insights,Aktivitas Pengikut Di Hari Minggu,2.626
+profiles_reached,Rentang Tanggal,26 Agu - 23 Nov
+profiles_reached,Akun Dijangkau,147260
+profiles_reached,Akun Dijangkau Delta,+24% vs 28 Mei - 25 Agu
+profiles_reached,Pengikut,"1,1%"
+profiles_reached,Bukan Pengikut,"98,9%"
+profiles_reached,Delta Non-Pengikut,"Anda menjangkau +24,4% akun lagi yang tidak mengikuti Anda dibandingkan dengan 28 Mei - 25 Agu."
+profiles_reached,Impresi,277.811
+profiles_reached,Delta Impresi,"+22,9%"
+profiles_reached,Kunjungan profil,7.327
+profiles_reached,Kunjungan Profil Delta,"-18,8%"
+profiles_reached,Ketuk tautan eksternal,498
+profiles_reached,delta ketuk tautan eksternal,"+20,2%"
+content_interactions,Rentang Tanggal,26 Agu - 23 Nov
+content_interactions,Interaksi Konten,10.551
+content_interactions,Interaksi Konten Delta,+103% vs 28 Mei - 25 Agu
+content_interactions,Interaksi Postingan,7.387
+content_interactions,Interaksi Postingan Delta,+151% vs 28 Mei - 25 Agu
+content_interactions,Interaksi Cerita,322
+content_interactions,Interaksi Cerita  Delta,"-47,4% vs 28 Mei - 25 Agu"
+content_interactions,Interaksi Video,0
+content_interactions,Interaksi Video Delta,0% vs 28 Mei - 25 Agu
+content_interactions,Interaksi Reels,1.078
+content_interactions,Interaksi Reels Delta,"+48,4% vs 28 Mei - 25 Agu"
+content_interactions,Interaksi Video Siaran Langsung,0
+content_interactions,Interaksi Video Siaran Langsung Delta,0% vs 28 Mei - 25 Agu
+content_interactions,Suka Postingan,4.827
+content_interactions,Komentar Postingan,97
+content_interactions,Postingan yang Dibagikan,692
+content_interactions,Postingan Tersimpan,853
+content_interactions,Balasan Cerita,10
+content_interactions,Jumlah Cerita Dibagikan,111
+content_interactions,Suka Reels,722
+content_interactions,Komentar Reels,18
+content_interactions,Jumlah Reels Dibagikan,92
+content_interactions,Reels Tersimpan,88
+content_interactions,Akun yang berinteraksi,6.947
+content_interactions,Akun yang Berinteraksi dengan Delta,+130% vs 28 Mei - 25 Agu
+content_interactions,Akun yang Berinteraksi Berdasarkan Jenis Ikuti,"Pengikut: 6,7%, Bukan pengikut: 93,3%"
+content_interactions,Anda berinteraksi dengan delta% akun lainnya yang tidak mengikuti Anda dibandingkan periode sebelumnya,+141% vs 28 Mei - 25 Agu

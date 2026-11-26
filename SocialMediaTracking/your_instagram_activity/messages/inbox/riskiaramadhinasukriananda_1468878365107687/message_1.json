@@ -1,0 +1,59 @@
+{
+  "participants": [
+    {
+      "name": "Riskia Ramadhina Sukriananda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Riskia Ramadhina Sukriananda",
+      "timestamp_ms": 1794676810865,
+      "content": "Anda mengirim lampiran",
+      "share": {
+        "link": "https://www.threads.com/@fadhilhassan_/post/DfnNw8-E1oa",
+        "share_text": "Kalau disuruh bangun brand baru dari nol, strategi pertama kalian apa supaya brand bisa cepat naik dan dikenal orang?",
+        "original_content_owner": "fadhilhassan_",
+        "media": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Riskia Ramadhina Sukriananda",
+      "timestamp_ms": 1792323547599,
+      "content": "Anda mengirim lampiran",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791038649762,
+      "content": "Anda mengirim lampiran",
+      "share": {
+        "link": "https://www.threads.com/@temanjourney_id/post/DeCHKu0k1ns",
+        "share_text": "Haloo teman seperjalanan, rencananya Teman Journey akan bikin mental health event (15ppl max) di tanggal 31 Oktober jam 10-11.30WIB nih\u00e2\u009c\u00a8. Apakah ada rekomendasi space / kafe di area Tebet, Mampang / Blok M yang bisa kita ajak kerja samaa? \u00f0\u009f\u0098\u0081\u00f0\u009f\u0098\u0081 thanks a lot folks!",
+        "original_content_owner": "temanjourney_id",
+        "media": [
+          
+        ]
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Riskia Ramadhina Sukriananda",
+  "is_still_participant": true,
+  "thread_path": "inbox/riskiaramadhinasukriananda_1468878365107687",
+  "magic_words": [
+    
+  ],
+  "joinable_mode": {
+    "mode": 1,
+    "link": ""
+  }
+}

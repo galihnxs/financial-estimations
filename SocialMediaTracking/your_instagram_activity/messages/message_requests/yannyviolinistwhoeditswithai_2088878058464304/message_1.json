@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "YANNY | VIOLINIST WHO EDITS WITH AI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "YANNY | VIOLINIST WHO EDITS WITH AI",
+      "timestamp_ms": 1792537078627,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "YANNY | VIOLINIST WHO EDITS WITH AI",
+      "timestamp_ms": 1792537077774,
+      "content": "Anda mengirim balasan pribadi ke komentar di postingan Instagram Anda.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "YANNY | VIOLINIST WHO EDITS WITH AI",
+  "is_still_participant": true,
+  "thread_path": "message_requests/yannyviolinistwhoeditswithai_2088878058464304",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

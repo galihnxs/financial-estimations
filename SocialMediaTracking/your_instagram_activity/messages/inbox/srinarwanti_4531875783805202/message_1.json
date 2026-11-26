@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "Sri Narwanti"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Sri Narwanti",
+      "timestamp_ms": 1786632233780,
+      "share": {
+        "link": "https://www.instagram.com/stories/srinarwanti/3962880659756664570"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786490038636,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961687960525643448"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Sri Narwanti",
+      "timestamp_ms": 1786488783805,
+      "share": {
+        "link": "https://www.instagram.com/stories/srinarwanti/3961677391172977770"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sri Narwanti",
+  "is_still_participant": true,
+  "thread_path": "inbox/srinarwanti_4531875783805202",
+  "magic_words": [
+    
+  ]
+}

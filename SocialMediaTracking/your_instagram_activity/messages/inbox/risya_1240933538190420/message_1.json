@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "\u00e2\u009c\u00b4risya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789695684550,
+      "content": "Halo kak \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk Tes Minat Bakat bulan September ini lagi ada special price dan kuotanya terbatas untuk 3 orang yaa! \n\nKalau kakak tertarik, boleh langsung isi formnya di sini ya:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok, minjur akan bantu arahkan \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "http://bit.ly/CareerMaxxing2026",
+        "share_text": "Halo kak \u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk Tes Minat Bakat bulan September ini lagi ada special price dan kuotanya terbatas untuk 3 orang yaa! \n\nKalau kakak tertarik, boleh langsung isi formnya di sini ya:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok, minjur akan bantu arahkan \u00f0\u009f\u0098\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1789647991373,
+      "content": "\u00e2\u009c\u00b4risya replied to an ad. View ad(https://www.instagram.com/p/DdWy8JHArrD/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u009c\u00b4risya",
+  "is_still_participant": true,
+  "thread_path": "inbox/risya_1240933538190420",
+  "magic_words": [
+    
+  ]
+}

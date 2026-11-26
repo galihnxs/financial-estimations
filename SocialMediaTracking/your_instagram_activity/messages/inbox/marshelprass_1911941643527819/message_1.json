@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "name": "marshel prass"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "marshel prass",
+      "timestamp_ms": 1775171771044,
+      "content": "Halo, ada info selengkapnya?",
+      "share": {
+        "link": "https://www.instagram.com/p/DWidfIlgA7e/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "marshel prass",
+  "is_still_participant": true,
+  "thread_path": "inbox/marshelprass_1911941643527819",
+  "magic_words": [
+    
+  ]
+}

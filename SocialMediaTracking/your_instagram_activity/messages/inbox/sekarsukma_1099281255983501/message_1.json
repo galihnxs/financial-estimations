@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "sekarsukma"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788791550173,
+      "content": "sekarsukma replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sekarsukma",
+      "timestamp_ms": 1788791548838,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sekarsukma",
+  "is_still_participant": true,
+  "thread_path": "inbox/sekarsukma_1099281255983501",
+  "magic_words": [
+    
+  ]
+}

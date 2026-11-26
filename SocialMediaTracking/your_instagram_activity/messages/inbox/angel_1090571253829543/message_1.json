@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "angel"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "angel",
+      "timestamp_ms": 1791037286617,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "angel",
+      "timestamp_ms": 1791037285151,
+      "content": "hallo",
+      "share": {
+        "link": "https://www.instagram.com/p/DeBf4YLAGka/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "angel",
+  "is_still_participant": true,
+  "thread_path": "inbox/angel_1090571253829543",
+  "magic_words": [
+    
+  ]
+}

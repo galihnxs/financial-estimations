@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Muhammad Rizki Syahputra"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785470468928,
+      "content": "Muhammad Rizki Syahputra replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Muhammad Rizki Syahputra",
+      "timestamp_ms": 1785470468350,
+      "content": "Hai . Ini teknisnya gimana ya ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Muhammad Rizki Syahputra",
+  "is_still_participant": true,
+  "thread_path": "inbox/muhammadrizkisyahputra_1103720481984583",
+  "magic_words": [
+    
+  ]
+}

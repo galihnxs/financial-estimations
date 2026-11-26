@@ -1,0 +1,87 @@
+{
+  "participants": [
+    {
+      "name": "Amanda Nurshadrina"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787825103365,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/Dcih9MRsu33/?id=3972887161898986999_64868760354",
+        "share_text": "Curhat kelihatan sederhana, tapi di balik itu psikolog sedang memetakan banyak hal tentangmu.\n\n#temanjourney #psikolog #mindful",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787733332408,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3972102877623787167"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amanda Nurshadrina",
+      "timestamp_ms": 1786702579943,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amanda Nurshadrina",
+      "timestamp_ms": 1786702571380,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786702247396,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3963416094664955237"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786702211005,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962973395222672525"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786702204435,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962745680754281493"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amanda Nurshadrina",
+      "timestamp_ms": 1786702129440,
+      "share": {
+        "link": "https://www.instagram.com/stories/nurshamanda/3963467095968676935"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amanda Nurshadrina",
+  "is_still_participant": true,
+  "thread_path": "inbox/amandanurshadrina_1784576866274713",
+  "magic_words": [
+    
+  ]
+}

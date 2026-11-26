@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Faisal !"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788925937879,
+      "content": "Halo kak Faisal\u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk CareerMaxxing bulan September ini lagi ada special price dan kuotanya terbatas untuk 6 orang nih.\n\nKalau kakak tertarik, boleh langsung isi formnya di sini yaa:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "http://bit.ly/CareerMaxxing2026",
+        "share_text": "Halo kak Faisal\u00f0\u009f\u0091\u008b\u00f0\u009f\u008f\u00bb Untuk CareerMaxxing bulan September ini lagi ada special price dan kuotanya terbatas untuk 6 orang nih.\n\nKalau kakak tertarik, boleh langsung isi formnya di sini yaa:\nbit.ly/CareerMaxxing2026\n\nKalau mau tanya-tanya dulu juga boleh banget kok \u00f0\u009f\u0098\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788925287296,
+      "content": "Faisal ! replied to an ad. View ad(https://www.instagram.com/p/DdBuFBMAK5T/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Faisal !",
+      "timestamp_ms": 1788925286800,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Faisal !",
+  "is_still_participant": true,
+  "thread_path": "inbox/faisal_1391286926517843",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Fina Mairita"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fina Mairita",
+      "timestamp_ms": 1793943255840,
+      "content": "Selamat siang min, perkenalkan saya fina mairita founder zahin community",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fina Mairita",
+  "is_still_participant": true,
+  "thread_path": "message_requests/finamairita_1863196231782286",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

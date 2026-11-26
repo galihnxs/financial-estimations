@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "Ganes Ari Sujata"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1780327301603,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3909989208916413292"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970620267,
+      "content": "Halo Ganes, congrats yaah,\nlove your energy to learn,\nand welcome to our journey!\n\nKebetulan besok, Jumat, 29 Mei 2026 kita akan adakan briefing pukul 17.00 WITA, \nLink zoom nya akan dishare oleh Rana, admin kami yaa!\n\nSee youu!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970270315,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3906996036166662341"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1779970017482,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ganes Ari Sujata",
+  "is_still_participant": true,
+  "thread_path": "inbox/ganesarisujata_982504274185466",
+  "magic_words": [
+    
+  ]
+}

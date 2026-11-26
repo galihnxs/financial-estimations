@@ -1,0 +1,59 @@
+{
+  "participants": [
+    {
+      "name": "Raudha Ananda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Raudha Ananda",
+      "timestamp_ms": 1788143958466,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Raudha Ananda",
+      "timestamp_ms": 1788143958197,
+      "content": "okay. 082289036186",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788143821846,
+      "content": "Okee kak, untuk konsultasi online yaa \u00f0\u009f\u0098\u008a\n\nUntuk info biaya saat ini sedang ada penyesuaian, jadi biar nggak salah info aku bantu cekin detail dan jadwal psikolognya via WhatsApp ya kak \u00f0\u009f\u00a4\u008d\n\nBoleh share nomor WhatsApp yang bisa dihubungi ya, kak? \u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Raudha Ananda",
+      "timestamp_ms": 1788143479774,
+      "content": "online",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788143131383,
+      "content": "Halo Kak! Boleh banget \u00f0\u009f\u0098\u008a\nKakak rencana konsultasi online atau offline ya? Nanti Minjur bantu cek info biaya dan jadwal psikolog yang tersedia",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Raudha Ananda",
+      "timestamp_ms": 1787991453540,
+      "content": "halo kak mau tanya, untuk konsultasi dengan psikolog biayanya berapa ya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Raudha Ananda",
+  "is_still_participant": true,
+  "thread_path": "inbox/raudhaananda_1368347218285833",
+  "magic_words": [
+    
+  ]
+}

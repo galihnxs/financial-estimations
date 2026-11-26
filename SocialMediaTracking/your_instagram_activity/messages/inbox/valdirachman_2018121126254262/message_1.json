@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "Valdi Rachman"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773567051842,
+      "content": "Halo Kak Valdi! We\u00e2\u0080\u0099re really appreciate your permission to let us share you story yah\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0099\u008c\u00f0\u009f\u008f\u00bb thank you so much",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1773566876628,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DV5mlT2EuMO/?carousel_share_child_media_id=3853280645888533262_64868760354",
+        "share_text": "Halo teman seperjalanan!\n\nMeet Valdi, a consultant who constantly mobile for biztrip, dealing with product strategy, growth klien, also a new father.\nAt first, it was challenging for him buat balance antara kerjaan, keluarga and time for himself, but he learn to be all in.\nHow do you maintain work-life balance? Share di bawah ya! \u00f0\u009f\u0091\u0087\n\n#WorkLifeBalance #ConsultantLife #GrowthStrategy #20s #30s Career Mindful",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Valdi Rachman",
+  "is_still_participant": true,
+  "thread_path": "inbox/valdirachman_2018121126254262",
+  "magic_words": [
+    
+  ]
+}

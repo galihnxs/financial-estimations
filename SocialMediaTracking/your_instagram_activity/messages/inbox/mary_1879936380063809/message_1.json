@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "mary"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772547621894,
+      "content": "Siap kaak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mary",
+      "timestamp_ms": 1772463990154,
+      "content": "Mngkin lainkali ya. Trimksh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772458549414,
+      "content": "Takpapaa kaakk, \nuntuk report bisa dilakukan kapanpun\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc\u00f0\u009f\u0098\u008a Kak Mary mau melihat contoh laporannya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mary",
+      "timestamp_ms": 1772369723395,
+      "content": "Wadew sy kelewatan.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772244945928,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa memilih:\n\n\u00f0\u009f\u0094\u00b9 Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\natau\n\n\u00f0\u009f\u0094\u00b9 untuk hari Minggu, 1 Maret nanti : \n\nBundling asesmen + sesi konseling bersama Psikolog di\n\nbit.ly/CareerReadingPsikolog\n\nDari dua pilihan di atas, Kakak ingin ambil yang mana? \u00f0\u009f\u0098\u008a",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa memilih:\n\n\u00f0\u009f\u0094\u00b9 Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\natau\n\n\u00f0\u009f\u0094\u00b9 untuk hari Minggu, 1 Maret nanti : \n\nBundling asesmen + sesi konseling bersama Psikolog di\n\nbit.ly/CareerReadingPsikolog\n\nDari dua pilihan di atas, Kakak ingin ambil yang mana? \u00f0\u009f\u0098\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mary",
+      "timestamp_ms": 1772206148971,
+      "content": "Hello, can I get more info on this?",
+      "share": {
+        "link": "https://www.instagram.com/p/DTsbg4hAEAZ/"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "mary",
+  "is_still_participant": true,
+  "thread_path": "inbox/mary_1879936380063809",
+  "magic_words": [
+    
+  ]
+}

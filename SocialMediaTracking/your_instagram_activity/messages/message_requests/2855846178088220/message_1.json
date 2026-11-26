@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009f\u0094\u00ae\u00e2\u009c\u00a8"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009f\u0094\u00ae\u00e2\u009c\u00a8",
+      "timestamp_ms": 1785753292963,
+      "content": "Selamat sore kak \u00e2\u0080\u00a6 Jika saya ingin melamar tapi masih proses pembuatan SILP apa boleh?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009f\u0094\u00ae\u00e2\u009c\u00a8",
+  "is_still_participant": true,
+  "thread_path": "message_requests/2855846178088220",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

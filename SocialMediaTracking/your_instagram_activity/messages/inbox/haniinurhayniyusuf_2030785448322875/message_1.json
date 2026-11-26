@@ -1,0 +1,100 @@
+{
+  "participants": [
+    {
+      "name": "Hanii Nurhayni Yusuf"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hanii Nurhayni Yusuf",
+      "timestamp_ms": 1778155270960,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778154441552,
+      "content": "Semoga berdampak yaaah\u00f0\u009f\u0099\u008c\u00f0\u009f\u008f\u00bb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778154433927,
+      "content": "Alhamdulillahhh",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Hanii Nurhayni Yusuf"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hanii Nurhayni Yusuf",
+      "timestamp_ms": 1778153321705,
+      "content": "Terus kaya games lg baru kerjain lagi mana kknya jg interaktif bgt dan sabar pastinya",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hanii Nurhayni Yusuf",
+      "timestamp_ms": 1778153300176,
+      "content": "Jd kaya kt diajak main terus serius sesuai tujuan capacity building",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hanii Nurhayni Yusuf",
+      "timestamp_ms": 1778153279291,
+      "content": "Seru kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778152928599,
+      "content": "Terima kasih yaa! Bagaiaman sesi nya hari inii?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778152265811,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3891745550136149726"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Hanii Nurhayni Yusuf",
+      "timestamp_ms": 1778151990855,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hanii Nurhayni Yusuf",
+  "is_still_participant": true,
+  "thread_path": "inbox/haniinurhayniyusuf_2030785448322875",
+  "magic_words": [
+    
+  ]
+}

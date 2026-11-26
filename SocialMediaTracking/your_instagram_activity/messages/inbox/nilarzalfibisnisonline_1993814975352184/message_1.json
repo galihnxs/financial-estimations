@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Nila R Zalfi | Bisnis Online"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771394237564,
+      "content": "Selamat siangg Kak Nila, apakah ada yang bisa Teman Journey bantu?\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771393063115,
+      "content": "Hello, we are Teman Journey, biro psikologi in Tebet area. Our aim is to give you safe space and a learning space to be back again. We frequently create events and activation, and open to collaboration.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771393062568,
+      "content": "Nila R Zalfi | Bisnis Online replied to an ad. View ad(https://www.instagram.com/p/DUk-wjlgIHQ/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nila R Zalfi | Bisnis Online",
+      "timestamp_ms": 1771393061144,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nila R Zalfi | Bisnis Online",
+  "is_still_participant": true,
+  "thread_path": "inbox/nilarzalfibisnisonline_1993814975352184",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "participants": [
+    {
+      "name": "Diella Gracia | Child and Adolescent Psychologist"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1767088705027,
+      "content": "Ka diellaa, collab post yyyuk di Januari nanti",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100778454,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782248243062281929"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100677422,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245663816996431"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100646658,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245468496653199"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100628792,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245325781269011"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100595110,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782244990966698692"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Diella Gracia | Child and Adolescent Psychologist",
+  "is_still_participant": true,
+  "thread_path": "inbox/diellagraciachildandadolescentpsychologist_17908666074160355",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "participants": [
+    {
+      "name": "yasmin arfiananda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "yasmin arfiananda",
+      "timestamp_ms": 1770696308248,
+      "content": "Iya betul, terima kasih kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770695207979,
+      "content": "Siap Kakk, akan dimasukkan ke dalam grup peserta maksimal tgl 13 feb ini yaah Kaak\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770695182882,
+      "content": "Kak Yasminn, ini yang berkaitan dengan webinar 15 Februari nanti yaah?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yasmin arfiananda",
+      "timestamp_ms": 1770693763724,
+      "content": "Dari bca",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yasmin arfiananda",
+      "timestamp_ms": 1770693750852,
+      "photos": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/yasminarfiananda_1996581811739835/photos/1267265668833621.jpg",
+          "creation_timestamp": 1770693747
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770691825848,
+      "content": "Halo kak, sebelumnya boleh minjur tau pembayarannya dilakukan dimana, melalui apa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yasmin arfiananda",
+      "timestamp_ms": 1770628178564,
+      "content": "Kak aku udah daftar, isi form, bayar, nanti dihubungi atau akan ada notifikasi via email ya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yasmin arfiananda",
+  "is_still_participant": true,
+  "thread_path": "inbox/yasminarfiananda_1996581811739835",
+  "magic_words": [
+    
+  ]
+}

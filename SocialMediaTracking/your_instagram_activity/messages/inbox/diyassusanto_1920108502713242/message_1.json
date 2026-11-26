@@ -1,0 +1,54 @@
+{
+  "participants": [
+    {
+      "name": "Diyas Susanto"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772677356452,
+      "content": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw",
+      "share": {
+        "link": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw",
+        "share_text": "https://www.coreitera.com/packages/pkg-career-compass-complete/sample-report?fbclid=PAT01DUAQVyCVleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafUEAcml0mnjVAOvzFqZzp8B0Y7OwocFKL7YjCti55yOjUJSTBc6ObIklBcAA_aem_iWb6nbfpBHIt3SRGUy9ycw"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772677349238,
+      "content": "Silahkan di cek di link berikut ya kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Diyas Susanto",
+      "timestamp_ms": 1772621077455,
+      "content": "Boleh ka",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1772605522282,
+      "content": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\nKk Diyas apakah mau melihat contoh laporannyaa?",
+      "share": {
+        "link": "https://www.coreitera.com/career-compass",
+        "share_text": "Halo \u00f0\u009f\u0091\u008b\nTerima kasih sudah menghubungi Teman Journey.\n\nKakak bisa Registrasi asesmen Career Compass di\n\nhttps://www.coreitera.com/career-compass\n\nKk Diyas apakah mau melihat contoh laporannyaa?"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Diyas Susanto",
+  "is_still_participant": true,
+  "thread_path": "inbox/diyassusanto_1920108502713242",
+  "magic_words": [
+    
+  ]
+}

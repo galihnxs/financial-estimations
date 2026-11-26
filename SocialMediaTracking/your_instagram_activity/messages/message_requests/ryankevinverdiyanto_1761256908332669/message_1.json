@@ -1,0 +1,40 @@
+{
+  "participants": [
+    {
+      "name": "Ryan Kevin Verdiyanto"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Ryan Kevin Verdiyanto",
+      "timestamp_ms": 1784195542942,
+      "content": "Terima kasih sebelumnya\u00f0\u009f\u0099\u008f\u00f0\u009f\u0098\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ryan Kevin Verdiyanto",
+      "timestamp_ms": 1784195536111,
+      "content": "Perkenalkan, saya dengan Ryan. Saya sedang mencari bbrp opsi psikolog utk saya bisa mencurahkan sedikit beban dlm diri saya.\n\nBoleh saya tahu, Teman Journey melayani sesi psikologi utk masalah apa saja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ryan Kevin Verdiyanto",
+      "timestamp_ms": 1784195456347,
+      "content": "Halo.. Dengan Teman Journey?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ryan Kevin Verdiyanto",
+  "is_still_participant": true,
+  "thread_path": "message_requests/ryankevinverdiyanto_1761256908332669",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

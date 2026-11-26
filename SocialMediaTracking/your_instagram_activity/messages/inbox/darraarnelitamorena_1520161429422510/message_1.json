@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Darra Arnelita Morena"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786489760641,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961685643927682453"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Darra Arnelita Morena",
+      "timestamp_ms": 1786465640097,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Darra Arnelita Morena",
+  "is_still_participant": true,
+  "thread_path": "inbox/darraarnelitamorena_1520161429422510",
+  "magic_words": [
+    
+  ]
+}

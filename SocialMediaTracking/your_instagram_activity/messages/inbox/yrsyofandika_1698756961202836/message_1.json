@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "yrs.yofandika"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "yrs.yofandika",
+      "timestamp_ms": 1788699441671,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788699434193,
+      "content": "yrs.yofandika replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yrs.yofandika",
+      "timestamp_ms": 1788699433705,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yrs.yofandika",
+  "is_still_participant": true,
+  "thread_path": "inbox/yrsyofandika_1698756961202836",
+  "magic_words": [
+    
+  ]
+}

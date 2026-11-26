@@ -1,0 +1,54 @@
+{
+  "participants": [
+    {
+      "name": "fathma"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "fathma",
+      "timestamp_ms": 1787282055666,
+      "share": {
+        "link": "https://www.instagram.com/stories/inipatmaaaaa/3968331846383677548"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fathma",
+      "timestamp_ms": 1786618440039,
+      "share": {
+        "link": "https://www.instagram.com/stories/inipatmaaaaa/3962765080358113494"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fathma",
+      "timestamp_ms": 1786613340139,
+      "share": {
+        "link": "https://www.instagram.com/stories/inipatmaaaaa/3962722276831501724"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fathma",
+      "timestamp_ms": 1786525415208,
+      "share": {
+        "link": "https://www.instagram.com/stories/inipatmaaaaa/3961984707390974905"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fathma",
+  "is_still_participant": true,
+  "thread_path": "inbox/fathma_2276334246537740",
+  "magic_words": [
+    
+  ]
+}

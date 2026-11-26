@@ -1,0 +1,69 @@
+{
+  "participants": [
+    {
+      "name": "Dian Wisnuwardhani"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786754698874,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DcCehgOSPMJ/?id=3963864865776923401_64868760354",
+        "share_text": "Dian Wisnuwardhani M.Psi, Psikolog \nAdvisor Teman Journey, Dosen Psikologi UI,\nberbagi tentang pendekatan AI, Appreciative Inquiry, yaitu pendekatan pada apa yang menjadi kekuatan, bukan kekurangan dari suatu komunitas dan atau organisasi\n\n#AppreciativeInquiry #OrganizationalDevelopment",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dian Wisnuwardhani",
+      "timestamp_ms": 1786580403288,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786539963721,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962105913901459500"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786467093092,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786467079687,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961491208157715891"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786462916692,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961460127954028914"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dian Wisnuwardhani",
+  "is_still_participant": true,
+  "thread_path": "inbox/dianwisnuwardhani_1810304913472533",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Thohari"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778154711173,
+      "content": "Anda mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DYBw8-xkhWb/?carousel_share_child_media_id=3891606849829606811_64868760354",
+        "share_text": "Bersama Pak Thohari, M.Pd (Ketua Ikatan Pamong Belajar Indonesia), kita membedah bahwa tugas seorang Pamong Belajar lebih dari sekadar mengajar. Mereka adalah Agen Perubahan bagi mereka yang sering kali tak terlihat dalam radar pembangunan. \n\nPada sesi ini Pak Thohari juga menekan kan bahwa pendampingan yang berhasil adalah ketika komunitas tersebut akhirnya bisa melangkah mandiri.\n\n\u00e2\u0080\u008b#TemanJourney #PamongBelajar #PemberdayaanMasyarakat #LocalChampion #SocialImpact",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Thohari",
+      "timestamp_ms": 1777573123815,
+      "content": "Nuuuhuuunn kakakk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1777534742535,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3886487539872313731"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Thohari",
+  "is_still_participant": true,
+  "thread_path": "inbox/thohari_1958948848830359",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "\u00d1\u0095\u00cf\u0085\u00e2\u0084\u0093\u00d1\u0082\u00d0\u00bd\u00cf\u0083\u00ce\u00b7 \u00d1\u0095\u00ce\u00b1\u00d0\u00bd\u00ce\u00b1\u00ce\u00b7\u00d1\u0095\u00ce\u00b1"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d1\u0095\u00cf\u0085\u00e2\u0084\u0093\u00d1\u0082\u00d0\u00bd\u00cf\u0083\u00ce\u00b7 \u00d1\u0095\u00ce\u00b1\u00d0\u00bd\u00ce\u00b1\u00ce\u00b7\u00d1\u0095\u00ce\u00b1",
+      "timestamp_ms": 1791086528212,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00d1\u0095\u00cf\u0085\u00e2\u0084\u0093\u00d1\u0082\u00d0\u00bd\u00cf\u0083\u00ce\u00b7 \u00d1\u0095\u00ce\u00b1\u00d0\u00bd\u00ce\u00b1\u00ce\u00b7\u00d1\u0095\u00ce\u00b1",
+  "is_still_participant": true,
+  "thread_path": "inbox/zyltnsezanaeza_1170689732147009",
+  "magic_words": [
+    
+  ]
+}

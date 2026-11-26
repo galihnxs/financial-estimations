@@ -1,0 +1,30 @@
+{
+  "participants": [
+    {
+      "name": "I Komang Ariwibowo"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "I Komang Ariwibowo",
+      "timestamp_ms": 1777614497249,
+      "content": "Hay teman journey ..Sy komang dari BI NTB peserta TDW CBP Rupiah yg kemarin kegiatan di hotel Regis..mohon maaf foto2 kegiatan blm di share ya di link nya? Bit.ly/ModulDanSertifikat",
+      "share": {
+        "link": "http://bit.ly/ModulDanSertifikat",
+        "share_text": "Hay teman journey ..Sy komang dari BI NTB peserta TDW CBP Rupiah yg kemarin kegiatan di hotel Regis..mohon maaf foto2 kegiatan blm di share ya di link nya? Bit.ly/ModulDanSertifikat"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "I Komang Ariwibowo",
+  "is_still_participant": true,
+  "thread_path": "message_requests/ikomangariwibowo_2082306183168302",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

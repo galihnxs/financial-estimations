@@ -1,0 +1,56 @@
+{
+  "participants": [
+    {
+      "name": "@nyctonina's pov"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "@nyctonina's pov",
+      "timestamp_ms": 1788710936435,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "@nyctonina's pov",
+      "timestamp_ms": 1788710935955,
+      "content": "@nyctonina's mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc7t15hAZPn/?id=3979976311694267367_64868760354",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "@nyctonina's pov",
+      "timestamp_ms": 1788710924512,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "@nyctonina's pov",
+      "timestamp_ms": 1788710923844,
+      "content": "@nyctonina's mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/Dc7t15hAZPn/?id=3979976311694267367_64868760354",
+        "share_text": "Halo Teman! Send your CV before Monday, September 7th ya\u00f0\u009f\u00ab\u00b5\u00f0\u009f\u008f\u00bb\n\n#manado #batam #internship #volunteer #lowongan",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "@nyctonina's pov",
+  "is_still_participant": true,
+  "thread_path": "inbox/nyctoninaspov_28688305077429526",
+  "magic_words": [
+    
+  ]
+}

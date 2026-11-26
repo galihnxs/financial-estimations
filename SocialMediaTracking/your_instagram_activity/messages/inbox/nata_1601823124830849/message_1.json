@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "Nata"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788951017091,
+      "content": "Haloo kak \u00f0\u009f\u0098\u008a\nMinjur dengan senang hati membantu. Kakak sedang mencari informasi terkait layanan konseling psikolog? Atau ingin tanya yang lain \n\nBoleh ceritakan sedikit kebutuhan Kakak, nanti minjur bantu arahkan ya \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788938160338,
+      "content": "Nata replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nata",
+      "timestamp_ms": 1788938159853,
+      "content": "Bagaimana saya bisa mendapatkan bantuan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nata",
+  "is_still_participant": true,
+  "thread_path": "inbox/nata_1601823124830849",
+  "magic_words": [
+    
+  ]
+}

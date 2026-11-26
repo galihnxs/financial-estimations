@@ -1,0 +1,59 @@
+{
+  "participants": [
+    {
+      "name": "Aziz Abhi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787556826410,
+      "content": "Silahkan cek WA ya kak \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aziz Abhi",
+      "timestamp_ms": 1787556626521,
+      "content": "Boleh dibantu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aziz Abhi",
+      "timestamp_ms": 1787556616482,
+      "content": "Iyaa aku wa ga di bales",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787491843228,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1787491842286,
+      "content": "Selamat malam Kak, apakah ke 082321218313?\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Aziz Abhi",
+      "timestamp_ms": 1787422628694,
+      "content": "Min aku mau konsul kok ga bisa aku WhatsApp ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aziz Abhi",
+  "is_still_participant": true,
+  "thread_path": "inbox/azizabhi_28367999062886742",
+  "magic_words": [
+    
+  ]
+}

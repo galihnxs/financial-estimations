@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "PLAY! Court"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "PLAY! Court",
+      "timestamp_ms": 1778484669157,
+      "content": "Bisa Kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "PLAY! Court",
+      "timestamp_ms": 1778484667533,
+      "content": "Sewa raket padel : 65rb / session \nSewa raket pickleball : 50rb / session\n\nSewa bola padel & pickleball (isi 3pcs) : 30rb / session\n\nHarga ini adalah harga sewa per pinjam ya Kak bukan per jam",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778484133091,
+      "content": "Di tgl 14 mei nanti",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778484127483,
+      "content": "Boleh rental raket kaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1778484120860,
+      "content": "Haloo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "PLAY! Court",
+  "is_still_participant": true,
+  "thread_path": "inbox/playcourt_17947921989160355",
+  "magic_words": [
+    
+  ]
+}

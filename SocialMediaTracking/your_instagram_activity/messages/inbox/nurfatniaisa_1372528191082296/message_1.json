@@ -1,0 +1,45 @@
+{
+  "participants": [
+    {
+      "name": "nurfatniaisa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786529901172,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3962022351151983788"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nurfatniaisa",
+      "timestamp_ms": 1786508363956,
+      "share": {
+        "link": "https://www.instagram.com/stories/nurfatniaisa/3961841609197387368"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nurfatniaisa",
+      "timestamp_ms": 1786507578410,
+      "share": {
+        "link": "https://www.instagram.com/stories/nurfatniaisa/3961835065235910062"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nurfatniaisa",
+  "is_still_participant": true,
+  "thread_path": "inbox/nurfatniaisa_1372528191082296",
+  "magic_words": [
+    
+  ]
+}

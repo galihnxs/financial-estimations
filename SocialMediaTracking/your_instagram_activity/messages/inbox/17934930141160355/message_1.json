@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "."
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770951934152,
+      "content": "Halo Kak, bagaiman Teman Journey bisa membantu Kak Nisa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770950029457,
+      "content": ". replied to an ad. View ad(https://www.instagram.com/p/DUk-wjlgIHQ/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": ".",
+      "timestamp_ms": 1770950028744,
+      "content": "I need someone to talk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": ".",
+  "is_still_participant": true,
+  "thread_path": "inbox/17934930141160355",
+  "magic_words": [
+    
+  ]
+}

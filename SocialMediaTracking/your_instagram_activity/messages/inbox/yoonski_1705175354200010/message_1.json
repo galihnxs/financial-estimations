@@ -1,0 +1,48 @@
+{
+  "participants": [
+    {
+      "name": "yoonski"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1770717544076,
+      "content": "Luv",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yoonski",
+      "timestamp_ms": 1770705572343,
+      "content": "ih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yoonski",
+      "timestamp_ms": 1770704113715,
+      "content": "huft",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0098\u0082",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3829241688104290982"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yoonski",
+  "is_still_participant": true,
+  "thread_path": "inbox/yoonski_1705175354200010",
+  "magic_words": [
+    
+  ]
+}

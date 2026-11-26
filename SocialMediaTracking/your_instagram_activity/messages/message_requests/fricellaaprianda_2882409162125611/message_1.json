@@ -1,0 +1,31 @@
+{
+  "participants": [
+    {
+      "name": "Fricella Aprianda"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fricella Aprianda",
+      "timestamp_ms": 1786613230628,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fricella Aprianda",
+      "timestamp_ms": 1786530679305,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fricella Aprianda",
+  "is_still_participant": true,
+  "thread_path": "message_requests/fricellaaprianda_2882409162125611",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

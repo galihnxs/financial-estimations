@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "killah"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "killah",
+      "timestamp_ms": 1793966791622,
+      "content": "Jika iya apakah masih bisa apply min?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "killah",
+      "timestamp_ms": 1793966773118,
+      "content": "Assalamualaikum min, temanjourney sedang membuka paid interenship conten creator ya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "killah",
+  "is_still_participant": true,
+  "thread_path": "message_requests/killah_1445102097600043",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

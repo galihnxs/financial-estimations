@@ -1,0 +1,81 @@
+{
+  "participants": [
+    {
+      "name": "LeeYa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775702538185,
+      "content": "30 menit kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "LeeYa",
+      "timestamp_ms": 1775702475066,
+      "content": "Berapa menit ya kak sesi konseling nya ?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775699875827,
+      "content": "Jadwal terdekat di hari Jumat, 10 April, jam 19.30 wib ini yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "LeeYa",
+      "timestamp_ms": 1775699480320,
+      "content": "Jadwalnya apa bisa fleksibel kak )",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1775699446207,
+      "content": "Betul kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "LeeYa",
+      "timestamp_ms": 1775697890205,
+      "content": "Baik kak, jdi di room hanya saya dan psikolog ya ? Tidak dengan peserta lain",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771822240138,
+      "content": "Haloo kak, minjur izin update  untuk slot yang tersedia sisa 2 lagi aja yaa kak, boleh minjur bantu kalau ada kendala aksesnya ya kak \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771603905713,
+      "content": "1 on 1 untuk 6 slots yaah, jadi \nSlot pertama 1 on 1\nSlot kedua 1 on 1\nbegitu seterusnya\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "LeeYa",
+      "timestamp_ms": 1771602796649,
+      "content": "Selamat malam kak, mau nanya perihal career reading tersebut. Saya bingung apakah acaranya 1 on 1 atau tidak ? Karena tertulis 6 orang",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "LeeYa",
+  "is_still_participant": true,
+  "thread_path": "inbox/leeya_18090085349138563",
+  "magic_words": [
+    
+  ]
+}

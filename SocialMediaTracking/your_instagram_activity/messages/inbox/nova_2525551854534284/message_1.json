@@ -1,0 +1,70 @@
+{
+  "participants": [
+    {
+      "name": "Nova"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nova",
+      "timestamp_ms": 1785464321229,
+      "content": "Domisili bekasi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460557830,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nova",
+      "timestamp_ms": 1785430640191,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nova",
+      "timestamp_ms": 1785430639392,
+      "content": "Nova mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DbaBKsYAMN8/?id=3952476755859653500_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nova",
+      "timestamp_ms": 1785430638435,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nova",
+      "timestamp_ms": 1785430637175,
+      "content": "Nova mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DbaBKsYAMN8/?id=3952476755859653500_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nova",
+  "is_still_participant": true,
+  "thread_path": "inbox/nova_2525551854534284",
+  "magic_words": [
+    
+  ]
+}

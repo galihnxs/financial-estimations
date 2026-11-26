@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "sarah m"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788697066259,
+      "content": "sarah m replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sarah m",
+      "timestamp_ms": 1788697065360,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sarah m",
+  "is_still_participant": true,
+  "thread_path": "inbox/sarahm_1400074184818557",
+  "magic_words": [
+    
+  ]
+}

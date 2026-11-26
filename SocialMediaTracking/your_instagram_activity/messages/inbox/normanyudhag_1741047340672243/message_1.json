@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Norman Yudha G"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Norman Yudha G",
+      "timestamp_ms": 1781070864511,
+      "content": "siang admin, saya mau tanya, apakah temanjourney bisa melaksanakan pelatihan public speaking",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Norman Yudha G",
+  "is_still_participant": true,
+  "thread_path": "inbox/normanyudhag_1741047340672243",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Aco Tenriyagelli"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1792298717807,
+      "content": "Titip satu co\u00e2\u0098\u009d\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Aco Tenriyagelli",
+  "is_still_participant": true,
+  "thread_path": "inbox/acotenriyagelli_1753137985727729",
+  "magic_words": [
+    
+  ]
+}

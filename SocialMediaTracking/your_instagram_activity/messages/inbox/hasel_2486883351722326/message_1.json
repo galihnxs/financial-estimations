@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "\u00ed\u0095\u0098\u00ec\u0085\u0080"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+      "timestamp_ms": 1788709011991,
+      "content": "Hii kak saya tertarik menjadi teman volunteers apakah bisa dijelaskan bagaimana sistematisnya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+      "timestamp_ms": 1788708788362,
+      "content": "Berapa lama durasi kerja?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+      "timestamp_ms": 1788708787635,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+      "timestamp_ms": 1788708786231,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788708781129,
+      "content": "\u00ed\u0095\u0098\u00ec\u0085\u0080 replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+      "timestamp_ms": 1788708780542,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00ed\u0095\u0098\u00ec\u0085\u0080",
+  "is_still_participant": true,
+  "thread_path": "inbox/hasel_2486883351722326",
+  "magic_words": [
+    
+  ]
+}

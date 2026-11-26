@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "velvetmoon"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788685070644,
+      "content": "Menyapa teman, dan bertanya apa kabar? Bisa jadi langkah yang terlihat kecil namun berarti\u00f0\u009f\u00a4\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788673652904,
+      "content": "mell-mell replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "velvetmoon",
+      "timestamp_ms": 1788673652457,
+      "content": "Apa yang dapat aku lakukan untuk membantu teman?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "velvetmoon",
+  "is_still_participant": true,
+  "thread_path": "inbox/velvetmoon_1547297863332277",
+  "magic_words": [
+    
+  ]
+}

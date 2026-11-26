@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Beruang Laut"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788599203419,
+      "content": "Beruang Laut replied to an ad. View ad(https://www.instagram.com/p/Dc4_I5mgBEo/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Beruang Laut",
+      "timestamp_ms": 1788599202667,
+      "content": "Bagaimana saya bisa mendapatkan bantuan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Beruang Laut",
+  "is_still_participant": true,
+  "thread_path": "inbox/beruanglaut_3164661490386264",
+  "magic_words": [
+    
+  ]
+}

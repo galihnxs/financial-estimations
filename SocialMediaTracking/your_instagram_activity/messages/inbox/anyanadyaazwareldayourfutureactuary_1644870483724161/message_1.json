@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Anya | Nadya Azwarelda | Your Future Actuary"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786489905114,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961686843825719477"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Anya | Nadya Azwarelda | Your Future Actuary",
+      "timestamp_ms": 1786487268024,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Anya | Nadya Azwarelda | Your Future Actuary",
+  "is_still_participant": true,
+  "thread_path": "inbox/anyanadyaazwareldayourfutureactuary_1644870483724161",
+  "magic_words": [
+    
+  ]
+}

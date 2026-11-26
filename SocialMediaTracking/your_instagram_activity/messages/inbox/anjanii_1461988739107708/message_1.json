@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "AnJanii"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791016675285,
+      "content": "Haloo Kak! \n\u00f0\u009f\u0093\u00a9 Untuk apply, kirim CV + case study sesuai posisi ke info@temanjourney.id dengan CC temanjourney2023@gmail.com.\n\nPendaftaran sampai 5 Oktober 2026 yaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791016547809,
+      "content": "AnJanii replied to an ad. View ad(https://www.instagram.com/p/DeBf4YLAGka/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "AnJanii",
+      "timestamp_ms": 1791016547354,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "AnJanii",
+  "is_still_participant": true,
+  "thread_path": "inbox/anjanii_1461988739107708",
+  "magic_words": [
+    
+  ]
+}

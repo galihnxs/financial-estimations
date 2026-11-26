@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Alya H"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1782086368778,
+      "content": "Saat sudah selesai berjeda, jika mau bergerak temukan karir yang cocok, atau jurusan yang sesuai dengan kita, untuk coba lagi di next batch atau justru pivot, sebaiknya perlu Career Compass",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Alya H",
+      "timestamp_ms": 1782036064515,
+      "content": "kak maksudnya paket bergerak kembali itu apa ya Kak?",
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3923619828930360331"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Alya H",
+  "is_still_participant": true,
+  "thread_path": "inbox/alyah_871342846026759",
+  "magic_words": [
+    
+  ]
+}

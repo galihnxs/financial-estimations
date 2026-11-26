@@ -1,0 +1,40 @@
+{
+  "participants": [
+    {
+      "name": "I Gede Agus Iwan Saputra Kori"
+    },
+    {
+      "name": "GIVEAWAY TIAP HARI"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "NI KADEK PRAVITA LINA SARI",
+      "timestamp_ms": 1774283741877,
+      "content": "NI KADEK PRAVITA LINA SARI left the group.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "NI KADEK PRAVITA LINA SARI",
+      "timestamp_ms": 1774215314658,
+      "content": "https://www.tiktok.com/@iky_r.07/video/7619626839530540309?_r=1&u_code=delgmmf37j3100&region=ID&mid=7458657737413577488&preview_pb=0&sharer_language=id&_d=edbf59a07h5i01&share_item_id=7619626839530540309&source=h5_t&timestamp=1774213475&user_id=6879990676085097474&sec_user_id=MS4wLjABAAAAG5nBkoBsq4nVW4KsRZnoLC-Dcj1TfQBlpiwkm3CKV3mLF0EOg-dlL_IH302gXS3m&item_author_type=2&social_share_type=0&utm_source=instagram_dm&utm_campaign=client_share&utm_medium=android&share_iid=7616739659574249236&share_link_id=68d62986-12d8-4338-8955-00dc41af9700&share_app_id=1180&ugbiz_name=MAIN&ug_btm=b2878%2Cb2878&link_reflow_popup_iteration_sharer=%7B%22click_empty_to_play%22%3A1%2C%22dynamic_cover%22%3A1%2C%22follow_to_play_duration%22%3A-1.0%2C%22profile_clickable%22%3A1%7D&enable_checksum=1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "I Gede Agus Iwan Saputra Kori and GIVEAWAY TIAP HARI",
+  "is_still_participant": true,
+  "thread_path": "message_requests/igedeagusiwansaputrakoriandgiveawaytiaphari_9861387377261470",
+  "magic_words": [
+    
+  ],
+  "joinable_mode": {
+    "mode": 1,
+    "link": ""
+  },
+  "is_pending": true
+}

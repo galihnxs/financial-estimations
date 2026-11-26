@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Dolfan"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Dolfan",
+      "timestamp_ms": 1786487657540,
+      "share": {
+        "link": "https://www.instagram.com/stories/dolfanweik/3961667942219910951"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dolfan",
+      "timestamp_ms": 1786487607579,
+      "share": {
+        "link": "https://www.instagram.com/stories/dolfanweik/3961667455898798612"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dolfan",
+      "timestamp_ms": 1786487606853,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dolfan",
+  "is_still_participant": true,
+  "thread_path": "message_requests/dolfan_1381567620573980",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

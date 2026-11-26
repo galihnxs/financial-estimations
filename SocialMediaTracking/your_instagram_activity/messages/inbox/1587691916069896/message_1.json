@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af",
+      "timestamp_ms": 1785460792047,
+      "content": "Aku tertarik yang di jakarta kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785460584391,
+      "content": "Selamat pagi Kak,\nkalau boleh tahu domisili di mana dan tertarik untuk kegiatan di tanggal berapa?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1785429375643,
+      "content": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af replied to an ad. View ad(https://www.instagram.com/p/DbaBKsYAMN8/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af",
+      "timestamp_ms": 1785429370557,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af",
+      "timestamp_ms": 1785429369923,
+      "content": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af mengirim lampiran.",
+      "share": {
+        "link": "https://www.instagram.com/p/DbaBKsYAMN8/?id=3952476755859653500_64868760354",
+        "share_text": "",
+        "original_content_owner": "temanjourney_id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009f\u0090\u00bb\u00f0\u009f\u008d\u00af",
+  "is_still_participant": true,
+  "thread_path": "inbox/1587691916069896",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "Universitas Katolik Indonesia Atma Jaya"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Universitas Katolik Indonesia Atma Jaya",
+      "timestamp_ms": 1767843617035,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Universitas Katolik Indonesia Atma Jaya",
+      "timestamp_ms": 1767843616234,
+      "content": "di nomor whatsapp 0852-8183-2852",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Universitas Katolik Indonesia Atma Jaya",
+      "timestamp_ms": 1767843604398,
+      "content": "Kakak bisa menghubungi Biro Kemahasiswaan terlebih dahulu ya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Universitas Katolik Indonesia Atma Jaya",
+      "timestamp_ms": 1767843567355,
+      "content": "Hai #SahabatAtma, terima kasih telah menghubungi kami",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1766285909351,
+      "content": "Haloo aku dari Biro Psikologi Teman Journey mau share kesempatan untuk internship, aku bisa mengontak ke siapa kah?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Universitas Katolik Indonesia Atma Jaya",
+  "is_still_participant": true,
+  "thread_path": "inbox/universitaskatolikindonesiaatmajaya_1813216443414432",
+  "magic_words": [
+    
+  ]
+}

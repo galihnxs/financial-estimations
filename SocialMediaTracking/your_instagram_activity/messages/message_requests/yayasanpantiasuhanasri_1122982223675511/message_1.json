@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Yayasan Panti asuhan asri"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1794979598841,
+      "content": "",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yayasan Panti asuhan asri",
+      "timestamp_ms": 1794979596050,
+      "content": "Shalom Bapak Ibu\u00f0\u009f\u0099\u008f\u00e2\u009d\u00a4\u00ef\u00b8\u008f\n\nMohon maaf bapak ibu menggagu waktu bapak ibu sejenak.. \u00f0\u009f\u0099\u008f\n\nKami anak-anak dari Panti asuhan Asri\nMemohon kasih dan ulurun tangan bapak ibu donatur yang berhati mulia untuk meringankan beban kami untuk biaya kebutuhan dan perlengkapan sekolah anak-anak kita ini yang tinggal di Panti Asuhan.\u00f0\u009f\u0099\u008f\u00f0\u009f\u00a5\u00ba\n\nBesar kecil donasinya sangat berarti bagi kami anak yatim-piatu bapak ibu. \u00f0\u009f\u0099\u008f\u00f0\u009f\u00a5\u00ba\nTuhan Memberkati Amin.. \u00f0\u009f\u0099\u008f\u00e2\u009d\u00a4\u00ef\u00b8\u008f\n\nHp/wa: 082385486817\n\nBri.108701001312560 An. Yayasan\n\nJl. No. 108 Mapilindo Tegal Rejo\nKecamatan medan perjuangan\nSumatera Utara",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yayasan Panti asuhan asri",
+  "is_still_participant": true,
+  "thread_path": "message_requests/yayasanpantiasuhanasri_1122982223675511",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

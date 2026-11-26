@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "\u00d8\u00b9\u00d8\u00b2\u00d9\u008a\u00d8\u00b2\u00d8\u00a9"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791170780977,
+      "content": "Halo kak, informasi terkait apa yang bisa Minjur bantu?\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791127818265,
+      "content": "\u00e2\u0080\u008e\u00e2\u0080\u008e\u00d8\u00b9\u00d8\u00b2\u00d9\u008a\u00d8\u00b2\u00d8\u00a9\u00e2\u0080\u008e replied to an ad. View ad(https://www.instagram.com/p/DeELzpKgnix/)\u00e2\u0080\u008e",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00b9\u00d8\u00b2\u00d9\u008a\u00d8\u00b2\u00d8\u00a9",
+      "timestamp_ms": 1791127817762,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u0080\u008e\u00d8\u00b9\u00d8\u00b2\u00d9\u008a\u00d8\u00b2\u00d8\u00a9\u00e2\u0080\u008e",
+  "is_still_participant": true,
+  "thread_path": "inbox/zyzt_807056445834763",
+  "magic_words": [
+    
+  ]
+}

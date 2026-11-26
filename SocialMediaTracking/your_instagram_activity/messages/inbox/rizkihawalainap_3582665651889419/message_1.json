@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "Rizki Hawalaina P"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Rizki Hawalaina P",
+      "timestamp_ms": 1786490155372,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786489783124,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Rizki Hawalaina P"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961685828066005872"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rizki Hawalaina P",
+      "timestamp_ms": 1786466897391,
+      "share": {
+        "link": "https://www.instagram.com/stories/rizki_hawalaina/3961493800932676474"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rizki Hawalaina P",
+  "is_still_participant": true,
+  "thread_path": "inbox/rizkihawalainap_3582665651889419",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "youngbahlil"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788688358077,
+      "content": "youngbahlil replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "youngbahlil",
+      "timestamp_ms": 1788688357612,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "youngbahlil",
+  "is_still_participant": true,
+  "thread_path": "inbox/youngbahlil_3247646445445073",
+  "magic_words": [
+    
+  ]
+}

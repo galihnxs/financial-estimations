@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "echaamodeong"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788707609295,
+      "content": "echaamodeong replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "echaamodeong",
+      "timestamp_ms": 1788707608718,
+      "content": "Bagaimana cara melamar?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "echaamodeong",
+  "is_still_participant": true,
+  "thread_path": "inbox/echaamodeong_1590753439268362",
+  "magic_words": [
+    
+  ]
+}

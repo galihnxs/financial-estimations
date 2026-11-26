@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "name": "Hery Setiawan Natsir"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Hery Setiawan Natsir",
+      "timestamp_ms": 1786487216231,
+      "share": {
+        "link": "https://www.instagram.com/stories/herysetiawannatsir/3961664184870150092"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Hery Setiawan Natsir",
+  "is_still_participant": true,
+  "thread_path": "message_requests/herysetiawannatsir_2030099890953158",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

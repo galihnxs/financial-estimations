@@ -1,0 +1,57 @@
+{
+  "participants": [
+    {
+      "name": "Rizch"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771765392172,
+      "content": "Slotnya tinggal 2 lagi yaah Kaa\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771765330262,
+      "content": "Bisa langsung akses ke sini kaak\n\nbit.ly/CareerReadingPsikolog yaah\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "share": {
+        "link": "http://bit.ly/CareerReadingPsikolog",
+        "share_text": "Bisa langsung akses ke sini kaak\n\nbit.ly/CareerReadingPsikolog yaah\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771765285160,
+      "content": "Halo kaak paket asesmen sudah termasuk exclusive report dan sesi konseling bersama Psikolog yaah\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rizch",
+      "timestamp_ms": 1771753285383,
+      "content": "Halo, ada info selengkapnya?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Rizch",
+      "timestamp_ms": 1771753284357,
+      "content": "Rizch mengirim lampiran.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Rizch",
+  "is_still_participant": true,
+  "thread_path": "inbox/rizch_18002925749850414",
+  "magic_words": [
+    
+  ]
+}

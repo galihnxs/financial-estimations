@@ -1,0 +1,30 @@
+{
+  "participants": [
+    {
+      "name": "Coffee at Nowhere"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Coffee at Nowhere",
+      "timestamp_ms": 1791039210368,
+      "content": "Hallo kaa.. tempat kita meeting room nya tenanf. Cocok buat workshop kaka..\nKita lg ada support komunitaa dengan kasih free venue.\nHanya minimu charge saja (di sesuaikan dengan jumlah peserta) ataupun mau dibuatkan bundling makanan dan minuman",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Coffee at Nowhere",
+  "is_still_participant": true,
+  "thread_path": "message_requests/coffeeatnowhere_4754144951538383",
+  "magic_words": [
+    
+  ],
+  "joinable_mode": {
+    "mode": 1,
+    "link": ""
+  },
+  "is_pending": true
+}

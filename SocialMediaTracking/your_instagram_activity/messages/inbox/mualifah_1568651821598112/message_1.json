@@ -1,0 +1,54 @@
+{
+  "participants": [
+    {
+      "name": "Mu'alifah"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Mu'alifah",
+      "timestamp_ms": 1786492034288,
+      "share": {
+        "link": "https://www.instagram.com/stories/siti_mualifah25/3961704307531315474"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mu'alifah",
+      "timestamp_ms": 1786491964728,
+      "share": {
+        "link": "https://www.instagram.com/stories/siti_mualifah25/3961704040253426954"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mu'alifah",
+      "timestamp_ms": 1786491813174,
+      "share": {
+        "link": "https://www.instagram.com/stories/siti_mualifah25/3961702813209829310"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Mu'alifah",
+      "timestamp_ms": 1786487888680,
+      "share": {
+        "link": "https://www.instagram.com/stories/siti_mualifah25/3961669781413283409"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Mu'alifah",
+  "is_still_participant": true,
+  "thread_path": "inbox/mualifah_1568651821598112",
+  "magic_words": [
+    
+  ]
+}

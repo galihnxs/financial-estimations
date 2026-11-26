@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "masshyyii"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791038249693,
+      "content": "Remote working + ada 2 hari WFO Free Lunch di Tebet tiap bulan + 1.000k / bulan",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "masshyyii",
+      "timestamp_ms": 1791037909071,
+      "content": "terkait internship apakah harus wfo dan apakah ada benefit yang bisa dijelaskan?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1791028102622,
+      "content": "Haloo, ada yang bisa Minjur bantu?\u00f0\u009f\u0098\u008a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "masshyyii",
+      "timestamp_ms": 1791026502328,
+      "content": "Hello, can I get more info on this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "masshyyii",
+  "is_still_participant": true,
+  "thread_path": "inbox/masshyyii_946902655164172",
+  "magic_words": [
+    
+  ]
+}

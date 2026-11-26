@@ -1,0 +1,36 @@
+{
+  "participants": [
+    {
+      "name": "Dewi Dewi"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786490190516,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961689232934858704"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dewi Dewi",
+      "timestamp_ms": 1786490088921,
+      "share": {
+        "link": "https://www.instagram.com/stories/dewiisdimo/3961688105950618870"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dewi Dewi",
+  "is_still_participant": true,
+  "thread_path": "inbox/dewidewi_1018323357693410",
+  "magic_words": [
+    
+  ]
+}

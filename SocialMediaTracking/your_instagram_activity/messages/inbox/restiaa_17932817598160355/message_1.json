@@ -1,0 +1,73 @@
+{
+  "participants": [
+    {
+      "name": "Restia A"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Restia A",
+      "timestamp_ms": 1769249978188,
+      "content": "Yes you too\u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769249963017,
+      "content": "Have a good day yaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769249955912,
+      "content": "Terima kasih Kak Restii\u00f0\u009f\u0092\u0095",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Restia A",
+      "timestamp_ms": 1769249917966,
+      "content": "Baik kak...Kita jg sangat open jika ada ajakan kerjasama dari Teman Journey. Terima kasih atas feedbacknya kak",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1769238147444,
+      "content": "Halo Kak Restia, salam kenal \u00f0\u009f\u0098\u008a\nTerima kasih banyak atas ketertarikannya mengajak Teman Journey sebagai community partner Keluarga Tunas & Gembira Parenting.\n\nUntuk saat ini, kami mohon maaf belum dapat berpartisipasi sebagai community partner dikarenakan agenda yang padat. Namun, Teman Journey sangat mengapresiasi ajakannya dan dengan senang hati terbuka untuk kemungkinan kolaborasi di kesempatan selanjutnya yaa \u00e2\u0098\u00ba\u00f0\u009f\u0099\u008c\n\nSemoga ke depannya kita bisa berdiskusi dan bekerja sama ya, Kak. Terima kasih banyak\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Restia A",
+      "timestamp_ms": 1769237435391,
+      "content": "Perkenalkan saya Restia mewakili Keluarga Tunas & Gembira Parenting. \n\nKami ingin mengajak Teman Journey menjadi community partner kami. Apakah boleh berdiskusi lebih lanjut?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Restia A",
+      "timestamp_ms": 1769237423891,
+      "content": "Selamat siang Teman Journey",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Restia A",
+  "is_still_participant": true,
+  "thread_path": "inbox/restiaa_17932817598160355",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Fin16"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fin16",
+      "timestamp_ms": 1785759248347,
+      "content": "Malam ijin info utk lamaran apakah masih ada karena saya ga busa buka link nya makasih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fin16",
+  "is_still_participant": true,
+  "thread_path": "message_requests/fin16_1049752364474750",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

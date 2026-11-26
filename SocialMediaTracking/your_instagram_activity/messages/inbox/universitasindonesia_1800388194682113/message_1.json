@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Universitas Indonesia"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1771042250958,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3832102459427413469"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Universitas Indonesia",
+  "is_still_participant": true,
+  "thread_path": "inbox/universitasindonesia_1800388194682113",
+  "magic_words": [
+    
+  ]
+}

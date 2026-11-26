@@ -1,0 +1,127 @@
+{
+  "participants": [
+    {
+      "name": "Amalia Fathiyah Zulfa"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765366740311,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765351039205,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Amalia Fathiyah Zulfa"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3784361135102406779"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103186050,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103181172,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103174987,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103170885,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103166683,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Amalia Fathiyah Zulfa",
+      "timestamp_ms": 1765103016618,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100803501,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782248670948365497"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100677434,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245663816996431"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100646641,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245468496653199"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100628742,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782245325781269011"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1765100595000,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3782244990966698692"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Amalia Fathiyah Zulfa",
+  "is_still_participant": true,
+  "thread_path": "inbox/amaliafathiyahzulfa_1826626565394272",
+  "magic_words": [
+    
+  ]
+}

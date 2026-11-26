@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "_G32"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1788690134488,
+      "content": "_G32 replied to an ad. View ad(https://www.instagram.com/p/Dc7t15hAZPn/)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "_G32",
+      "timestamp_ms": 1788690134009,
+      "content": "Apa saja tugas utama?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "_G32",
+  "is_still_participant": true,
+  "thread_path": "inbox/_g32_1388454263475472",
+  "magic_words": [
+    
+  ]
+}

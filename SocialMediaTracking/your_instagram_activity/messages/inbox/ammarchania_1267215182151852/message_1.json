@@ -1,0 +1,108 @@
+{
+  "participants": [
+    {
+      "name": "Ammar Chania"
+    },
+    {
+      "name": "Teman Journey | Biro Psikologi"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786655959803,
+      "content": "In Shaa Allah, semangat selalu.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786636470843,
+      "content": "Semangat kakk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786635973877,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "Teman Journey | Biro Psikologi"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/stories/ammarchania/3962911960396367199"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786507835220,
+      "share": {
+        "link": "https://www.instagram.com/stories/ammarchania/3961836937548070566"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786489691015,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961685040778368972"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Teman Journey | Biro Psikologi",
+      "timestamp_ms": 1786489680334,
+      "share": {
+        "link": "https://www.instagram.com/stories/temanjourney_id/3961684979138837334"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786464498786,
+      "share": {
+        "link": "https://www.instagram.com/stories/ammarchania/3961473620618905119"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786462761192,
+      "share": {
+        "link": "https://www.instagram.com/stories/ammarchania/3961459157672510529"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1786462574732,
+      "share": {
+        "link": "https://www.instagram.com/stories/ammarchania/3961457497882112111"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Ammar Chania",
+      "timestamp_ms": 1782255270806,
+      "content": "Assalamu'alaikum \nKak, saya Ammar peserta Bootcamp CBP Rupiah Cirebon. izin follow ya. \u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ammar Chania",
+  "is_still_participant": true,
+  "thread_path": "inbox/ammarchania_1267215182151852",
+  "magic_words": [
+    
+  ]
+}
