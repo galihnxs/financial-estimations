@@ -1,0 +1,892 @@
+{
+ "source": "output/lines_classified.csv",
+ "lines": 435,
+ "missing_months": [
+  "2026-07"
+ ],
+ "total_2025": 250.9,
+ "total_2026": 410.93,
+ "months_2026": 10,
+ "avg_month_2026": 41.09,
+ "total_all": 661.83,
+ "months_all": 16,
+ "lines_2026": [
+  {
+   "code": "D1",
+   "name": "Lead facilitators and speakers",
+   "rp_m": 122.78,
+   "share": 0.2988
+  },
+  {
+   "code": "P1",
+   "name": "Founder salary (director)",
+   "rp_m": 97.0,
+   "share": 0.2361
+  },
+  {
+   "code": "P2",
+   "name": "Staff pay",
+   "rp_m": 51.43,
+   "share": 0.1251
+  },
+  {
+   "code": "D6",
+   "name": "Program travel",
+   "rp_m": 24.36,
+   "share": 0.0593
+  },
+  {
+   "code": "D2",
+   "name": "Event crew and PMs",
+   "rp_m": 16.6,
+   "share": 0.0404
+  },
+  {
+   "code": "D3",
+   "name": "Judges and assessors",
+   "rp_m": 14.16,
+   "share": 0.0345
+  },
+  {
+   "code": "A1",
+   "name": "One-off fit-out and furniture",
+   "rp_m": 12.91,
+   "share": 0.0314
+  },
+  {
+   "code": "D4",
+   "name": "Psychologist sessions",
+   "rp_m": 11.34,
+   "share": 0.0276
+  },
+  {
+   "code": "O1",
+   "name": "Office rent and running",
+   "rp_m": 10.0,
+   "share": 0.0243
+  },
+  {
+   "code": "D5",
+   "name": "Coreitera assessments",
+   "rp_m": 9.96,
+   "share": 0.0242
+  },
+  {
+   "code": "P3",
+   "name": "Interns",
+   "rp_m": 9.0,
+   "share": 0.0219
+  },
+  {
+   "code": "T2",
+   "name": "Training and certification",
+   "rp_m": 7.61,
+   "share": 0.0185
+  },
+  {
+   "code": "D7",
+   "name": "Materials",
+   "rp_m": 5.9,
+   "share": 0.0144
+  },
+  {
+   "code": "M2",
+   "name": "Brand events, PR, tickets",
+   "rp_m": 3.52,
+   "share": 0.0086
+  },
+  {
+   "code": "U1",
+   "name": "Unclear (to confirm)",
+   "rp_m": 3.0,
+   "share": 0.0073
+  },
+  {
+   "code": "S1",
+   "name": "Software and subscriptions",
+   "rp_m": 2.86,
+   "share": 0.0069
+  },
+  {
+   "code": "G1",
+   "name": "Non-program travel",
+   "rp_m": 2.61,
+   "share": 0.0064
+  },
+  {
+   "code": "M1",
+   "name": "Paid ads",
+   "rp_m": 2.5,
+   "share": 0.0061
+  },
+  {
+   "code": "O2",
+   "name": "Office supplies",
+   "rp_m": 1.29,
+   "share": 0.0031
+  },
+  {
+   "code": "D8",
+   "name": "Sales commission",
+   "rp_m": 1.22,
+   "share": 0.003
+  },
+  {
+   "code": "M3",
+   "name": "Merchandise and brand materials",
+   "rp_m": 0.57,
+   "share": 0.0014
+  },
+  {
+   "code": "O3",
+   "name": "Bank and admin",
+   "rp_m": 0.31,
+   "share": 0.0008
+  }
+ ],
+ "top8_share_2026": 0.8531,
+ "groups_2026": {
+  "1. Direct delivery": 206.32,
+  "2. People (fixed)": 157.43,
+  "3. Sales & marketing": 6.59,
+  "4. Software & subscriptions": 2.86,
+  "5. Office & facilities": 11.6,
+  "6. One-off assets & fit-out": 12.91,
+  "7. Team & capability": 7.61,
+  "8. General & admin": 2.61,
+  "9. Unclear - confirm": 3.0
+ },
+ "behaviour_2026": {
+  "Fixed": 171.88,
+  "Variable": 206.32,
+  "Unknown": 3.0,
+  "Discretionary": 16.82,
+  "One-off": 12.91
+ },
+ "delivery_2026": 206.32,
+ "people_2026": 157.43,
+ "marketing_2026": 6.59,
+ "marketing_2026_split": {
+  "M1": 2.5,
+  "M2": 3.52,
+  "M3": 0.57
+ },
+ "marketing_all": 8.69,
+ "software_2026": 2.86,
+ "training_2026": 7.61,
+ "office_2026": 11.6,
+ "months": [
+  {
+   "month": "2025-07",
+   "label": "Jul 25",
+   "missing": false,
+   "total": 53.97,
+   "fixed": 2.0,
+   "delivery": 48.85,
+   "selling": 0.0,
+   "other": 3.12
+  },
+  {
+   "month": "2025-08",
+   "label": "Aug 25",
+   "missing": false,
+   "total": 39.91,
+   "fixed": 3.24,
+   "delivery": 35.87,
+   "selling": 0.8,
+   "other": 0.0
+  },
+  {
+   "month": "2025-09",
+   "label": "Sep 25",
+   "missing": false,
+   "total": 38.96,
+   "fixed": 16.74,
+   "delivery": 20.91,
+   "selling": 1.3,
+   "other": 0.0
+  },
+  {
+   "month": "2025-10",
+   "label": "Oct 25",
+   "missing": false,
+   "total": 52.38,
+   "fixed": 18.52,
+   "delivery": 33.86,
+   "selling": 0.0,
+   "other": 0.0
+  },
+  {
+   "month": "2025-11",
+   "label": "Nov 25",
+   "missing": false,
+   "total": 28.45,
+   "fixed": 18.38,
+   "delivery": 1.57,
+   "selling": 0.0,
+   "other": 8.5
+  },
+  {
+   "month": "2025-12",
+   "label": "Dec 25",
+   "missing": false,
+   "total": 37.24,
+   "fixed": 14.86,
+   "delivery": 7.84,
+   "selling": 0.0,
+   "other": 14.54
+  },
+  {
+   "month": "2026-01",
+   "label": "Jan 26",
+   "missing": false,
+   "total": 21.64,
+   "fixed": 17.8,
+   "delivery": 0.84,
+   "selling": 0.0,
+   "other": 3.0
+  },
+  {
+   "month": "2026-02",
+   "label": "Feb 26",
+   "missing": false,
+   "total": 21.68,
+   "fixed": 19.5,
+   "delivery": 1.18,
+   "selling": 1.0,
+   "other": 0.0
+  },
+  {
+   "month": "2026-03",
+   "label": "Mar 26",
+   "missing": false,
+   "total": 21.44,
+   "fixed": 20.24,
+   "delivery": 1.2,
+   "selling": 0.0,
+   "other": 0.0
+  },
+  {
+   "month": "2026-04",
+   "label": "Apr 26",
+   "missing": false,
+   "total": 18.3,
+   "fixed": 14.15,
+   "delivery": 2.85,
+   "selling": 1.31,
+   "other": 0.0
+  },
+  {
+   "month": "2026-05",
+   "label": "May 26",
+   "missing": false,
+   "total": 44.03,
+   "fixed": 11.15,
+   "delivery": 32.88,
+   "selling": 0.0,
+   "other": 0.0
+  },
+  {
+   "month": "2026-06",
+   "label": "Jun 26",
+   "missing": false,
+   "total": 53.59,
+   "fixed": 14.7,
+   "delivery": 31.28,
+   "selling": 0.0,
+   "other": 7.61
+  },
+  {
+   "month": "2026-07",
+   "label": "Jul 26",
+   "missing": true,
+   "total": 0,
+   "fixed": 0.0,
+   "delivery": 0.0,
+   "selling": 0.0,
+   "other": 0.0
+  },
+  {
+   "month": "2026-08",
+   "label": "Aug 26",
+   "missing": false,
+   "total": 77.07,
+   "fixed": 17.2,
+   "delivery": 50.27,
+   "selling": 1.6,
+   "other": 8.01
+  },
+  {
+   "month": "2026-09",
+   "label": "Sep 26",
+   "missing": false,
+   "total": 74.21,
+   "fixed": 17.8,
+   "delivery": 46.14,
+   "selling": 2.75,
+   "other": 7.51
+  },
+  {
+   "month": "2026-10",
+   "label": "Oct 26",
+   "missing": false,
+   "total": 21.55,
+   "fixed": 18.97,
+   "delivery": 2.58,
+   "selling": 0.0,
+   "other": 0.0
+  },
+  {
+   "month": "2026-11",
+   "label": "Nov 26",
+   "missing": false,
+   "total": 57.41,
+   "fixed": 20.37,
+   "delivery": 35.88,
+   "selling": 1.16,
+   "other": 0.0
+  }
+ ],
+ "near_idle_months": [
+  "Nov 25",
+  "Jan 26",
+  "Feb 26",
+  "Mar 26",
+  "Apr 26",
+  "Oct 26"
+ ],
+ "near_idle_fixed": 109.04,
+ "selling_all": 9.92,
+ "selling_per_month": 0.62,
+ "selling_share_all": 0.015,
+ "peak_month": {
+  "month": "2026-08",
+  "label": "Aug 26",
+  "missing": false,
+  "total": 77.07,
+  "fixed": 17.2,
+  "delivery": 50.27,
+  "selling": 1.6,
+  "other": 8.01
+ },
+ "jan_apr_2026": {
+  "delivery": 6.07,
+  "fixed": 71.69
+ },
+ "periods": [
+  {
+   "kind": "year",
+   "period": "2025",
+   "months": 6,
+   "first": "2025-07",
+   "last": "2025-12",
+   "total": 250.9,
+   "per_month": 41.82,
+   "fixed_per_month": 12.29,
+   "delivery_per_month": 24.82,
+   "selling_per_month": 0.35,
+   "other_per_month": 4.36,
+   "share_delivery": 0.5934,
+   "share_people": 0.2737,
+   "share_growth": 0.1205,
+   "share_other": 0.0124
+  },
+  {
+   "kind": "year",
+   "period": "2026",
+   "months": 10,
+   "first": "2026-01",
+   "last": "2026-11",
+   "total": 410.93,
+   "per_month": 41.09,
+   "fixed_per_month": 17.19,
+   "delivery_per_month": 20.51,
+   "selling_per_month": 0.78,
+   "other_per_month": 2.61,
+   "share_delivery": 0.4991,
+   "share_people": 0.3831,
+   "share_growth": 0.0445,
+   "share_other": 0.0733
+  },
+  {
+   "kind": "half",
+   "period": "H2 2025",
+   "months": 6,
+   "first": "2025-07",
+   "last": "2025-12",
+   "total": 250.9,
+   "per_month": 41.82,
+   "fixed_per_month": 12.29,
+   "delivery_per_month": 24.82,
+   "selling_per_month": 0.35,
+   "other_per_month": 4.36,
+   "share_delivery": 0.5934,
+   "share_people": 0.2737,
+   "share_growth": 0.1205,
+   "share_other": 0.0124
+  },
+  {
+   "kind": "half",
+   "period": "H1 2026",
+   "months": 6,
+   "first": "2026-01",
+   "last": "2026-06",
+   "total": 180.68,
+   "per_month": 30.11,
+   "fixed_per_month": 16.26,
+   "delivery_per_month": 11.7,
+   "selling_per_month": 0.38,
+   "other_per_month": 1.77,
+   "share_delivery": 0.3886,
+   "share_people": 0.4845,
+   "share_growth": 0.0549,
+   "share_other": 0.072
+  },
+  {
+   "kind": "half",
+   "period": "H2 2026",
+   "months": 4,
+   "first": "2026-08",
+   "last": "2026-11",
+   "total": 230.25,
+   "per_month": 57.56,
+   "fixed_per_month": 18.58,
+   "delivery_per_month": 33.72,
+   "selling_per_month": 1.38,
+   "other_per_month": 3.88,
+   "share_delivery": 0.5858,
+   "share_people": 0.3035,
+   "share_growth": 0.0363,
+   "share_other": 0.0744
+  },
+  {
+   "kind": "quarter",
+   "period": "Q3 2025",
+   "months": 3,
+   "first": "2025-07",
+   "last": "2025-09",
+   "total": 132.83,
+   "per_month": 44.28,
+   "fixed_per_month": 7.33,
+   "delivery_per_month": 35.21,
+   "selling_per_month": 0.7,
+   "other_per_month": 1.04,
+   "share_delivery": 0.7952,
+   "share_people": 0.1399,
+   "share_growth": 0.0414,
+   "share_other": 0.0235
+  },
+  {
+   "kind": "quarter",
+   "period": "Q4 2025",
+   "months": 3,
+   "first": "2025-10",
+   "last": "2025-12",
+   "total": 118.07,
+   "per_month": 39.36,
+   "fixed_per_month": 17.26,
+   "delivery_per_month": 14.42,
+   "selling_per_month": 0.0,
+   "other_per_month": 7.68,
+   "share_delivery": 0.3664,
+   "share_people": 0.4242,
+   "share_growth": 0.2094,
+   "share_other": 0.0
+  },
+  {
+   "kind": "quarter",
+   "period": "Q1 2026",
+   "months": 3,
+   "first": "2026-01",
+   "last": "2026-03",
+   "total": 64.75,
+   "per_month": 21.58,
+   "fixed_per_month": 19.18,
+   "delivery_per_month": 1.07,
+   "selling_per_month": 0.33,
+   "other_per_month": 1.0,
+   "share_delivery": 0.0496,
+   "share_people": 0.8268,
+   "share_growth": 0.0154,
+   "share_other": 0.1081
+  },
+  {
+   "kind": "quarter",
+   "period": "Q2 2026",
+   "months": 3,
+   "first": "2026-04",
+   "last": "2026-06",
+   "total": 115.93,
+   "per_month": 38.64,
+   "fixed_per_month": 13.33,
+   "delivery_per_month": 22.34,
+   "selling_per_month": 0.44,
+   "other_per_month": 2.54,
+   "share_delivery": 0.578,
+   "share_people": 0.2933,
+   "share_growth": 0.0769,
+   "share_other": 0.0518
+  },
+  {
+   "kind": "quarter",
+   "period": "Q3 2026",
+   "months": 2,
+   "first": "2026-08",
+   "last": "2026-09",
+   "total": 151.28,
+   "per_month": 75.64,
+   "fixed_per_month": 17.5,
+   "delivery_per_month": 48.21,
+   "selling_per_month": 2.17,
+   "other_per_month": 7.76,
+   "share_delivery": 0.6373,
+   "share_people": 0.2135,
+   "share_growth": 0.0433,
+   "share_other": 0.1059
+  },
+  {
+   "kind": "quarter",
+   "period": "Q4 2026",
+   "months": 2,
+   "first": "2026-10",
+   "last": "2026-11",
+   "total": 78.97,
+   "per_month": 39.48,
+   "fixed_per_month": 19.67,
+   "delivery_per_month": 19.23,
+   "selling_per_month": 0.58,
+   "other_per_month": 0.0,
+   "share_delivery": 0.4871,
+   "share_people": 0.476,
+   "share_growth": 0.023,
+   "share_other": 0.0139
+  }
+ ],
+ "growth_2025_split": {
+  "M3": 2.1,
+  "S1": 5.08,
+  "T3": 9.8,
+  "T1": 12.34,
+  "T2": 0.9
+ },
+ "programs_2026": [
+  {
+   "program": "Bootcamp 11-13 Aug",
+   "direct_m": 45.03
+  },
+  {
+   "program": "BI KPW Batam",
+   "direct_m": 32.12
+  },
+  {
+   "program": "TDW 1",
+   "direct_m": 29.28
+  },
+  {
+   "program": "June program - PM + 5 speakers + 6 co-fac (confirm name)",
+   "direct_m": 21.1
+  },
+  {
+   "program": "Seminar Tuban",
+   "direct_m": 16.58
+  },
+  {
+   "program": "BI KPW Manado (Sep 2026)",
+   "direct_m": 9.9
+  },
+  {
+   "program": "BI Sibolga (Jul-Aug 2026)",
+   "direct_m": 8.6
+  },
+  {
+   "program": "B2C counseling",
+   "direct_m": 8.13
+  },
+  {
+   "program": "BI - Fit & Proper Test Rupawan",
+   "direct_m": 8.05
+  },
+  {
+   "program": "BI - Penjurian Jampurnas",
+   "direct_m": 7.56
+  }
+ ],
+ "bootcamp": {
+  "programs": [
+   "Bootcamp 11-13 Aug"
+  ],
+  "direct_m": 45.03,
+  "revenue_m": 91.0,
+  "multiple": 2.02,
+  "rule": 3.0
+ },
+ "batam": {
+  "programs": [
+   "BI KPW Batam"
+  ],
+  "direct_m": 32.12,
+  "travel_m": 13.16,
+  "kpw_price": [
+   20,
+   24
+  ]
+ },
+ "client_type_2026": {
+  "BI": 78.19,
+  "Corporate (confirm client)": 61.61,
+  "B2C / public event": 31.02,
+  "Unknown": 21.1,
+  "B2C": 8.13,
+  "Corporate": 6.28
+ },
+ "founder_2026": {
+  "salary": 97.0,
+  "fees": 24.29,
+  "fees_second_founder": 2.0,
+  "travel": 3.37,
+  "total": 124.66,
+  "per_month": 12.47,
+  "share": 0.3034
+ },
+ "founder_fees_2025": 38.0,
+ "staff_fees_2026": 13.96,
+ "staff_pay_2026": 51.43,
+ "interns_2026": 9.0,
+ "fronted_2026": {
+  "Riskia (Kia)": 17.72,
+  "Rina": 5.6,
+  "Rana": 0.34,
+  "Rina Dan Kia": 0.31
+ },
+ "fronted_2026_total": 23.98,
+ "not_yet_paid_2026": 11.76,
+ "flagged_lines": 84,
+ "fitout_2026": 12.91,
+ "paving_2026": 5.26,
+ "raker_2025": 12.34,
+ "strategy_2025": 9.8,
+ "travel_2026": 24.36,
+ "lead_fees_2026": 122.78,
+ "psych_2026": 11.34,
+ "reconciliation": [
+  {
+   "month": "2025-07",
+   "raw": 53.97,
+   "clean": 53.97,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2025-08",
+   "raw": 39.91,
+   "clean": 39.91,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2025-09",
+   "raw": 38.96,
+   "clean": 38.96,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2025-10",
+   "raw": 52.38,
+   "clean": 52.38,
+   "diff": -0.0,
+   "short": ""
+  },
+  {
+   "month": "2025-11",
+   "raw": 28.45,
+   "clean": 28.45,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2025-12",
+   "raw": 37.24,
+   "clean": 37.24,
+   "diff": -0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-01",
+   "raw": 21.64,
+   "clean": 21.64,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-02",
+   "raw": 21.68,
+   "clean": 21.68,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-03",
+   "raw": 21.44,
+   "clean": 21.44,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-04",
+   "raw": 18.3,
+   "clean": 18.3,
+   "diff": -0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-05",
+   "raw": 44.03,
+   "clean": 44.03,
+   "diff": 0.0,
+   "short": ""
+  },
+  {
+   "month": "2026-06",
+   "raw": 49.95,
+   "clean": 53.59,
+   "diff": 3.64,
+   "short": "Telering rows left out of the SUM"
+  },
+  {
+   "month": "2026-08",
+   "raw": 68.94,
+   "clean": 77.07,
+   "diff": 8.13,
+   "short": "Two amounts typed as text, one banner"
+  },
+  {
+   "month": "2026-09",
+   "raw": 94.89,
+   "clean": 74.21,
+   "diff": -20.68,
+   "short": "August block copied forward"
+  },
+  {
+   "month": "2026-10",
+   "raw": 71.05,
+   "clean": 21.55,
+   "diff": -49.5,
+   "short": "Subtotals added twice, copied blocks"
+  },
+  {
+   "month": "2026-11",
+   "raw": 138.13,
+   "clean": 57.41,
+   "diff": -80.72,
+   "short": "Subtotal added again, two copied blocks"
+  }
+ ],
+ "overstatement_sep_nov_2026": 150.9,
+ "matching_months": [
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12",
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05"
+ ],
+ "compare": [
+  {
+   "line": "Direct delivery",
+   "tj": 50.2,
+   "unit": "%",
+   "peer": [
+    58.8,
+    70.6
+   ],
+   "flag": "ok"
+  },
+  {
+   "line": "Founder pay",
+   "tj": 30.3,
+   "unit": "%",
+   "peer": [
+    17.6,
+    35.3
+   ],
+   "flag": "over"
+  },
+  {
+   "line": "Staff and interns",
+   "tj": 14.7,
+   "unit": "%",
+   "peer": [
+    5.9,
+    11.8
+   ],
+   "flag": "watch"
+  },
+  {
+   "line": "Marketing",
+   "tj": 1.6,
+   "unit": "%",
+   "peer": [
+    5.9,
+    14.1
+   ],
+   "flag": "under"
+  },
+  {
+   "line": "Software and systems",
+   "tj": 0.7,
+   "unit": "%",
+   "peer": [
+    4.1,
+    9.2
+   ],
+   "flag": "under"
+  },
+  {
+   "line": "Training per person",
+   "tj": 1.0,
+   "unit": "Rp M",
+   "peer": [
+    13.5,
+    13.5
+   ],
+   "flag": "under"
+  },
+  {
+   "line": "Office and overhead",
+   "tj": 5.1,
+   "unit": "%",
+   "peer": [
+    17.6,
+    29.4
+   ],
+   "flag": "under"
+  },
+  {
+   "line": "Finance and compliance",
+   "tj": 0.0,
+   "unit": "%",
+   "peer": null,
+   "flag": "missing"
+  }
+ ],
+ "marketing_gap_x": [
+  3.7,
+  8.8
+ ],
+ "gap_cost": {
+  "marketing_now_month": 0.66,
+  "marketing_target_month": 2.05,
+  "marketing_add_month": 1.4,
+  "accountant_month": 1.5,
+  "systems_month": 1.0,
+  "certification_once": 5.0,
+  "monthly_total": 3.9,
+  "monthly_with_cert": 4.32
+ }
+}
