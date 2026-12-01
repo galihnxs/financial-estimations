@@ -1,0 +1,158 @@
+"""One source of truth for the CBP Rupiah 2027 design-program RAB (Bali, 10-12 Desember 2026).
+
+build_rab.py writes these lines into the Excel workbook as formulas, and build_proposal.py reads the
+client prices from here, so the workbook and the proposal can never show different numbers.
+
+Two numbers per line:
+  cost  = what Teman Journey pays out (team honoraria, narasumber fees, tickets). From the draft RAB
+          "[RAB] Teman Journey x Bank Indonesia 10-12 Desember.xlsx" and the three narasumber SoWs.
+  price = cost x (1 + markup) per line, plus the 10% management fee on the subtotal.
+"""
+
+# Tax and commission assumptions (same basis as the BI Jampurnas and BI Fit and Proper RABs).
+PKP = False            # Teman Journey is Non-PKP, so no PPN is charged
+PPH23 = 0.02           # PPh 23 withheld by BI, treated as a cost (conservative)
+KOMISI = 0.0           # no commission: TJ handles this project directly (Galih 1 Des 2026). Was 10%.
+MGMT_FEE = 0.10        # management fee on the price subtotal, kept from the draft RAB
+MARGIN_FLOOR, MARGIN_TARGET = 0.20, 0.26   # 26% = net margin in the TJ 2027 model v15
+
+# (code, group, component as written for BI, detail line, qty, qty unit, frq, frq unit, cost/unit, markup on cost, note)
+# Markups set by Galih 30 Nov 2026: branding expert 30% on his asking price, other speakers and own team 40-50%,
+# tickets and pulsa a careful small markup.
+GROUPS = {
+    "A": "Persiapan dan Fasilitasi Diskusi Panel",
+    "B": "Pengolahan dan Pelaporan Hasil",
+    "C": "Narasumber Diskusi Tenaga Ahli",
+    "D": "Perjalanan, Logistik, dan Koordinasi",
+}
+# Revision 3 (30 Nov 2026, "is this fair for us?"): adds four real costs the draft left out (A3 session design,
+# A4 materials, D3 project coordinator, D4 local transport) and prices facilitation and reporting by market and SBM
+# anchors instead of cost-plus. Narasumber, tickets, pulsa and per diem keep the markups Galih set.
+LINES = [
+    ("A1", "A", "Penggantian pulsa fasilitator", "Komunikasi dan koordinasi selama kegiatan",
+     3, "orang", 2, "hari", 125_000, 0.20,
+     "Draf: Rp125rb. Markup kecil 20% (Rp150rb per orang per hari)."),
+    ("A2", "A", "Honorarium fasilitator diskusi panel",
+     "Psikolog, Sesi 9-10 (11 Des) dan Sesi 11-14 (12 Des)",
+     3, "orang", 2, "hari", 1_000_000, 1.10,
+     "Biaya ke tim tetap Rp1jt per orang per hari. Harga Rp2,1jt per orang per hari = 3 sesi x Rp700rb, yaitu pagu SBM "
+     "moderator per kali. Hari 11 Des berlangsung 08.30-21.00."),
+    ("A3", "A", "Desain sesi dan alat bantu diskusi",
+     "Rapat persiapan, tinjauan bahan tayang, papan pesan dan matriks",
+     1, "paket", 1, "kali", 2_000_000, 0.50,
+     "BARU. Pekerjaan persiapan tim yang di draf tidak dibayar. Biaya ke tim Rp2jt, markup 50% (tim sendiri)."),
+    ("A4", "A", "Bahan dan perlengkapan diskusi", "Cetak papan dan matriks, kartu, kertas plano, alat tulis",
+     1, "paket", 1, "kali", 1_000_000, 0.20,
+     "BARU. Biaya nyata alat bantu panel. Markup kecil 20%."),
+    ("B1", "B", "Pengolahan dan pelaporan hasil diskusi",
+     "4 dokumen output dan lampiran",
+     1, "paket", 1, "kali", 4_500_000, 1.00,
+     "Biaya ke tim tetap Rp4,5jt (Riskia 1,75 / Rizkita 1,75 / Vania 1). Harga Rp9jt = Rp2,25jt per dokumen, di bawah "
+     "pagu SBM penyusunan modul Rp5jt per modul."),
+    ("C1", "C", "Honorarium narasumber akademisi", "Sesi 6: Kajian perilaku, literasi, dan edukasi publik",
+     1, "orang", 1, "kegiatan", 4_000_000, 0.50,
+     "SoW Dicky C. Pelupessy: Rp4jt. Markup 50%. Pakar non-ASN, pagu SBM boleh dilampaui."),
+    ("C2", "C", "Honorarium tenaga ahli komunikasi visual dan branding", "Sesi 7: Strategi pesan, kanal, dan segmentasi audiens",
+     1, "orang", 1, "kegiatan", 7_500_000, 0.30,
+     "Danton Sihombing, bagian 1 dari Rp12,5jt (Galih 30 Nov). Dipisah dari C3 (Galih 1 Des) agar honor sesi tidak terlihat terlalu besar. Markup 30%."),
+    ("C3", "C", "Penyusunan kerangka pesan dan contoh identitas visual", "Handout Sesi 7 untuk diskusi panel (sesuai SoW)",
+     1, "paket", 1, "kali", 5_000_000, 0.30,
+     "Danton Sihombing, bagian 2 dari Rp12,5jt. SoW: contoh kerangka pesan dan identitas visual (handout). Markup 30%."),
+    ("C4", "C", "Honorarium narasumber kementerian/lembaga", "Sesi 8: Praktik baik program publik berskala nasional",
+     1, "orang", 1, "kegiatan", 3_000_000, 0.40,
+     "SoW Ulfah Mahmudah (Kemendikdasmen): Rp3jt. Markup 40% karena ASN (pagu batas tertinggi SBM)."),
+    ("D1", "D", "Uang harian tim inti Teman Journey", "10-12 Desember 2026",
+     3, "orang", 3, "hari", 250_000, 0.40,
+     "Tim sendiri, markup 40%. Harga Rp350rb per orang per hari."),
+    ("D2", "D", "Tiket pesawat pulang-pergi Jakarta-Bali", "3 tim Teman Journey dan 3 narasumber",
+     6, "orang", 1, "PP", 4_000_000, 0.10,
+     "Markup hati-hati 10% (Rp4,4jt per PP), cadangan jika tarif musim liburan naik. Pelajaran BI KPW Batam: tiket menggerus margin."),
+    ("D3", "D", "Koordinator proyek", "Logistik narasumber, tiket, jadwal, dan administrasi",
+     1, "orang", 1, "kegiatan", 3_000_000, 0.50,
+     "BARU. Fee PM per proyek yang benar-benar dibayar: Rp3jt (ExpenditureAnalysis, temuan 3). Markup 50%."),
+    ("D4", "D", "Transportasi lokal Bali", "Bandara Ngurah Rai - Movenpick Jimbaran",
+     6, "orang", 1, "PP", 350_000, 0.10,
+     "BARU. SoW narasumber: transportasi lokal ditanggung penyelenggara. Markup hati-hati 10%."),
+]
+
+# Internal payout per person (the draft's "SDM INTERNAL" block), for checking only.
+TEAM_PAYOUT = {"Riskia": 1_750_000, "Rizkita": 1_750_000, "Vania": 1_000_000}
+
+
+def unit_price(line):
+    return round(line[8] * (1 + line[9]))
+
+
+def total(line, which):
+    qty, frq = line[4], line[6]
+    return qty * frq * (line[8] if which == "cost" else unit_price(line))
+
+
+def summary():
+    cost = sum(total(l, "cost") for l in LINES)
+    sub = sum(total(l, "price") for l in LINES)
+    fee = round(sub * MGMT_FEE)
+    price = sub + fee
+    after_tax = price * (1 - PPH23)
+    gross = after_tax - cost
+    net = gross * (1 - KOMISI)
+    return dict(cost=cost, subtotal=sub, fee=fee, price=price, pph23=price * PPH23,
+                after_tax=after_tax, gross=gross, komisi=gross * KOMISI, net=net, margin=net / price)
+
+
+def draft_summary():
+    """The draft RAB after fixing its two errors, priced at cost plus the 10% management fee."""
+    cost = sum(total(l, "cost") for l in LINES)
+    price = cost * (1 + MGMT_FEE)
+    gross = price * (1 - PPH23) - cost
+    net = gross * (1 - KOMISI)
+    return dict(cost=cost, price=price, net=net, margin=net / price)
+
+
+def price_for_margin(m, cost):
+    """Price P with net margin m: (P(1-pph23) - cost)(1-komisi) = mP."""
+    return (1 - KOMISI) * cost / ((1 - PPH23) * (1 - KOMISI) - m)
+
+
+if __name__ == "__main__":
+    s, ds = summary(), draft_summary()
+    print("cost", s["cost"], "| draft fixed price", ds["price"], f"margin {ds['margin']:.1%}")
+    print("proposal price", s["price"], f"net {s['net']:,.0f} margin {s['margin']:.1%}")
+    nf = (s["subtotal"] * (1 - PPH23) - s["cost"]) * (1 - KOMISI)
+    print("without fee", s["subtotal"], f"margin {nf / s['subtotal']:.1%}")
+    for l in LINES:
+        print(l[0], l[8], unit_price(l), total(l, "cost"), total(l, "price"))
+    for m in (0.20, 0.26, 0.30):
+        print(f"price for {m:.0%}: {price_for_margin(m, s['cost']):,.0f}")
+
+
+# ---------------------------------------------------------------- who gets paid (for the team RAB payout tracker)
+# (payee, line code, amount spec, PPh rate withheld by TJ, due, note)
+# amount spec: "unit"  = unit cost x frq (one person's share of a per-person line)
+#              "line"  = the whole line cost
+#              int     = a fixed amount (blue input in Excel)
+PAYOUTS = [
+    ("Riskia", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
+    ("Rizkita", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
+    ("Vania", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
+    ("Riskia", "A2", "unit", 0.0, "Setelah BI membayar", "Fasilitator 2 hari"),
+    ("Rizkita", "A2", "unit", 0.0, "Setelah BI membayar", "Fasilitator 2 hari"),
+    ("Vania", "A2", "unit", 0.0, "Setelah BI membayar", "Fasilitator 2 hari"),
+    ("Riskia", "A3", 1_000_000, 0.0, "Setelah BI membayar", "Usulan pembagian, konfirmasi"),
+    ("Rizkita", "A3", 500_000, 0.0, "Setelah BI membayar", "Usulan pembagian, konfirmasi"),
+    ("Vania", "A3", 500_000, 0.0, "Setelah BI membayar", "Usulan pembagian, konfirmasi"),
+    ("Vendor cetak dan ATK", "A4", "line", 0.0, "Sebelum 9 Des", "Dibayar saat belanja"),
+    ("Riskia", "B1", 1_750_000, 0.0, "Setelah BI membayar", "Dari draf RAB"),
+    ("Rizkita", "B1", 1_750_000, 0.0, "Setelah BI membayar", "Dari draf RAB"),
+    ("Vania", "B1", 1_000_000, 0.0, "Setelah BI membayar", "Dari draf RAB"),
+    ("Dicky C. Pelupessy", "C1", "line", 0.025, "25-30 Des 2026 (SoW)", "PPh 21 bukan pegawai, perkiraan 2,5%"),
+    ("Danton Sihombing", "C2", "line", 0.025, "25-30 Des 2026 (SoW)", "Honor sesi. PPh 21 bukan pegawai, perkiraan 2,5%. SoW perlu diubah ke total Rp12,5jt"),
+    ("Danton Sihombing", "C3", "line", 0.025, "25-30 Des 2026 (SoW)", "Kerangka pesan dan contoh identitas visual. Bagian dari total Rp12,5jt"),
+    ("Ulfah Mahmudah", "C4", "line", 0.15, "25-30 Des 2026 (SoW)", "PPh 21 ASN final: Gol. III 5%, Gol. IV 15%. Cek golongan"),
+    ("Riskia", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
+    ("Rizkita", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
+    ("Vania", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
+    ("Maskapai / agen perjalanan", "D2", "line", 0.0, "Segera, sebelum 4 Des", "6 tiket PP. Talangan terbesar"),
+    ("Koordinator proyek (nama dikonfirmasi)", "D3", "line", 0.0, "Setelah BI membayar", "Tarif PM per proyek"),
+    ("Taksi / rental mobil Bali", "D4", "line", 0.0, "9-13 Des", "Simpan bukti bayar"),
+]
