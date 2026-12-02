@@ -62,6 +62,7 @@ ASSUMPTIONS = [
     ("pph23", "PPh 23 dipotong BI", R.PPH23, "%", "Dihitung sebagai biaya (konservatif), sama dengan RAB Jampurnas dan Fit and Proper"),
     ("komisi", "Komisi (% dari profit kotor)", R.KOMISI, "%", "0%: proyek ditangani langsung, tanpa komisi (Galih 1 Des 2026)"),
     ("fee", "Management fee (% dari subtotal harga)", R.MGMT_FEE, "%", "Dari draf RAB 10-12 Des"),
+    ("galih", "Management fee Galih (% dari nilai kontrak, biaya)", R.GALIH_FEE, "%", "Biaya internal, dibayar ke Galih (1 Des 2026). Tidak tampil ke BI"),
     ("m_floor", "Batas bawah margin nett", R.MARGIN_FLOOR, "%", "Usulan. Proyek ini banyak biaya titipan (tiket, narasumber)"),
     ("m_target", "Target margin nett", R.MARGIN_TARGET, "%", "Margin nett model TJ 2027 v15 (26,1%)"),
 ]
@@ -82,17 +83,17 @@ widths(asm, [42, 14, 10, 90])
 # ---------------------------------------------------------------- RAB (cost and price per line)
 rab = wb.create_sheet("RAB")
 title(rab, "RAB INTERNAL - biaya (yang dibayar TJ) dan harga (yang diajukan ke BI)",
-      "Harga satuan = biaya satuan x (1 + markup). Markup per baris (sel biru) sesuai arahan Galih 30 Nov 2026.")
+      "Harga satuan = biaya satuan x (1 + markup). Baris Tahap 1 bertanda 'tetap' memakai harga tetap (biaya tim Rp0 untuk sementara).")
 cols = ["Kode", "Komponen", "Qty", "Unit", "Frq", "Unit", "Biaya satuan", "Biaya total", "Markup", "Harga satuan ke BI",
         "Harga total ke BI", "Selisih (harga - biaya)", "Catatan"]
 header(rab, 4, cols)
 r = 5
-line_rows, group_rows = [], {}
+rab_row, group_rows = {}, {}
 for g, gname in R.GROUPS.items():
     members = [l for l in R.LINES if l[1] == g]
     gr = r
     rab.cell(row=gr, column=1, value=g)
-    rab.cell(row=gr, column=2, value=gname)
+    rab.cell(row=gr, column=2, value=f"{R.STAGE_OF[g]}. {gname}")
     for col in range(1, 14):
         rab.cell(row=gr, column=col).fill = GROUP_FILL
         rab.cell(row=gr, column=col).font = BOLD
@@ -100,19 +101,20 @@ for g, gname in R.GROUPS.items():
     r += 1
     first = r
     for (code, _, name, detail, qty, qu, frq, fu, cost, markup, note) in members:
-        vals = [code, f"{name}: {detail}", qty, qu, frq, fu, cost, f"=C{r}*E{r}*G{r}", markup, f"=ROUND(G{r}*(1+I{r}),0)",
-                f"=C{r}*E{r}*J{r}", f"=K{r}-H{r}", note]
+        fixed = code in R.FIXED_PRICE
+        vals = [code, f"{name}: {detail}", qty, qu, frq, fu, cost, f"=C{r}*E{r}*G{r}", "tetap" if fixed else markup,
+                R.FIXED_PRICE[code] if fixed else f"=ROUND(G{r}*(1+I{r}),0)", f"=C{r}*E{r}*J{r}", f"=K{r}-H{r}", note]
         for col, v in enumerate(vals, start=1):
             c = rab.cell(row=r, column=col, value=v)
             c.border = BOX
             if col in (2, 13):
                 c.alignment = WRAP
-        for col in (3, 5, 7, 9):
+        for col in (3, 5, 7, 9) + ((10,) if fixed else ()):
             rab.cell(row=r, column=col).font = BLUE
         for col in (7, 8, 10, 11, 12):
             rab.cell(row=r, column=col).number_format = RP
         rab.cell(row=r, column=9).number_format = PCT
-        line_rows.append(r)
+        rab_row[code] = r
         r += 1
     for col, L in ((8, "H"), (11, "K"), (12, "L")):
         c = rab.cell(row=gr, column=col, value=f"=SUM({L}{first}:{L}{r - 1})")
@@ -123,8 +125,8 @@ SUB = r + 1
 gsum = lambda L: "=" + "+".join(f"{L}{group_rows[g]}" for g in R.GROUPS)
 rows = [
     ("Subtotal", gsum("H"), gsum("K"), None),
-    ("Management fee", None, f"=K{SUB}*{A['fee']}", None),
-    ("TOTAL", f"=H{SUB}", f"=K{SUB}+K{SUB + 1}", None),
+    ("Management fee (harga) / fee Galih (biaya)", f"=ROUND(K{SUB + 2}*{A['galih']},0)", f"=K{SUB}*{A['fee']}", None),
+    ("TOTAL", f"=H{SUB}+H{SUB + 1}", f"=K{SUB}+K{SUB + 1}", None),
 ]
 for k, (label, h, j, _) in enumerate(rows):
     rr = SUB + k
@@ -138,6 +140,7 @@ for k, (label, h, j, _) in enumerate(rows):
         if label == "TOTAL":
             rab.cell(row=rr, column=col).fill = KEY_FILL
 COST = f"RAB!$H${SUB + 2}"
+LINECOST = f"RAB!$H${SUB}"   # line costs only; Galih's 2% depends on the price
 PRICE = f"RAB!$K${SUB + 2}"
 SUBTOTAL = f"RAB!$K${SUB}"
 widths(rab, [6, 58, 6, 8, 6, 9, 14, 14, 9, 15, 15, 15, 70])
@@ -153,13 +156,13 @@ labels = ["NILAI AKHIR ke BI", "PPh 23 dipotong BI", "AFTER PAJAK", "Jumlah biay
 for k, label in enumerate(labels):
     rr = 5 + k
     mg.cell(row=rr, column=1, value=label).border = BOX
-    for col, price in ((2, f"={COST}*(1+{A['fee']})"), (3, f"={PRICE}"), (4, f"={SUBTOTAL}")):
+    for col, price in ((2, f"={LINECOST}*(1+{A['fee']})"), (3, f"={PRICE}"), (4, f"={SUBTOTAL}")):
         L = get_column_letter(col)
         f = {
             0: price,
             1: f"={L}5*{A['pph23']}",
             2: f"={L}5-{L}6",
-            3: f"={COST}",
+            3: f"={LINECOST}+ROUND({L}5*{A['galih']},0)",
             4: f"={L}7-{L}8",
             5: f"=MAX(0,{L}9*{A['komisi']})",
             6: f"={L}9-{L}10",
@@ -181,23 +184,25 @@ mg["B12"].fill = RED_FILL
 q0 = 17
 mg.cell(row=q0, column=1, value="HARGA YANG DIBUTUHKAN UNTUK MARGIN NETT TERTENTU (biaya tetap)").font = BOLD
 header(mg, q0 + 1, ["Margin nett", "Harga ke BI", "Profit nett", "Harga / biaya"])
-for i, m in enumerate([0.064, 0.20, 0.26, 0.30, 0.319, 0.35]):
+for i, m in enumerate([0.064, 0.20, 0.26, 0.319, 0.35, 0.415]):
     rr = q0 + 2 + i
     mg.cell(row=rr, column=1, value=m).number_format = PCT
-    mg.cell(row=rr, column=2, value=f"=(1-{A['komisi']})*{COST}/((1-{A['pph23']})*(1-{A['komisi']})-A{rr})").number_format = RP
+    mg.cell(row=rr, column=2, value=f"=(1-{A['komisi']})*{LINECOST}/((1-{A['pph23']}-{A['galih']})*(1-{A['komisi']})-A{rr})").number_format = RP
     mg.cell(row=rr, column=3, value=f"=A{rr}*B{rr}").number_format = RP
-    mg.cell(row=rr, column=4, value=f"=B{rr}/{COST}").number_format = TIMES
+    mg.cell(row=rr, column=4, value=f"=B{rr}/({LINECOST}+B{rr}*{A['galih']})").number_format = TIMES
     for col in range(1, 5):
         mg.cell(row=rr, column=col).border = BOX
 n0 = q0 + 10
 notes = [
-    "CATATAN (revisi 3, 30 Nov 2026. 1 Des: komisi 0%, proyek langsung)",
+    "CATATAN (revisi 4, 1 Des 2026: Tahap 1 survei dan FGD KPwDN ditambahkan. Komisi 0%, proyek langsung)",
+    "00. Biaya kini termasuk management fee Galih 2% dari nilai kontrak (Rp2,4jt), dibayar setelah Termin 2. Biaya internal, tidak tampil di proposal.",
+    "0. Tahap 1 (P1-P7, Rp21,5jt termasuk fee) sudah disepakati dengan DPU. Biaya tim Tahap 1 sementara Rp0 (Galih 1 Des), jadi margin naik. Jika tim dibayar tambahan, isi kolom Biaya satuan baris P.",
     "1. Draf melewatkan 4 biaya nyata: desain sesi (A3), bahan diskusi (A4), koordinator proyek Rp3jt (D3, tarif PM yang benar-benar dibayar) dan transport lokal (D4). Biaya naik Rp8,1jt.",
     "2. Fasilitasi (A2) dan laporan (B1) dihargai dengan patokan, bukan biaya + markup: A2 = 3 sesi x pagu SBM moderator Rp700rb per hari, B1 = Rp2,25jt per dokumen (pagu modul Rp5jt).",
     "3. Narasumber, tiket, pulsa dan uang harian tetap memakai markup arahan Galih (30%, 40-50%, 10%, 20%). Danton (C2 + C3, total Rp16,25jt) adalah porsi narasumber terbesar, jangan dinaikkan lagi.",
-    "4. Total Rp98,5jt sengaja di bawah Rp100jt: batas pengadaan langsung jasa konsultansi di Perpres 12/2021. Aturan pengadaan BI bisa berbeda, cek ke DPU.",
+    "4. Total Rp120jt melewati Rp100jt, batas pengadaan langsung jasa konsultansi di Perpres 12/2021. Aturan BI bisa berbeda: tanyakan metode pengadaan ke DPU. Tetap satu kontrak dengan dua termin, jangan dipecah jadi dua kontrak.",
     "5. Biaya tetap TJ sekitar Rp17jt per bulan, Rp21jt jika sewa, akuntan dan BPJS ikut dihitung (ExpenditureAnalysis). Tim inti terpakai sekitar 3 minggu di Desember, jadi proyek ini menanggung sekitar Rp15jt biaya tetap.",
-    "6. Kas: tiket (Rp24jt) dan honor dibayar sebelum BI membayar (setelah laporan akhir). Minta uang muka jika memungkinkan.",
+    "6. Kas: Termin 1 (Rp21,5jt) setelah laporan sintesis 9 Des menutup sebagian besar talangan tiket (Rp24jt). Termin 2 (Rp98,5jt) setelah laporan akhir.",
     "7. Hotel dan konsumsi diasumsikan dari panitia BI. Jika tidak, biaya naik sekitar Rp1,5-2jt per kamar per malam.",
 ]
 for k, t in enumerate(notes):
@@ -232,7 +237,6 @@ widths(kd, [18, 60, 50, 45])
 sdm = wb.create_sheet("SDM Internal")
 title(sdm, "PEMBAYARAN KE TIM INTI TEMAN JOURNEY (dari blok 'SDM INTERNAL' di draf)")
 header(sdm, 3, ["Nama", "Pulsa (A1)", "Honor fasilitator (A2)", "Pengolahan laporan (B1)", "Uang harian (D1)", "Total"])
-rab_row = {l[0]: line_rows[i] for i, l in enumerate(R.LINES)}
 for k, (name, share) in enumerate(R.TEAM_PAYOUT.items()):
     rr = 4 + k
     vals = [name, f"=RAB!G{rab_row['A1']}*RAB!E{rab_row['A1']}", f"=RAB!G{rab_row['A2']}*RAB!E{rab_row['A2']}", share,
@@ -250,12 +254,12 @@ widths(sdm, [16, 14, 20, 22, 16, 14])
 
 # ---------------------------------------------------------------- RAB untuk BI
 bi = wb.create_sheet("RAB untuk BI")
-title(bi, "RAB YANG DIKIRIM KE BI (harga saja, tanpa biaya internal). Angka ini yang tertulis di proposal.")
+title(bi, "RAB DETAIL UNTUK BI (harga saja, tanpa biaya internal). Kirim hanya bila BI meminta rincian.", "Proposal menampilkan 3 komponen. Lihat sheet Pemetaan Proposal.")
 header(bi, 3, ["Kode", "Komponen", "Volume", "Harga satuan", "Jumlah"])
 rr = 4
 for g, gname in R.GROUPS.items():
     bi.cell(row=rr, column=1, value=g)
-    bi.cell(row=rr, column=2, value=gname)
+    bi.cell(row=rr, column=2, value=f"{R.STAGE_OF[g]}. {gname}")
     for col in range(1, 6):
         bi.cell(row=rr, column=col).fill = GROUP_FILL
         bi.cell(row=rr, column=col).font = BOLD
@@ -275,7 +279,45 @@ for label, f in (("Subtotal", f"=RAB!K{SUB}"), ("Management fee 10%", f"=RAB!K{S
     c = bi.cell(row=rr, column=5, value=f)
     c.number_format, c.font = RP, BOLD
     rr += 1
+rr += 1
+for name, when, amount in R.instalments():
+    bi.cell(row=rr, column=2, value=f"{name}: {when}")
+    bi.cell(row=rr, column=5, value=amount).number_format = RP
+    rr += 1
 widths(bi, [6, 70, 20, 15, 15])
+
+# ---------------------------------------------------------------- Pemetaan Proposal
+pm = wb.create_sheet("Pemetaan Proposal")
+title(pm, "PEMETAAN RAB KE 3 KOMPONEN DI PROPOSAL (Galih 1 Des 2026)",
+      "Biaya sesi dan uang harian dibagi rata 11 dan 12 Des. Koordinator proyek dan fee 10% = tactical project management, "
+      "dibagi sebanding besar kedua hari. Perjalanan saja yang masuk operasional.")
+names = {k: t for k, t, _ in R.COMPONENTS}
+header(pm, 4, ["Kode", "Item RAB", "Komponen di proposal", "Nilai"])
+rr = 5
+for code, name, comp, amt in R.proposal_allocation():
+    pm.cell(row=rr, column=1, value=code)
+    pm.cell(row=rr, column=2, value=name).alignment = WRAP
+    pm.cell(row=rr, column=3, value=names[comp]).alignment = WRAP
+    pm.cell(row=rr, column=4, value=amt).number_format = RP
+    for col in range(1, 5):
+        pm.cell(row=rr, column=col).border = BOX
+    rr += 1
+last = rr - 1
+rr += 1
+header(pm, rr, ["", "Komponen", "", "Subtotal di proposal"])
+rr += 1
+first_sum = rr
+for key, t, _ in R.COMPONENTS:
+    pm.cell(row=rr, column=2, value=t).alignment = WRAP
+    c = pm.cell(row=rr, column=4, value=f'=SUMIF($C$5:$C${last},B{rr},$D$5:$D${last})')
+    c.number_format, c.font = RP, BOLD
+    rr += 1
+pm.cell(row=rr, column=2, value="TOTAL").font = BOLD
+c = pm.cell(row=rr, column=4, value=f"=SUM(D{first_sum}:D{rr - 1})")
+c.number_format, c.font = RP, BOLD
+pm.cell(row=rr + 1, column=2, value="Cek: sama dengan harga kontrak").font = BOLD
+pm.cell(row=rr + 1, column=4, value=f'=IF(D{rr}={PRICE},"OK","TIDAK COCOK")')
+widths(pm, [7, 50, 55, 18])
 
 wb.save(OUT)
 print("saved", OUT)
