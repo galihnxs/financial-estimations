@@ -5,7 +5,7 @@ Same layout as the draft (KODE, KOMPONEN, QTY, UNIT, FRQ, UNIT ...), with two bl
   BIAYA         = what Teman Journey pays out (cost stays cost)
   HARGA KE BI   = cost x (1 + margin), plus the 10% management fee
 Sheets:
-  RAB 10-12 Des       cost vs price per line, margin per line
+  RAB                 cost vs price per line, margin per line (stage 1 pre-event, stage 2 event, stage 3 report)
   Pembayaran Keluar   every transfer TJ must make: payee, gross, tax withheld, net, due date, status
   Uang Masuk & Sisa   invoice to BI -> cash received -> minus payouts -> what TJ keeps
   Rekap Penerima      total per person or vendor
@@ -23,7 +23,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 import rab_data as R
 
-OUT = Path(__file__).resolve().parent.parent / "[RAB] Teman Journey x Bank Indonesia 10-12 Desember - Rev 3.xlsx"
+OUT = Path(__file__).resolve().parent.parent / "[RAB] Teman Journey x Bank Indonesia 1-23 Desember - Rev 4.xlsx"
 
 RP = '"Rp"#,##0;[Red]-"Rp"#,##0'
 PCT = "0%"
@@ -82,8 +82,8 @@ wb = Workbook()
 
 # ================================================================= RAB 10-12 Des
 ws = wb.active
-ws.title = "RAB 10-12 Des"
-title(ws, "RAB Teman Journey x Bank Indonesia: Desain Program CBP Rupiah 2027 (Bali, 10-12 Desember 2026), Rev 3",
+ws.title = "RAB"
+title(ws, "RAB Teman Journey x Bank Indonesia: Desain Program CBP Rupiah 2027 (pra-kegiatan 1-9 Des, Bali 10-12 Des 2026), Rev 4",
       "Kiri (merah) = BIAYA yang dibayar Teman Journey. Kanan (hijau) = HARGA KE BI setelah margin. Sel biru = input. "
       "Angka ke BI = kolom hijau saja.")
 # band row
@@ -110,7 +110,7 @@ for g, gname in R.GROUPS.items():
     for c in range(1, 16):
         cell(ws, gr, c, fill=SAND, font=BOLD)
     ws.cell(row=gr, column=1, value=g)
-    ws.cell(row=gr, column=2, value=gname)
+    ws.cell(row=gr, column=2, value=f"{R.STAGE_OF[g]}. {gname}")
     r += 1
     first = r
     for l in [l for l in R.LINES if l[1] == g]:
@@ -124,11 +124,15 @@ for g, gname in R.GROUPS.items():
         cell(ws, r, 7, fu, align=CENTER)
         cell(ws, r, 8, cost, font=BLUE, fill=COST_TINT, fmt=RP)
         cell(ws, r, 9, f"=D{r}*F{r}*H{r}", fill=COST_TINT, fmt=RP)
-        cell(ws, r, 10, markup, font=BLUE, fill=PRICE_TINT, fmt=PCT, align=CENTER)
-        cell(ws, r, 11, f"=ROUND(H{r}*(1+J{r}),0)", fill=PRICE_TINT, fmt=RP)
+        if code in R.FIXED_PRICE:   # no cost yet, so the price is a fixed input
+            cell(ws, r, 10, "tetap", fill=PRICE_TINT, align=CENTER)
+            cell(ws, r, 11, R.FIXED_PRICE[code], font=BLUE, fill=PRICE_TINT, fmt=RP)
+        else:
+            cell(ws, r, 10, markup, font=BLUE, fill=PRICE_TINT, fmt=PCT, align=CENTER)
+            cell(ws, r, 11, f"=ROUND(H{r}*(1+J{r}),0)", fill=PRICE_TINT, fmt=RP)
         cell(ws, r, 12, f"=D{r}*F{r}*K{r}", fill=PRICE_TINT, fmt=RP)
         cell(ws, r, 13, f"=L{r}-I{r}", fill=PRICE_TINT, fmt=RP)
-        cell(ws, r, 14, ", ".join(payees_by_code[code]), align=WRAP)
+        cell(ws, r, 14, ", ".join(payees_by_code.get(code, [])) or "Tim inti (termasuk honor yang disepakati)", align=WRAP)
         cell(ws, r, 15, note, align=WRAP)
         line_row[code] = r
         r += 1
@@ -142,19 +146,21 @@ cell(ws, SUB, 9, gsum("I"), font=BOLD, fill=COST_TINT, fmt=RP)
 cell(ws, SUB, 11, "SUBTOTAL", font=BOLD)
 cell(ws, SUB, 12, gsum("L"), font=BOLD, fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB, 13, gsum("M"), font=BOLD, fill=PRICE_TINT, fmt=RP)
-cell(ws, SUB + 1, 8, "Tidak ada fee di sisi biaya", align=WRAP)
-cell(ws, SUB + 1, 9, 0, fill=COST_TINT, fmt=RP)
+cell(ws, SUB + 1, 8, f"Management fee Galih {R.GALIH_FEE:.0%} dari nilai kontrak (internal)", align=WRAP)
+cell(ws, SUB + 1, 9, f"=ROUND(L{SUB + 2}*{R.GALIH_FEE},0)", fill=COST_TINT, fmt=RP)
 cell(ws, SUB + 1, 10, R.MGMT_FEE, font=BLUE, fill=PRICE_TINT, fmt=PCT, align=CENTER)
 cell(ws, SUB + 1, 11, "Management fee", font=BOLD)
 cell(ws, SUB + 1, 12, f"=L{SUB}*J{SUB + 1}", fill=PRICE_TINT, fmt=RP)
-cell(ws, SUB + 1, 13, f"=L{SUB + 1}", fill=PRICE_TINT, fmt=RP)
+cell(ws, SUB + 1, 13, f"=L{SUB + 1}-I{SUB + 1}", fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB + 2, 8, "TOTAL BIAYA", font=WB, fill=COST_BAND)
 cell(ws, SUB + 2, 9, f"=I{SUB}+I{SUB + 1}", font=WB, fill=COST_BAND, fmt=RP)
 cell(ws, SUB + 2, 11, "TOTAL KE BI", font=WB, fill=PRICE_BAND)
 cell(ws, SUB + 2, 12, f"=L{SUB}+L{SUB + 1}", font=WB, fill=PRICE_BAND, fmt=RP)
 cell(ws, SUB + 2, 13, f"=L{SUB + 2}-I{SUB + 2}", font=WB, fill=PRICE_BAND, fmt=RP)
-COST = f"'RAB 10-12 Des'!$I${SUB + 2}"
-PRICE = f"'RAB 10-12 Des'!$L${SUB + 2}"
+COST = f"'RAB'!$I${SUB + 2}"
+line_row["FEE"] = SUB + 1   # Galih's 2% sits on the fee row, column I
+ws.cell(row=SUB + 1, column=14, value="Galih").border = BOX
+PRICE = f"'RAB'!$L${SUB + 2}"
 cell(ws, SUB + 3, 11, "Selisih harga - biaya", border=False)
 cell(ws, SUB + 3, 13, f"=M{SUB + 2}/L{SUB + 2}", fmt="0.0%", border=False)
 ws.cell(row=SUB + 4, column=11, value="(sebelum PPh 23 dan komisi, lihat sheet Uang Masuk & Sisa)").font = Font(name=F, italic=True, color="6B7A99")
@@ -177,12 +183,12 @@ r0 = 5
 for i, (payee, code, spec, pph, due, note) in enumerate(R.PAYOUTS):
     rr = r0 + i
     src = line_row[code]
-    gross = (f"='RAB 10-12 Des'!H{src}*'RAB 10-12 Des'!F{src}" if spec == "unit"
-             else f"='RAB 10-12 Des'!I{src}" if spec == "line" else spec)
+    gross = (f"='RAB'!H{src}*'RAB'!F{src}" if spec == "unit"
+             else f"='RAB'!I{src}" if spec == "line" else spec)
     cell(pk, rr, 1, i + 1, align=CENTER)
     cell(pk, rr, 2, payee)
     cell(pk, rr, 3, code, align=CENTER)
-    cell(pk, rr, 4, L[code][2], align=WRAP)
+    cell(pk, rr, 4, L[code][2] if code in L else "Management fee Galih (2% nilai kontrak)", align=WRAP)
     cell(pk, rr, 5, gross, fmt=RP, font=BLUE if isinstance(spec, int) else None)
     cell(pk, rr, 6, pph, font=BLUE, fmt="0.0%", align=CENTER)
     cell(pk, rr, 7, f"=ROUND(E{rr}*F{rr},0)", fmt=RP)
@@ -210,11 +216,11 @@ c0 = T + 5
 cell(pk, c0, 2, "Cek per kode: jumlah bruto di sheet ini = jumlah biaya di RAB", font=BOLD, border=False)
 for c, h in enumerate(["Kode", "Bruto di sini", "Biaya di RAB", "Cek"], start=3):
     cell(pk, c0 + 1, c, h, font=WB, fill=NAVY)
-for k, code in enumerate(L):
+for k, code in enumerate(list(L) + ["FEE"]):
     rr = c0 + 2 + k
     cell(pk, rr, 3, code, align=CENTER)
     cell(pk, rr, 4, f'=SUMIF(C{r0}:C{last},C{rr},E{r0}:E{last})', fmt=RP)
-    cell(pk, rr, 5, f"='RAB 10-12 Des'!I{line_row[code]}", fmt=RP)
+    cell(pk, rr, 5, f"='RAB'!I{line_row[code]}", fmt=RP)
     cell(pk, rr, 6, f'=IF(D{rr}=E{rr},"OK","TIDAK COCOK")')
 widths(pk, [5, 30, 7, 36, 15, 9, 13, 15, 20, 14, 13, 50])
 pk.freeze_panes = "C5"
@@ -245,10 +251,19 @@ for k, (a, b, f, d, fill) in enumerate(FLOW):
     cell(um, rr, 3, f, fmt="0.0%" if a.startswith("Margin") else RP, font=BOLD if a.startswith(("7", "Margin")) else None,
          fill=fill)
     cell(um, rr, 4, d, align=WRAP)
-cell(um, 15, 1, "KAS SEMENTARA (talangan)", font=BOLD, border=False)
-cell(um, 16, 1, "Dibayar sebelum BI membayar: tiket, uang harian, bahan, transport", align=WRAP)
-cell(um, 16, 3, "=" + "+".join(f"'RAB 10-12 Des'!I{line_row[c]}" for c in ("D2", "D1", "A4", "D4")), fmt=RP, font=BOLD, fill=KEY)
-cell(um, 16, 4, "Uang TJ yang keluar lebih dulu. Minta uang muka ke BI jika memungkinkan.", align=WRAP)
+cell(um, 14, 1, "TERMIN PEMBAYARAN DARI BI", font=BOLD, border=False)
+for k, (name, when, amount) in enumerate(R.instalments()):
+    rr = 15 + k
+    cell(um, rr, 1, name, font=BOLD, fill=PRICE_TINT)
+    cell(um, rr, 2, when, align=WRAP)
+    cell(um, rr, 3, amount, fmt=RP, fill=PRICE_TINT)
+    cell(um, rr, 4, "Nilai Tahap 1 termasuk fee 10%" if k == 0 else "Sisa nilai kontrak (Tahap 2 dan 3)", align=WRAP)
+cell(um, 17, 2, "Cek: jumlah termin = tagihan")
+cell(um, 17, 3, '=IF(C15+C16=C5,"OK","TIDAK COCOK")', font=BOLD)
+cell(um, 19, 1, "KAS SEMENTARA (talangan)", font=BOLD, border=False)
+cell(um, 20, 1, "Dibayar sebelum Termin 1 masuk: tiket, uang harian, bahan, transport, platform FGD", align=WRAP)
+cell(um, 20, 3, "=" + "+".join(f"'RAB'!I{line_row[c]}" for c in ("D2", "D1", "A4", "D4", "P7")), fmt=RP, font=BOLD, fill=KEY)
+cell(um, 20, 4, "Uang TJ yang keluar lebih dulu. Termin 1 (setelah 9 Des) menutup sebagian besar.", align=WRAP)
 widths(um, [44, 24, 18, 60])
 
 # ================================================================= Rekap Penerima

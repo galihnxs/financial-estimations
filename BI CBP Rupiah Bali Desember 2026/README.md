@@ -1,35 +1,55 @@
-# BI CBP Rupiah 2027: Desain Program (Bali, 10-12 Desember 2026)
+# BI CBP Rupiah 2027: Evaluasi Implementasi Program (pre-event 1-9 Des, Bali 11-12 Desember 2026)
 
-Proposal from Teman Journey to Bank Indonesia (DPU) to support the CBP Rupiah 2027 design program at Movenpick Jimbaran. TJ covers day 2 (11 Des: three narasumber plus the panel, Sesi 6-10) and day 3 (12 Des: KPwDN alignment, Sesi 11-14), then delivers the report.
+Proposal from Teman Journey to Bank Indonesia (DPU) to support the CBP Rupiah 2027 design program. Three stages:
+1. **Pre-event, 1-9 Des:** a reflection and evaluation survey sent to 46 KPwDN, an online FGD on 3-4 Des with 3 KPwDN that run the program well and 3 that need to do better, and a synthesis report that feeds the 12 Des sessions. Already agreed with DPU.
+2. **Event, 11-12 Des, Movenpick Jimbaran:** 11 Des is the top-down input (three narasumber plus the panel, Sesi 6-10). 12 Des is the bottom-up input from KPwDN (Sesi 11-14). 10 Des (DPU's survey day with Beerka) is not our deliverable and is left out of the proposal.
+3. **Reporting, until 23 Des.**
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `Proposal Teman Journey - Desain Program CBP Rupiah 2027 - Bank Indonesia.docx` / `.pdf` | Client proposal, 26 pages. BSN cover and photos. The program section follows the ToR: Latar Belakang, Tujuan dan Sasaran, Output, Waktu dan Tempat, Peserta dan Narasumber, Metode, Rincian Agenda (all 3 days), then TJ's scope, schedule, deliverables, team, budget |
-| `[RAB] Teman Journey x Bank Indonesia 10-12 Desember - Rev 3.xlsx` | **Team RAB (use this one).** Same layout as the draft. BIAYA block (red, what TJ pays) and HARGA KE BI block (green, after margin) side by side. Sheets: RAB 10-12 Des, Pembayaran Keluar (every transfer: payee, gross, PPh withheld, net, due date, status), Uang Masuk & Sisa (invoice to net profit), Rekap Penerima |
-| `[INTERNAL] RAB dan Margin - BI CBP Rupiah 2027 Bali.xlsx` | Internal only. Sheets: Asumsi, RAB (cost vs price), Margin, Koreksi Draf, SDM Internal, RAB untuk BI |
+| `Proposal Teman Journey - Evaluasi Implementasi Program CBP Rupiah - Bank Indonesia 2026.docx` / `.pdf` | Client proposal, 24 pages. BSN cover, then the SoW letterhead on every page (navy wave header, watermark, contact footer, from `build/letterhead_sow.png`). The program section follows the ToR: Latar Belakang, Tujuan dan Sasaran, Output, Waktu dan Tempat, Peserta dan Narasumber, Metode, Rincian Agenda (11 and 12 Des only), then TJ's scope, schedule, deliverables, team, budget |
+| `[RAB] Teman Journey x Bank Indonesia 1-23 Desember - Rev 4.xlsx` | **Team RAB (use this one).** Grouped by stage. Stage 1 team lines show `tetap` (fixed price, no cost yet). Same layout as the draft. BIAYA block (red, what TJ pays) and HARGA KE BI block (green, after margin) side by side. Sheets: RAB, Pembayaran Keluar (every transfer: payee, gross, PPh withheld, net, due date, status), Uang Masuk & Sisa (invoice to net profit, two payment instalments, cash fronted), Rekap Penerima |
+| `[RAB] ... 10-12 Desember - Rev 3.xlsx` | Previous version at Rp98.461.000, kept for reference |
+| `[INTERNAL] RAB dan Margin - BI CBP Rupiah 2027 Bali.xlsx` | Internal only. Sheets: Asumsi, RAB (cost vs price), Margin, Koreksi Draf, SDM Internal, RAB untuk BI (line detail, send only if BI asks), Pemetaan Proposal (RAB lines to the 3 proposal components, with check) |
 | `source/` | Inputs: ToR, the draft RAB (10-12 Des), and the three narasumber SoWs (Sesi 6, 7, 8) |
 | `build/` | Scripts. `rab_data.py` holds every line and assumption, and both the workbook and the proposal read from it |
 
-## Numbers (revision 3, updated 1 Des 2026)
+## Numbers (revision 4, updated 1 Des 2026)
 
-**1 Des 2026:** no commission (TJ handles this project directly). Danton stays at Rp12,5jt and Dicky at Rp4jt. Danton's line is split into C2 honorarium (Rp7,5jt cost, Rp9,75jt price) and C3 message framework and visual identity handout (Rp5jt cost, Rp6,5jt price). The proposal now follows the ToR section order.
+**Rev 4, 1 Des 2026:** stage 1 added at Rp21.516.000 including the fee. For now the team's stage 1 work adds no cost, because it's covered by the team pay agreed in rev 3 (Galih). The only new cost is P7, the online platform and pulsa (Rp300rb). Stages 2 and 3 are exactly rev 3.
 
-| | Draft (cost + 10% fee) | Rev 2 (cost-plus markups) | **Rev 3 (sent)** |
+**Galih's management fee (1 Des 2026):** 2% of the contract value, Rp2.399.540, is booked as a cost and paid to Galih after Termin 2. It's internal only: it sits on the cost side of the fee row in the team RAB and in Pembayaran Keluar, and never appears in the proposal. Set in `rab_data.py` as `GALIH_FEE`.
+
+| | Draft (cost + 10% fee) | Rev 3 | **Rev 4** |
 |---|---|---|---|
-| Price to BI | Rp71.610.000 | Rp79.915.000 | **Rp98.461.000** |
-| Cost TJ pays out | Rp65.100.000 | Rp57.000.000 (4 costs missing) | Rp65.100.000 |
-| Net profit after PPh 23 2% (no commission) | Rp5,1jt | Rp21,3jt | **Rp31,4jt** |
-| Net margin | 7,1% | 26,7% | **31,9%** |
+| Price to BI | Rp71.610.000 | Rp98.461.000 | **Rp119.977.000** |
+| Cost TJ pays out | Rp65.100.000 | Rp65.100.000 | Rp67.799.540 (incl. Galih 2%) |
+| Net profit after PPh 23 2% (no commission) | Rp5,1jt | Rp31,4jt | **Rp49,8jt** |
+| Net margin | 7,1% | 31,9% | **41,5%** |
 
-If we end up paying Danton Rp15jt and Dicky Rp5jt at the same price, the net profit is Rp27,9jt (28,3%).
+Payment: **Termin 1 Rp21.516.000** after the synthesis report (9 Des). **Termin 2 Rp98.461.000** after the final report (23 Des). Termin 1 covers most of the Rp29,65jt TJ pays upfront.
+
+Stage 1 prices (team lines use a fixed price, since cost is Rp0 for now):
+
+| Code | Line | Price |
+|---|---|---|
+| P1 | Survey instrument design plus support filling it in, 46 KPwDN | Rp3.000.000 |
+| P2 | Survey data processing and analysis | Rp4.500.000 |
+| P3 | Online FGD facilitation, 2 facilitators × 2 sessions × Rp1,05jt | Rp4.200.000 |
+| P4 | FGD notes and transcripts, 2 sessions | Rp1.500.000 |
+| P5 | Synthesis report | Rp5.000.000 |
+| P6 | Aligning narasumber material with the findings | Rp1.000.000 |
+| P7 | Online platform and pulsa (cost Rp300rb, +20%) | Rp360.000 |
+
+If the team gets paid extra for stage 1, put it in the cost column of the P lines in `rab_data.py` and remove that code from `FIXED_PRICE`.
 
 What changed in rev 3:
 - **Four real costs added** that the draft left out (Rp8,1jt): A3 session design and prep (team time, which used to be unpaid), A4 discussion materials, D3 project coordinator at Rp3jt (the PM fee TJ actually pays, see ExpenditureAnalysis), D4 local transport in Bali (the SoWs say the organiser covers it).
 - **Facilitation and the report are priced against benchmarks, not cost-plus.** A2 is Rp2,1jt per facilitator per day, which is 3 sessions × the Rp700rb SBM moderator ceiling. 11 Des runs 08.30 to 21.00. B1 is Rp9jt for 4 documents (Rp2,25jt each, below the Rp5jt SBM module ceiling). Team pay is unchanged.
 - **Kept as Galih set them:** C2 Danton +30% (Rp16,25jt, the line BI is most likely to question, so don't raise it), C1 +50%, C3 ASN +40%, per diem +40%, flights +10%, pulsa +20%, fee 10%.
-- **Under Rp100jt on purpose:** Rp100jt is the direct-procurement limit for consultancy services in Perpres 12/2021. BI's own rules may differ, so check with DPU.
+- Rev 3 stayed under Rp100jt on purpose. **Rev 4 goes over it.** Rp100jt is the direct-procurement limit for consultancy services in Perpres 12/2021. BI's own rules may differ, so ask DPU which procurement method applies. Keep it as one contract with two instalments, not two contracts.
 
 Why rev 2 was too thin (computed with the 10% commission at the time): TJ's fixed costs are about Rp17jt a month (about Rp21jt once rent, an accountant and BPJS are counted). This project ties up the core team for about 3 weeks of December, so it carries about Rp15jt of fixed cost. Rev 2 left about Rp4jt after that. Rev 3 leaves about Rp13jt. TJ also pays the flights and fees before BI pays.
 
@@ -39,10 +59,11 @@ Why rev 2 was too thin (computed with the 10% commission at the time): TJ's fixe
 cd "BI CBP Rupiah Bali Desember 2026/build"
 PY=/opt/homebrew/Caskroom/miniforge/base/envs/ind5003/bin/python3
 $PY make_cover.py cover_source_cbp.png cover_cbp_2027.png
+$PY make_photos.py   # photo strips from source/photos (BI photos are cropped from a 596px Canva preview because Canva blocks export)
 $PY build_rab.py --recalc
-$PY build_rab_tim.py --recalc
-$PY build_proposal.py template_cbp_rupiah.docx "../Proposal Teman Journey - Desain Program CBP Rupiah 2027 - Bank Indonesia.docx"
-./word_export.sh "../Proposal Teman Journey - Desain Program CBP Rupiah 2027 - Bank Indonesia.docx"
+$PY build_rab_tim.py --recalc   # writes Rev 4
+$PY build_proposal.py template_cbp_rupiah.docx "../Proposal Teman Journey - Evaluasi Implementasi Program CBP Rupiah - Bank Indonesia 2026.docx"
+./word_export.sh "../Proposal Teman Journey - Evaluasi Implementasi Program CBP Rupiah - Bank Indonesia 2026.docx"
 ```
 
 ## Open points to confirm before sending
@@ -50,4 +71,7 @@ $PY build_proposal.py template_cbp_rupiah.docx "../Proposal Teman Journey - Desa
 1. Dates: the ToR and the SoWs say 10-12 Des. TJ's sessions are on 11-12 Des.
 2. Hotel and meals for the TJ team and narasumber are assumed to be provided by BI. If not, add them to `rab_data.py`.
 3. Full names of Rizkita and Vania on the team page.
-4. Report deadlines (draft 18 Des, final 23 Des) were proposed by us.
+7. Budget in the proposal shows 3 components, each with one subtotal: Biaya Operasional (travel only, Rp28.710.000), 11 Des top-down (Rp44.364.000), 12 Des bottom-up (Rp46.903.000). Session costs and per diem are split evenly over the two days. The coordinator and the 10% fee appear as "Tactical project management", spread over both days. The line-by-line mapping is the Pemetaan Proposal sheet in the internal workbook (`rab_data.proposal_allocation`).
+4. Report deadlines (synthesis 9 Des, draft 18 Des, final 23 Des) were proposed by us.
+5. Procurement method above Rp100jt, and whether DPU accepts two instalments.
+6. Team pay for stage 1 (currently Rp0 extra).

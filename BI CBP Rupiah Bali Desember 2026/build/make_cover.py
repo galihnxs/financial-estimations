@@ -1,9 +1,8 @@
 """Re-titles the Teman Journey proposal cover for the BI CBP Rupiah 2027 design program.
 
 Usage: python make_cover.py <cover_source_cbp.png> <cover_bsn.png> ["line 1|line 2|line 3"]
-Paints over the old date and title with the cover background, removes the old client logo
-from the gold "prepared for" band (refilled with the band's own gradient), and writes the
-client name as text. We use no BI logo file, so no logo is drawn.
+Paints over the old date and title with the cover background. The Bank Indonesia logo already in the
+source's gold "prepared for" band is kept, as on the JAMPURNAS and Fit and Proper proposals.
 """
 import sys
 from pathlib import Path
@@ -16,19 +15,20 @@ bg = img.getpixel((700, 260))
 draw = ImageDraw.Draw(img)
 draw.rectangle([30, 200, 1060, 590], fill=bg)
 
-# Remove the old client logo: refill each column with the band colour at its top edge.
-for x in range(330, 1414):
-    col = img.getpixel((x, 633))
-    draw.line([(x, 636), (x, 744)], fill=col)
-
 date_font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Georgia.ttf", 54)
-title_font = ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", 80, index=0)
-client_font = ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", 46, index=0)
 
 shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
 sd = ImageDraw.Draw(shadow)
-lines = sys.argv[3].split("|") if len(sys.argv) > 3 else ["PROPOSAL -", "Penyusunan Desain", "Program CBP Rupiah 2027"]
-y0, step = 300, 92
+lines = sys.argv[3].split("|") if len(sys.argv) > 3 else [
+    "PROPOSAL -", "Evaluasi Implementasi Program", "Cinta Bangga Paham Rupiah", "Bank Indonesia 2026"]
+y0 = 300
+size = 80
+while True:  # shrink until the block fits the painted area (width 990, bottom above the band at 600)
+    title_font = ImageFont.truetype("/System/Library/Fonts/Avenir Next.ttc", size, index=0)
+    step = int(size * 1.15)
+    if (max(title_font.getlength(t) for t in lines) <= 990 and y0 + step * len(lines) <= 600) or size <= 50:
+        break
+    size -= 2
 for i, line in enumerate(lines):
     sd.text((60, y0 + i * step + 5), line, font=title_font, fill=(0, 0, 0, 90))
 shadow = shadow.filter(ImageFilter.GaussianBlur(5))
@@ -38,7 +38,6 @@ draw = ImageDraw.Draw(img)
 draw.text((84, 222), "Desember  2026", font=date_font, fill="white")
 for i, line in enumerate(lines):
     draw.text((56, y0 + i * step), line, font=title_font, fill="white")
-draw.text((352, 662), "Bank Indonesia", font=client_font, fill=(71, 85, 113))
 
 # Standard Teman Journey cover photos (Galih, 4 Nov 2026), in the template's three rounded frames.
 # Frames: y 1215 to 1673, corner radius about 50 px. Left and right frames bleed off the page edge.

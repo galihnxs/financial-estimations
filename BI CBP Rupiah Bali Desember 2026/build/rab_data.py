@@ -14,21 +14,58 @@ PKP = False            # Teman Journey is Non-PKP, so no PPN is charged
 PPH23 = 0.02           # PPh 23 withheld by BI, treated as a cost (conservative)
 KOMISI = 0.0           # no commission: TJ handles this project directly (Galih 1 Des 2026). Was 10%.
 MGMT_FEE = 0.10        # management fee on the price subtotal, kept from the draft RAB
+GALIH_FEE = 0.02       # internal cost: 2% of the contract value paid to Galih as management fee (Galih 1 Des 2026).
+                       # Cost side only, never shown to BI.
 MARGIN_FLOOR, MARGIN_TARGET = 0.20, 0.26   # 26% = net margin in the TJ 2027 model v15
 
 # (code, group, component as written for BI, detail line, qty, qty unit, frq, frq unit, cost/unit, markup on cost, note)
 # Markups set by Galih 30 Nov 2026: branding expert 30% on his asking price, other speakers and own team 40-50%,
 # tickets and pulsa a careful small markup.
-GROUPS = {
+GROUPS = {   # ordered by stage: P = stage 1, A/C/D = stage 2, B = stage 3
+    "P": "Pra-kegiatan: Survei dan FGD KPwDN",
     "A": "Persiapan dan Fasilitasi Diskusi Panel",
-    "B": "Pengolahan dan Pelaporan Hasil",
     "C": "Narasumber Diskusi Tenaga Ahli",
     "D": "Perjalanan, Logistik, dan Koordinasi",
+    "B": "Pengolahan dan Pelaporan Hasil",
 }
+# Revision 4 (1 Des 2026): the survey to 46 KPwDN and the online FGD with 6 KPwDN (3-4 Des) were already agreed with
+# DPU, so they are priced as stage 1. Billed in two instalments: stage 1 after the synthesis report, the rest after the
+# final report.
+STAGES = [
+    ("Tahap 1", "Pra-kegiatan", "1-9 Desember 2026", ["P"]),
+    ("Tahap 2", "Pelaksanaan", "11-12 Desember 2026", ["A", "C", "D"]),
+    ("Tahap 3", "Pelaporan", "13-23 Desember 2026", ["B"]),
+]
+STAGE_OF = {g: st[0] for st in STAGES for g in st[3]}
 # Revision 3 (30 Nov 2026, "is this fair for us?"): adds four real costs the draft left out (A3 session design,
 # A4 materials, D3 project coordinator, D4 local transport) and prices facilitation and reporting by market and SBM
 # anchors instead of cost-plus. Narasumber, tickets, pulsa and per diem keep the markups Galih set.
 LINES = [
+    # ---- stage 1. Team work here adds no cost for now (Galih 1 Des: covered by the team pay agreed at Rp98jt),
+    # so these lines carry a fixed price instead of a markup (see FIXED_PRICE).
+    ("P1", "P", "Desain instrumen survei refleksi dan evaluasi implementasi", "Kuesioner untuk 46 KPwDN dan pendampingan pengisian",
+     1, "paket", 1, "kali", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara (Galih 1 Des). Harga Rp3jt."),
+    ("P2", "P", "Pengolahan dan analisis data survei", "Rekap dan pemetaan temuan 46 KPwDN per wilayah",
+     1, "paket", 1, "kali", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara. Harga Rp4,5jt (Rp100rb per KPwDN)."),
+    ("P3", "P", "Fasilitasi FGD daring KPwDN", "3 KPwDN optimal dan 3 KPwDN yang perlu lebih optimal, 3-4 Des",
+     2, "orang", 2, "sesi", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara. Harga Rp1,05jt per fasilitator per sesi = 1,5 x pagu SBM "
+     "moderator Rp700rb (termasuk persiapan panduan FGD)."),
+    ("P4", "P", "Notulensi dan transkrip FGD", "Catatan lengkap kedua sesi FGD",
+     2, "sesi", 1, "kali", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara. Harga Rp750rb per sesi."),
+    ("P5", "P", "Laporan sintesis survei dan FGD", "Bahan pembuka Sesi 11-14 pada 12 Des",
+     1, "dokumen", 1, "kali", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara. Harga Rp5jt, setara pagu SBM penyusunan modul."),
+    ("P6", "P", "Penyelarasan materi narasumber", "Briefing narasumber dengan temuan survei dan FGD",
+     1, "paket", 1, "kali", 0, None,
+     "Pekerjaan tim. Tanpa biaya tambahan untuk sementara. Harga Rp1jt."),
+    ("P7", "P", "Platform rapat daring dan pulsa FGD", "Lisensi rapat daring dan komunikasi dengan KPwDN",
+     1, "paket", 1, "kali", 300_000, 0.20,
+     "Biaya nyata. Markup kecil 20%."),
+    # ---- stage 2 and 3 (revision 3 lines, unchanged)
     ("A1", "A", "Penggantian pulsa fasilitator", "Komunikasi dan koordinasi selama kegiatan",
      3, "orang", 2, "hari", 125_000, 0.20,
      "Draf: Rp125rb. Markup kecil 20% (Rp150rb per orang per hari)."),
@@ -79,8 +116,27 @@ LINES = [
 TEAM_PAYOUT = {"Riskia": 1_750_000, "Rizkita": 1_750_000, "Vania": 1_000_000}
 
 
+# Lines priced as a fixed amount (no cost to TJ yet, so a markup cannot express them).
+FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000}
+
+
 def unit_price(line):
+    if line[0] in FIXED_PRICE:
+        return FIXED_PRICE[line[0]]
     return round(line[8] * (1 + line[9]))
+
+
+def stage_price(stage):
+    """Price of one stage including its share of the management fee (used for the payment instalments)."""
+    groups = next(st[3] for st in STAGES if st[0] == stage)
+    sub = sum(total(l, "price") for l in LINES if l[1] in groups)
+    return sub + round(sub * MGMT_FEE)
+
+
+def instalments():
+    first = stage_price("Tahap 1")
+    return [("Termin 1", "Setelah laporan sintesis survei dan FGD diserahkan (9 Des 2026)", first),
+            ("Termin 2", "Setelah laporan akhir diserahkan (23 Des 2026)", summary()["price"] - first)]
 
 
 def total(line, which):
@@ -89,14 +145,16 @@ def total(line, which):
 
 
 def summary():
-    cost = sum(total(l, "cost") for l in LINES)
+    line_cost = sum(total(l, "cost") for l in LINES)
     sub = sum(total(l, "price") for l in LINES)
     fee = round(sub * MGMT_FEE)
     price = sub + fee
+    galih = round(price * GALIH_FEE)
+    cost = line_cost + galih
     after_tax = price * (1 - PPH23)
     gross = after_tax - cost
     net = gross * (1 - KOMISI)
-    return dict(cost=cost, subtotal=sub, fee=fee, price=price, pph23=price * PPH23,
+    return dict(cost=cost, line_cost=line_cost, galih=galih, subtotal=sub, fee=fee, price=price, pph23=price * PPH23,
                 after_tax=after_tax, gross=gross, komisi=gross * KOMISI, net=net, margin=net / price)
 
 
@@ -110,20 +168,95 @@ def draft_summary():
 
 
 def price_for_margin(m, cost):
-    """Price P with net margin m: (P(1-pph23) - cost)(1-komisi) = mP."""
-    return (1 - KOMISI) * cost / ((1 - PPH23) * (1 - KOMISI) - m)
+    """Price P with net margin m, where cost = line costs (Galih's 2% grows with P):
+    (P(1 - pph23 - galih) - cost)(1 - komisi) = mP."""
+    return (1 - KOMISI) * cost / ((1 - PPH23 - GALIH_FEE) * (1 - KOMISI) - m)
+
+
+# ---------------------------------------------------------------- budget as shown in the proposal (Galih, 1 Des 2026)
+# Three components: travel only as "operasional", and every other cost booked to the day it is used.
+# Session costs and the team's per diem are split evenly between 11 and 12 Des. The project coordinator (D3) and
+# the 10% management fee become "tactical project management", spread over the two days in proportion to their size.
+COMPONENTS = [
+    ("OPS", "Biaya Operasional", "Perjalanan tim Teman Journey dan narasumber"),
+    ("D11", "Jumat, 11 Desember 2026: Masukan Top-Down, Strategi Komunikasi",
+     "Luaran: materi paparan dan rekomendasi narasumber, yang menjadi dasar Tim DPU menyempurnakan strategi"),
+    ("D12", "Sabtu, 12 Desember 2026: Masukan Bottom-Up dari KPwDN",
+     "Luaran: laporan sintesis survei 46 KPwDN dan FGD, serta laporan hasil diskusi"),
+]
+ALLOC = {"D2": "OPS", "D4": "OPS", "C1": "D11", "C2": "D11", "C3": "D11", "C4": "D11",
+         "P1": "D12", "P2": "D12", "P3": "D12", "P4": "D12", "P5": "D12", "P6": "D12", "P7": "D12", "B1": "D12",
+         "A1": "SPLIT", "A2": "SPLIT", "A3": "SPLIT", "A4": "SPLIT", "D1": "SPLIT", "D3": "PM"}
+# How split lines read in the proposal, per day.
+DAY_ITEMS = {
+    "D11": ["Honorarium fasilitator diskusi panel: 3 psikolog x 1 hari (Sesi 9 dan 10)",
+            "Desain sesi, alat bantu, dan bahan diskusi", "Uang harian tim Teman Journey: 3 orang",
+            "Tactical project management: 1 koordinator proyek"],
+    "D12": ["Honorarium fasilitator diskusi panel: 3 psikolog x 1 hari (Sesi 11 sampai 14)",
+            "Desain sesi, alat bantu, dan bahan diskusi", "Uang harian tim Teman Journey: 3 orang",
+            "Tactical project management: 1 koordinator proyek"],
+}
+# Head counts shown next to single-line items so each figure is easy to justify.
+VOL_LABEL = {
+    "D2": "6 orang (3 tim Teman Journey dan 3 narasumber), pulang-pergi",
+    "D4": "6 orang, bandara ke hotel pulang-pergi",
+    "C1": "1 orang", "C2": "1 orang", "C4": "1 orang",
+    "P3": "2 fasilitator x 2 sesi",
+}
+# Everyone the price pays for, for the budget note.
+PERSONNEL = [("narasumber Diskusi Tenaga Ahli", 3), ("fasilitator psikolog", 3), ("koordinator proyek", 1)]
+
+
+def item_label(line):
+    return f"{line[2]}: {VOL_LABEL[line[0]]}" if line[0] in VOL_LABEL else line[2]
+
+
+def proposal_allocation():
+    """Rows (code, name, component, amount) that add up to the contract price, one or two per line plus the fee."""
+    rows = []
+    for l in LINES:
+        code, amt = l[0], total(l, "price")
+        a = ALLOC[code]
+        if a == "SPLIT":
+            rows += [(code, l[2], "D11", amt // 2), (code, l[2], "D12", amt - amt // 2)]
+        elif a != "PM":
+            rows.append((code, l[2], a, amt))
+    pm_lines = [(l[0], l[2], total(l, "price")) for l in LINES if ALLOC[l[0]] == "PM"]
+    pm_lines.append(("FEE", "Biaya manajemen dan koordinasi 10%", summary()["fee"]))
+    base = {k: sum(r[3] for r in rows if r[2] == k) for k in ("D11", "D12")}
+    share11 = base["D11"] / (base["D11"] + base["D12"])
+    for code, name, amt in pm_lines:
+        a11 = int(round(amt * share11, -3))
+        rows += [(code, name, "D11", a11), (code, name, "D12", amt - a11)]
+    assert sum(r[3] for r in rows) == summary()["price"]
+    return rows
+
+
+def proposal_components():
+    """(key, title, note, items, amount) in proposal order."""
+    rows = proposal_allocation()
+    out = []
+    for key, title_, note in COMPONENTS:
+        if key == "OPS":
+            items = [item_label(l) for l in LINES if ALLOC[l[0]] == "OPS"]
+        else:
+            items = [item_label(l) for l in LINES if ALLOC[l[0]] == key] + DAY_ITEMS[key]
+        out.append((key, title_, note, items, sum(r[3] for r in rows if r[2] == key)))
+    return out
 
 
 if __name__ == "__main__":
     s, ds = summary(), draft_summary()
     print("cost", s["cost"], "| draft fixed price", ds["price"], f"margin {ds['margin']:.1%}")
-    print("proposal price", s["price"], f"net {s['net']:,.0f} margin {s['margin']:.1%}")
+    print("proposal price", s["price"], f"net {s['net']:,.0f} margin {s['margin']:.1%}", "galih fee", s["galih"])
     nf = (s["subtotal"] * (1 - PPH23) - s["cost"]) * (1 - KOMISI)
     print("without fee", s["subtotal"], f"margin {nf / s['subtotal']:.1%}")
     for l in LINES:
         print(l[0], l[8], unit_price(l), total(l, "cost"), total(l, "price"))
+    for t in instalments():
+        print(t)
     for m in (0.20, 0.26, 0.30):
-        print(f"price for {m:.0%}: {price_for_margin(m, s['cost']):,.0f}")
+        print(f"price for {m:.0%}: {price_for_margin(m, s['line_cost']):,.0f}")
 
 
 # ---------------------------------------------------------------- who gets paid (for the team RAB payout tracker)
@@ -132,6 +265,7 @@ if __name__ == "__main__":
 #              "line"  = the whole line cost
 #              int     = a fixed amount (blue input in Excel)
 PAYOUTS = [
+    ("Platform daring dan pulsa tim", "P7", "line", 0.0, "Sebelum 3 Des", "Langganan rapat daring dan pulsa FGD"),
     ("Riskia", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
     ("Rizkita", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
     ("Vania", "A1", "unit", 0.0, "Setelah BI membayar", "Pulsa 2 hari"),
@@ -155,4 +289,5 @@ PAYOUTS = [
     ("Maskapai / agen perjalanan", "D2", "line", 0.0, "Segera, sebelum 4 Des", "6 tiket PP. Talangan terbesar"),
     ("Koordinator proyek (nama dikonfirmasi)", "D3", "line", 0.0, "Setelah BI membayar", "Tarif PM per proyek"),
     ("Taksi / rental mobil Bali", "D4", "line", 0.0, "9-13 Des", "Simpan bukti bayar"),
+    ("Galih", "FEE", "line", 0.0, "Setelah Termin 2 masuk", "Management fee 2% dari nilai kontrak (internal, tidak tampil ke BI)"),
 ]
