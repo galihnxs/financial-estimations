@@ -669,7 +669,7 @@ table([
     ["Nama", "Peran"],
     [("Rina Erithrina", "Direktur PT Indo Medika Resolusi"), "Penanggung jawab kerja sama dan narahubung dengan Tim DPU"],
     [("Riskia Ramadhina Sukriananda", "Psikolog, Universitas Indonesia"), "Fasilitator utama dan penanggung jawab laporan"],
-    [("Rizkita Chaerunissa", "Fasilitator"), "Fasilitator panel, penyusun draf kerangka program dan rencana tindak lanjut"],
+    [("Rizkitta Amanda", "Fasilitator"), "Fasilitator panel, penyusun draf kerangka program dan rencana tindak lanjut"],
     [("Vania", "Fasilitator"), "Fasilitator pendamping, notulensi dan dokumentasi"],
 ], [6.6, 10.0])
 

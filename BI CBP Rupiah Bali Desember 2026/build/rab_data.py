@@ -87,17 +87,18 @@ LINES = [
      "Biaya ke tim tetap Rp4,5jt (Riskia 1,75 / Rizkita 1,75 / Vania 1). Harga Rp9jt = Rp2,25jt per dokumen, di bawah "
      "pagu SBM penyusunan modul Rp5jt per modul."),
     ("C1", "C", "Honorarium narasumber akademisi", "Sesi 6: Kajian perilaku, literasi, dan edukasi publik",
-     1, "orang", 1, "kegiatan", 4_000_000, 0.50,
-     "SoW Dicky C. Pelupessy: Rp4jt. Markup 50%. Pakar non-ASN, pagu SBM boleh dilampaui."),
+     1, "orang", 1, "kegiatan", 6_000_000, 0.50,
+     "Dicky C. Pelupessy: honor Rp6jt (Galih 3 Des, naik dari Rp4jt) + transportasi lokal Rp600rb di D4 = Rp6,6jt sesuai "
+     "SoW revisi. Harga ke BI dikunci Rp6jt karena proposal sudah dikirim."),
     ("C2", "C", "Honorarium tenaga ahli komunikasi visual dan branding", "Sesi 7: Strategi pesan, kanal, dan segmentasi audiens",
-     1, "orang", 1, "kegiatan", 7_500_000, 0.30,
-     "Danton Sihombing, bagian 1 dari Rp12,5jt (Galih 30 Nov). Dipisah dari C3 (Galih 1 Des) agar honor sesi tidak terlihat terlalu besar. Markup 30%."),
+     1, "orang", 1, "kegiatan", 10_000_000, 0.30,
+     "Danton Sihombing, bagian 1 dari Rp15jt (Galih 3 Des, naik dari Rp12,5jt; + transportasi lokal Rp600rb di D4). Harga dikunci. Sebelumnya bagian 1 dari Rp12,5jt (Galih 30 Nov). Dipisah dari C3 (Galih 1 Des) agar honor sesi tidak terlihat terlalu besar. Markup 30%."),
     ("C3", "C", "Penyusunan kerangka pesan dan contoh identitas visual", "Handout Sesi 7 untuk diskusi panel (sesuai SoW)",
      1, "paket", 1, "kali", 5_000_000, 0.30,
-     "Danton Sihombing, bagian 2 dari Rp12,5jt. SoW: contoh kerangka pesan dan identitas visual (handout). Markup 30%."),
+     "Danton Sihombing, bagian 2 dari Rp15jt. Harga dikunci. SoW: contoh kerangka pesan dan identitas visual (handout). Markup 30%."),
     ("C4", "C", "Honorarium narasumber kementerian/lembaga", "Sesi 8: Praktik baik program publik berskala nasional",
-     1, "orang", 1, "kegiatan", 3_000_000, 0.40,
-     "SoW Ulfah Mahmudah (Kemendikdasmen): Rp3jt. Markup 40% karena ASN (pagu batas tertinggi SBM)."),
+     1, "orang", 1, "kegiatan", 5_000_000, 0.40,
+     "Ulfah Mahmudah (Kemendikdasmen): honor Rp5jt (Galih 3 Des, naik dari Rp3jt) + transportasi lokal Rp600rb di D4. Harga dikunci. Awalnya Markup 40% karena ASN (pagu batas tertinggi SBM)."),
     ("D1", "D", "Uang harian tim inti Teman Journey", "10-12 Desember 2026",
      3, "orang", 3, "hari", 250_000, 0.40,
      "Tim sendiri, markup 40%. Harga Rp350rb per orang per hari."),
@@ -108,16 +109,20 @@ LINES = [
      1, "orang", 1, "kegiatan", 3_000_000, 0.50,
      "BARU. Fee PM per proyek yang benar-benar dibayar: Rp3jt (ExpenditureAnalysis, temuan 3). Markup 50%."),
     ("D4", "D", "Transportasi lokal Bali", "Bandara Ngurah Rai - Movenpick Jimbaran",
-     6, "orang", 1, "PP", 350_000, 0.10,
-     "BARU. SoW narasumber: transportasi lokal ditanggung penyelenggara. Markup hati-hati 10%."),
+     6, "orang", 1, "PP", 475_000, 0.10,
+     "Rata-rata Rp475rb = (3 narasumber x Rp600rb + 3 tim x Rp350rb) / 6 (Galih 3 Des). Narasumber dan Rizkitta menerima "
+     "transportasi lokal di honornya; Riskia dan Vania dibayarkan ke taksi/rental. Harga dikunci Rp385rb per orang."),
 ]
 
 # Internal payout per person (the draft's "SDM INTERNAL" block), for checking only.
 TEAM_PAYOUT = {"Riskia": 1_750_000, "Rizkita": 1_750_000, "Vania": 1_000_000}
 
 
-# Lines priced as a fixed amount (no cost to TJ yet, so a markup cannot express them).
-FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000}
+# Lines priced as a fixed amount: stage 1 team work (no cost to TJ yet), and lines whose cost rose after the price
+# was sent to BI.
+FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000,
+               # Locked at the rev 4 price (proposal sent to BI 3 Des 2026); only the cost changed after that.
+               "C1": 6_000_000, "C2": 9_750_000, "C3": 6_500_000, "C4": 4_200_000, "D4": 385_000}
 
 
 def unit_price(line):
@@ -280,14 +285,19 @@ PAYOUTS = [
     ("Rizkita", "B1", 1_750_000, 0.0, "Setelah BI membayar", "Dari draf RAB"),
     ("Vania", "B1", 1_000_000, 0.0, "Setelah BI membayar", "Dari draf RAB"),
     ("Dicky C. Pelupessy", "C1", "line", 0.025, "25-30 Des 2026 (SoW)", "PPh 21 bukan pegawai, perkiraan 2,5%"),
-    ("Danton Sihombing", "C2", "line", 0.025, "25-30 Des 2026 (SoW)", "Honor sesi. PPh 21 bukan pegawai, perkiraan 2,5%. SoW perlu diubah ke total Rp12,5jt"),
-    ("Danton Sihombing", "C3", "line", 0.025, "25-30 Des 2026 (SoW)", "Kerangka pesan dan contoh identitas visual. Bagian dari total Rp12,5jt"),
+    ("Dicky C. Pelupessy", "D4", 600_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp6,6jt (SoW revisi)"),
+    ("Danton Sihombing", "C2", "line", 0.025, "25-30 Des 2026 (SoW)", "Honor sesi. PPh 21 bukan pegawai, perkiraan 2,5%. SoW perlu diubah ke total Rp15,6jt"),
+    ("Danton Sihombing", "C3", "line", 0.025, "25-30 Des 2026 (SoW)", "Kerangka pesan dan contoh identitas visual. Bagian dari total Rp15jt"),
+    ("Danton Sihombing", "D4", 600_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp15,6jt"),
     ("Ulfah Mahmudah", "C4", "line", 0.15, "25-30 Des 2026 (SoW)", "PPh 21 ASN final: Gol. III 5%, Gol. IV 15%. Cek golongan"),
+    ("Ulfah Mahmudah", "D4", 600_000, 0.15, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp5,6jt"),
     ("Riskia", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Rizkita", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Vania", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Maskapai / agen perjalanan", "D2", "line", 0.0, "Segera, sebelum 4 Des", "6 tiket PP. Talangan terbesar"),
     ("Koordinator proyek (nama dikonfirmasi)", "D3", "line", 0.0, "Setelah BI membayar", "Tarif PM per proyek"),
-    ("Taksi / rental mobil Bali", "D4", "line", 0.0, "9-13 Des", "Simpan bukti bayar"),
+    ("Rizkita", "D4", 350_000, 0.0, "Sebelum 10 Des",
+     "Transportasi lokal Bali masuk ke honor, seperti SoW Dicky (Galih 3 Des). Tarif tim Rp350rb PP"),
+    ("Taksi / rental mobil Bali", "D4", 700_000, 0.0, "9-13 Des", "Riskia dan Vania, 2 x Rp350rb. Simpan bukti bayar"),
     ("Galih", "FEE", "line", 0.0, "Setelah Termin 2 masuk", "Management fee 2% dari nilai kontrak (internal, tidak tampil ke BI)"),
 ]

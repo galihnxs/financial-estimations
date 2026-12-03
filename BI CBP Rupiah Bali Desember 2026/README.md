@@ -5,6 +5,22 @@ Proposal from Teman Journey to Bank Indonesia (DPU) to support the CBP Rupiah 20
 2. **Event, 11-12 Des, Movenpick Jimbaran:** 11 Des is the top-down input (three narasumber plus the panel, Sesi 6-10). 12 Des is the bottom-up input from KPwDN (Sesi 11-14). 10 Des (DPU's survey day with Beerka) is not our deliverable and is left out of the proposal.
 3. **Reporting, until 23 Des.**
 
+## Final version (3 Des 2026)
+
+The reviewed proposal that went to BI is `source/Final_Proposal sebagaimana dikirim ke BI.pdf` (edited in Google Docs, sent **without prices**). Our Word files now follow it exactly. From now on every proposal has two versions:
+
+| File | What it is |
+|---|---|
+| `Final - Proposal ... 2026 (harga disamarkan).docx` | Same text as sent to BI: price card blank, ends at "Hasil yang Diterima Bank Indonesia" (no team, confidentiality, budget or appendices). The sent PDF is the record of this version |
+| `Final - Proposal ... 2026.docx` | Same text plus the price card (Rp119.977.000), Tim Pelaksana, Kerahasiaan Data, Proposal Anggaran, termin, Ketentuan, and the legal appendices |
+| `SoW_Fasilitator - Rizkitta Amanda - ....docx` | SoW for Rizkita, laid out like the narasumber SoWs. Fee Rp5.600.000 net (local transport Rp350rb included, like Dicky; TJ pays only her flight), read from `rab_data.PAYOUTS` |
+
+What the final changed against rev 4: Sesi 9-10 (evening panel) removed from the 11 Des agenda, 11 Des now 08.30-15.00; one page each for Sesi 6, 7 and 8 with the narasumber cards; Output 5 removed and Output 4 is "Fasilitasi Sesi bersama KPwDN"; 18 and 23 Des rows removed from Jadwal Kerja; Hasil yang Diterima keeps only the synthesis report, Output 3 and the appendix; Danton is "Tenaga ahli brand strategist". Price unchanged.
+
+Rebuild: `python build/build_final.py "<rev4>.docx" "Final - <name>.docx" "Final - <name> (harga disamarkan).docx"` and `python build/build_sow_rizkita.py "SoW_Fasilitator - ....docx"`. TOC page numbers refresh when Word opens the file.
+
+**Narasumber fees raised (3 Des 2026, after the price went to BI):** Dicky Rp6jt, Danton Rp15jt (C2 Rp10jt + C3 Rp5jt), Ulfah Rp5jt, each plus Rp600rb local transport paid inside their fee (D4). Rizkitta also gets her Rp350rb transport in her fee; only Riskia and Vania's transport (Rp700rb) goes to a taxi/rental. Prices to BI are locked (`FIXED_PRICE` for C1-C4 and D4), so the contract stays Rp119.977.000. Cost rises Rp7.250.000 to Rp75.049.540, net profit falls to Rp42,5jt, net margin 35,4% (was 41,5%). Revised SoWs: `rev.SoW_Narasumber Sesi 7 - Danton ...` (Rp15.600.000, adds the handout and the final proposal's Sesi 7 brand audit topics) and `rev.SoW_Narasumber Sesi 8 - Ulfah ...` (Rp5.600.000), built by `build/build_sow_narasumber.py danton|ulfah <out.docx>` with fees read from `rab_data.PAYOUTS`. Dicky's revised SoW (Rp6.600.000) came from Google Docs and is in `source/`.
+
 ## Files
 
 | File | What it is |
