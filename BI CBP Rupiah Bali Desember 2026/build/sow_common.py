@@ -71,6 +71,8 @@ def para(parts, align=3, after=6, size=None):
     p = d.add_paragraph()
     p.alignment = align
     p.paragraph_format.space_after = Pt(after)
+    if after <= 2:   # a short label ("Total Biaya:") stays on the page of the list or table it introduces
+        p.paragraph_format.keep_with_next = True
     if isinstance(parts, str):
         parts = [(parts, "")]
     return runs(p, parts, size)

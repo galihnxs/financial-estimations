@@ -5,6 +5,43 @@ Proposal from Teman Journey to Bank Indonesia (DPU) to support the CBP Rupiah 20
 2. **Event, 11-12 Des, Movenpick Jimbaran:** 11 Des is the top-down input (three narasumber plus the panel, Sesi 6-10). 12 Des is the bottom-up input from KPwDN (Sesi 11-14). 10 Des (DPU's survey day with Beerka) is not our deliverable and is left out of the proposal.
 3. **Reporting, until 23 Des.**
 
+## Rev 5: contract Rp150jt and Ribka Lemuel (4 Des 2026)
+
+The price is agreed at **Rp150.000.000**, and **Ribka Lemuel** (Strategy Associate) joins as fasilitator pendamping for Danton's Sesi 7.
+
+| | Rev 4 (3 Des) | **Rev 5** |
+|---|---|---|
+| Price to BI | Rp119.977.000 | **Rp150.000.000** |
+| Cost TJ pays out | Rp75.049.540 | Rp84.150.000 (incl. Ribka Rp8,5jt and Galih 2% = Rp3jt) |
+| Net profit after PPh 23 | Rp42,5jt | **Rp62.850.000** |
+| Net margin | 35,4% | **41,9%** |
+| Termin 1 / Termin 2 | Rp21.516.000 / Rp98.461.000 | Rp21.516.000 / **Rp128.484.000** |
+
+How the Rp150jt is built (`rab_data.py`):
+- `CONTRACT_PRICE = 150_000_000`. Every line keeps Galih's markup and the **management fee is the balancing figure** (fee = contract price minus line prices, Rp20.905.000 = 16,2% of the subtotal). BI only sees the three component subtotals, so the fee size is not visible.
+- The price locks on C1-C4 and D4 are lifted (they were only there because the Rp119.977.000 price had gone out): Dicky Rp9jt, Danton Rp13jt + Rp6,5jt, Ulfah Rp7jt.
+- Ribka: **C5** honor Rp4jt (markup 30%, like Danton), **D2** flights now 7 people at Rp4jt max, **D4** local transport now one package of Rp3,35jt for 7 people (her Rp500rb included). Payouts: Rp4,5jt in her SoW (PPh 21 estimate 2,5%), paid 25-30 Des like the narasumber.
+- Termin 1 stays Rp21.516.000 (stage 1 scope unchanged), Termin 2 takes the rest (`TERMIN_1`).
+- Proposal components: Operasional Rp34.485.000, 11 Des Rp65.539.000, 12 Des Rp49.976.000.
+
+Files changed: `[RAB] ... 1-23 Desember - Rev 5.xlsx` (Rev 4 kept for reference), the internal workbook, both `Final - Proposal ...` docx and PDF, and the new `SoW_Fasilitator Pendamping Sesi 7 - Ribka Lemuel - ...` docx and PDF. Ribka's profile card is `build/fasilitator_sesi7_ribka.png` (from `source/photos/ribka_lemuel_profil.jpg`, built by `make_card_ribka.py`).
+
+In the proposal (both versions): Danton's row in the narasumber table says "Didampingi Ribka Lemuel (Strategy Associate)", the 11 Des agenda says "Narasumber dan fasilitator pendamping dari kami", and a new page "Sesi 7: Fasilitator Pendamping" (role and her card) follows the Sesi 7 page, which is unchanged. Priced version only: price card, Tim Pelaksana row, budget (7 people for flights and transport, a bullet for her, new subtotals), personnel note (8 people), termin and Ketentuan.
+
+Rebuild (Windows, from this folder; LibreOffice does the recalculation and the PDFs):
+
+```bash
+python build/build_rab.py --recalc
+python build/build_rab_tim.py --recalc                 # writes Rev 5
+python build/make_card_ribka.py
+python build/build_final_rev5.py "Final - <name>.docx" "Final - <name> (harga disamarkan).docx"   # start from the rev 4 Final files (git)
+soffice --headless --convert-to pdf --outdir <tmp> "Final - <name>.docx"   # then:
+python build/toc_refresh.py "Final - <name>.docx" "<tmp>/Final - <name>.pdf"   # TOC page numbers from the render
+python build/build_sow_ribka.py "SoW_Fasilitator Pendamping Sesi 7 - Ribka Lemuel - ....docx"
+```
+
+The Final files are patched, not rebuilt from the template, because they carry hand edits (budget bullets, TOC) that `build_proposal.py` does not reproduce.
+
 ## Final version (3 Des 2026)
 
 The reviewed proposal that went to BI is `source/Final_Proposal sebagaimana dikirim ke BI.pdf` (edited in Google Docs, sent **without prices**). Our Word files now follow it exactly. From now on every proposal has two versions:

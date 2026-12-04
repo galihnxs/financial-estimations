@@ -23,7 +23,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 import rab_data as R
 
-OUT = Path(__file__).resolve().parent.parent / "[RAB] Teman Journey x Bank Indonesia 1-23 Desember - Rev 4.xlsx"
+OUT = Path(__file__).resolve().parent.parent / "[RAB] Teman Journey x Bank Indonesia 1-23 Desember - Rev 5.xlsx"
 
 RP = '"Rp"#,##0;[Red]-"Rp"#,##0'
 PCT = "0%"
@@ -83,9 +83,9 @@ wb = Workbook()
 # ================================================================= RAB 10-12 Des
 ws = wb.active
 ws.title = "RAB"
-title(ws, "RAB Teman Journey x Bank Indonesia: Desain Program CBP Rupiah 2027 (pra-kegiatan 1-9 Des, Bali 10-12 Des 2026), Rev 4",
+title(ws, "RAB Teman Journey x Bank Indonesia: Desain Program CBP Rupiah 2027 (pra-kegiatan 1-9 Des, Bali 10-12 Des 2026), Rev 5 (kontrak Rp150jt)",
       "Kiri (merah) = BIAYA yang dibayar Teman Journey. Kanan (hijau) = HARGA KE BI setelah margin. Sel biru = input. "
-      "Angka ke BI = kolom hijau saja.")
+      "Angka ke BI = kolom hijau saja. Total ke BI = nilai kontrak yang disepakati (sel biru), management fee = selisihnya.")
 # band row
 cell(ws, 4, 1, "", fill=NAVY)
 ws.merge_cells("A4:G4")
@@ -148,14 +148,14 @@ cell(ws, SUB, 12, gsum("L"), font=BOLD, fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB, 13, gsum("M"), font=BOLD, fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB + 1, 8, f"Management fee Galih {R.GALIH_FEE:.0%} dari nilai kontrak (internal)", align=WRAP)
 cell(ws, SUB + 1, 9, f"=ROUND(L{SUB + 2}*{R.GALIH_FEE},0)", fill=COST_TINT, fmt=RP)
-cell(ws, SUB + 1, 10, R.MGMT_FEE, font=BLUE, fill=PRICE_TINT, fmt=PCT, align=CENTER)
-cell(ws, SUB + 1, 11, "Management fee", font=BOLD)
-cell(ws, SUB + 1, 12, f"=L{SUB}*J{SUB + 1}", fill=PRICE_TINT, fmt=RP)
+cell(ws, SUB + 1, 10, f"=L{SUB + 1}/L{SUB}", fill=PRICE_TINT, fmt="0.0%", align=CENTER)
+cell(ws, SUB + 1, 11, "Management fee (selisih ke nilai kontrak)", font=BOLD, align=WRAP)
+cell(ws, SUB + 1, 12, f"=L{SUB + 2}-L{SUB}", fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB + 1, 13, f"=L{SUB + 1}-I{SUB + 1}", fill=PRICE_TINT, fmt=RP)
 cell(ws, SUB + 2, 8, "TOTAL BIAYA", font=WB, fill=COST_BAND)
 cell(ws, SUB + 2, 9, f"=I{SUB}+I{SUB + 1}", font=WB, fill=COST_BAND, fmt=RP)
-cell(ws, SUB + 2, 11, "TOTAL KE BI", font=WB, fill=PRICE_BAND)
-cell(ws, SUB + 2, 12, f"=L{SUB}+L{SUB + 1}", font=WB, fill=PRICE_BAND, fmt=RP)
+cell(ws, SUB + 2, 11, "TOTAL KE BI (kontrak)", font=WB, fill=PRICE_BAND)
+cell(ws, SUB + 2, 12, R.CONTRACT_PRICE, font=Font(name=F, bold=True, color="FFFF00"), fill=PRICE_BAND, fmt=RP)
 cell(ws, SUB + 2, 13, f"=L{SUB + 2}-I{SUB + 2}", font=WB, fill=PRICE_BAND, fmt=RP)
 COST = f"'RAB'!$I${SUB + 2}"
 line_row["FEE"] = SUB + 1   # Galih's 2% sits on the fee row, column I
@@ -257,7 +257,7 @@ for k, (name, when, amount) in enumerate(R.instalments()):
     cell(um, rr, 1, name, font=BOLD, fill=PRICE_TINT)
     cell(um, rr, 2, when, align=WRAP)
     cell(um, rr, 3, amount, fmt=RP, fill=PRICE_TINT)
-    cell(um, rr, 4, "Nilai Tahap 1 termasuk fee 10%" if k == 0 else "Sisa nilai kontrak (Tahap 2 dan 3)", align=WRAP)
+    cell(um, rr, 4, "Tetap seperti rev 4 (lingkup Tahap 1 tidak berubah)" if k == 0 else "Sisa nilai kontrak (Tahap 2 dan 3)", align=WRAP)
 cell(um, 17, 2, "Cek: jumlah termin = tagihan")
 cell(um, 17, 3, '=IF(C15+C16=C5,"OK","TIDAK COCOK")', font=BOLD)
 cell(um, 19, 1, "KAS SEMENTARA (talangan)", font=BOLD, border=False)
@@ -286,7 +286,10 @@ widths(rk, [38, 16, 16, 18])
 wb.save(OUT)
 print("saved", OUT)
 
-if "--recalc" in sys.argv:
+if "--recalc" in sys.argv and sys.platform == "win32":
+    import recalc
+    recalc.recalc(OUT)
+elif "--recalc" in sys.argv:
     subprocess.run(["osascript", "-e", f'''
 with timeout of 300 seconds
 tell application "Microsoft Excel"

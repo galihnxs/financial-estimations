@@ -61,7 +61,8 @@ ASSUMPTIONS = [
     ("pkp", "Status pajak Teman Journey", "Non-PKP", "-", "Tidak memungut PPN (sama dengan proposal BSN dan Jampurnas)"),
     ("pph23", "PPh 23 dipotong BI", R.PPH23, "%", "Dihitung sebagai biaya (konservatif), sama dengan RAB Jampurnas dan Fit and Proper"),
     ("komisi", "Komisi (% dari profit kotor)", R.KOMISI, "%", "0%: proyek ditangani langsung, tanpa komisi (Galih 1 Des 2026)"),
-    ("fee", "Management fee (% dari subtotal harga)", R.MGMT_FEE, "%", "Dari draf RAB 10-12 Des"),
+    ("kontrak", "Nilai kontrak disepakati dengan BI", R.CONTRACT_PRICE, "Rp", "Galih 4 Des 2026. Management fee = nilai kontrak - subtotal harga"),
+    ("fee", "Management fee draf (% dari biaya, hanya untuk pembanding draf)", R.MGMT_FEE, "%", "Dari draf RAB 10-12 Des"),
     ("galih", "Management fee Galih (% dari nilai kontrak, biaya)", R.GALIH_FEE, "%", "Biaya internal, dibayar ke Galih (1 Des 2026). Tidak tampil ke BI"),
     ("m_floor", "Batas bawah margin nett", R.MARGIN_FLOOR, "%", "Usulan. Proyek ini banyak biaya titipan (tiket, narasumber)"),
     ("m_target", "Target margin nett", R.MARGIN_TARGET, "%", "Margin nett model TJ 2027 v15 (26,1%)"),
@@ -73,6 +74,8 @@ for r, (key, label, value, unit, src) in enumerate(ASSUMPTIONS, start=4):
     c.font = BLUE
     if unit == "%":
         c.number_format = PCT
+    elif unit == "Rp":
+        c.number_format = RP
     asm.cell(row=r, column=3, value=unit)
     asm.cell(row=r, column=4, value=src).alignment = WRAP
     for col in range(1, 5):
@@ -125,8 +128,9 @@ SUB = r + 1
 gsum = lambda L: "=" + "+".join(f"{L}{group_rows[g]}" for g in R.GROUPS)
 rows = [
     ("Subtotal", gsum("H"), gsum("K"), None),
-    ("Management fee (harga) / fee Galih (biaya)", f"=ROUND(K{SUB + 2}*{A['galih']},0)", f"=K{SUB}*{A['fee']}", None),
-    ("TOTAL", f"=H{SUB}+H{SUB + 1}", f"=K{SUB}+K{SUB + 1}", None),
+    ("Management fee (harga, selisih ke kontrak) / fee Galih (biaya)", f"=ROUND(K{SUB + 2}*{A['galih']},0)",
+     f"=K{SUB + 2}-K{SUB}", None),
+    ("TOTAL", f"=H{SUB}+H{SUB + 1}", f"={A['kontrak']}", None),
 ]
 for k, (label, h, j, _) in enumerate(rows):
     rr = SUB + k
@@ -148,7 +152,7 @@ rab.freeze_panes = "C5"
 
 # ---------------------------------------------------------------- Margin
 mg = wb.create_sheet("Margin")
-title(mg, "MARGIN - draf awal (biaya + fee 10%) vs harga di proposal (markup per baris + fee 10%)",
+title(mg, "MARGIN - draf awal (biaya + fee 10%) vs nilai kontrak Rp150jt (markup per baris + management fee sebagai selisih)",
       "Non-PKP: tidak ada PPN. PPh 23 dipotong BI dari nilai tagihan. Komisi dari profit kotor.")
 header(mg, 4, ["Baris", "Draf awal (biaya + fee 10%)", "Proposal (harga di dokumen)", "Pembanding: markup tanpa fee"])
 labels = ["NILAI AKHIR ke BI", "PPh 23 dipotong BI", "AFTER PAJAK", "Jumlah biaya", "AFTER COST (profit kotor)",
@@ -184,7 +188,7 @@ mg["B12"].fill = RED_FILL
 q0 = 17
 mg.cell(row=q0, column=1, value="HARGA YANG DIBUTUHKAN UNTUK MARGIN NETT TERTENTU (biaya tetap)").font = BOLD
 header(mg, q0 + 1, ["Margin nett", "Harga ke BI", "Profit nett", "Harga / biaya"])
-for i, m in enumerate([0.064, 0.20, 0.26, 0.319, 0.35, 0.415]):
+for i, m in enumerate([0.064, 0.20, 0.26, 0.319, 0.354, 0.419]):
     rr = q0 + 2 + i
     mg.cell(row=rr, column=1, value=m).number_format = PCT
     mg.cell(row=rr, column=2, value=f"=(1-{A['komisi']})*{LINECOST}/((1-{A['pph23']}-{A['galih']})*(1-{A['komisi']})-A{rr})").number_format = RP
@@ -194,15 +198,16 @@ for i, m in enumerate([0.064, 0.20, 0.26, 0.319, 0.35, 0.415]):
         mg.cell(row=rr, column=col).border = BOX
 n0 = q0 + 10
 notes = [
-    "CATATAN (revisi 4, 1 Des 2026: Tahap 1 survei dan FGD KPwDN ditambahkan. Komisi 0%, proyek langsung)",
-    "00. Biaya kini termasuk management fee Galih 2% dari nilai kontrak (Rp2,4jt), dibayar setelah Termin 2. Biaya internal, tidak tampil di proposal.",
+    "CATATAN (revisi 5, 4 Des 2026: nilai kontrak disepakati Rp150jt, Ribka Lemuel ditambahkan sebagai fasilitator pendamping Sesi 7)",
+    "R5. Kontrak Rp150jt. Baris dihargai dengan markup arahan Galih, management fee = selisih ke Rp150jt. Kunci harga C1-C4 dan D4 dilepas. Ribka: honor Rp4jt (C5), transportasi lokal Rp500rb (D4), tiket maks Rp4jt (D2, kini 7 orang). Termin 1 tetap Rp21.516.000.",
+    "00. Biaya termasuk management fee Galih 2% dari nilai kontrak (Rp3jt), dibayar setelah Termin 2. Biaya internal, tidak tampil di proposal.",
     "0. Tahap 1 (P1-P7, Rp21,5jt termasuk fee) sudah disepakati dengan DPU. Biaya tim Tahap 1 sementara Rp0 (Galih 1 Des), jadi margin naik. Jika tim dibayar tambahan, isi kolom Biaya satuan baris P.",
     "1. Draf melewatkan 4 biaya nyata: desain sesi (A3), bahan diskusi (A4), koordinator proyek Rp3jt (D3, tarif PM yang benar-benar dibayar) dan transport lokal (D4). Biaya naik Rp8,1jt.",
     "2. Fasilitasi (A2) dan laporan (B1) dihargai dengan patokan, bukan biaya + markup: A2 = 3 sesi x pagu SBM moderator Rp700rb per hari, B1 = Rp2,25jt per dokumen (pagu modul Rp5jt).",
-    "3. Narasumber, tiket, pulsa dan uang harian tetap memakai markup arahan Galih (30%, 40-50%, 10%, 20%). Danton (C2 + C3, total Rp16,25jt) adalah porsi narasumber terbesar, jangan dinaikkan lagi.",
-    "4. Total Rp120jt melewati Rp100jt, batas pengadaan langsung jasa konsultansi di Perpres 12/2021. Aturan BI bisa berbeda: tanyakan metode pengadaan ke DPU. Tetap satu kontrak dengan dua termin, jangan dipecah jadi dua kontrak.",
+    "3. Narasumber, tiket, pulsa dan uang harian tetap memakai markup arahan Galih (30%, 40-50%, 10%, 20%). Danton (C2 + C3, harga Rp19,5jt untuk biaya Rp15jt) adalah porsi narasumber terbesar. BI hanya melihat subtotal per komponen.",
+    "4. Total Rp150jt melewati Rp100jt, batas pengadaan langsung jasa konsultansi di Perpres 12/2021. Aturan BI bisa berbeda: tanyakan metode pengadaan ke DPU. Tetap satu kontrak dengan dua termin, jangan dipecah jadi dua kontrak.",
     "5. Biaya tetap TJ sekitar Rp17jt per bulan, Rp21jt jika sewa, akuntan dan BPJS ikut dihitung (ExpenditureAnalysis). Tim inti terpakai sekitar 3 minggu di Desember, jadi proyek ini menanggung sekitar Rp15jt biaya tetap.",
-    "6. Kas: Termin 1 (Rp21,5jt) setelah laporan sintesis 9 Des menutup sebagian besar talangan tiket (Rp24jt). Termin 2 (Rp98,5jt) setelah laporan akhir.",
+    "6. Kas: Termin 1 (Rp21,5jt) setelah laporan sintesis 9 Des menutup sebagian besar talangan tiket (Rp28jt, 7 orang). Termin 2 (Rp128,5jt) setelah laporan akhir.",
     "7. Hotel dan konsumsi diasumsikan dari panitia BI. Jika tidak, biaya naik sekitar Rp1,5-2jt per kamar per malam.",
 ]
 for k, t in enumerate(notes):
@@ -273,7 +278,7 @@ for g, gname in R.GROUPS.items():
         bi.cell(row=rr, column=4, value=f"=RAB!J{src}").number_format = RP
         bi.cell(row=rr, column=5, value=f"=RAB!K{src}").number_format = RP
         rr += 1
-for label, f in (("Subtotal", f"=RAB!K{SUB}"), ("Management fee 10%", f"=RAB!K{SUB + 1}"), ("TOTAL", f"={PRICE}")):
+for label, f in (("Subtotal", f"=RAB!K{SUB}"), ("Biaya manajemen dan koordinasi", f"=RAB!K{SUB + 1}"), ("TOTAL", f"={PRICE}")):
     rr += 0
     bi.cell(row=rr, column=4, value=label).font = BOLD
     c = bi.cell(row=rr, column=5, value=f)
@@ -289,7 +294,7 @@ widths(bi, [6, 70, 20, 15, 15])
 # ---------------------------------------------------------------- Pemetaan Proposal
 pm = wb.create_sheet("Pemetaan Proposal")
 title(pm, "PEMETAAN RAB KE 3 KOMPONEN DI PROPOSAL (Galih 1 Des 2026)",
-      "Biaya sesi dan uang harian dibagi rata 11 dan 12 Des. Koordinator proyek dan fee 10% = tactical project management, "
+      "Biaya sesi dan uang harian dibagi rata 11 dan 12 Des. Koordinator proyek dan management fee = tactical project management, "
       "dibagi sebanding besar kedua hari. Perjalanan saja yang masuk operasional.")
 names = {k: t for k, t, _ in R.COMPONENTS}
 header(pm, 4, ["Kode", "Item RAB", "Komponen di proposal", "Nilai"])
@@ -322,7 +327,10 @@ widths(pm, [7, 50, 55, 18])
 wb.save(OUT)
 print("saved", OUT)
 
-if "--recalc" in sys.argv:
+if "--recalc" in sys.argv and sys.platform == "win32":
+    import recalc
+    recalc.recalc(OUT)
+elif "--recalc" in sys.argv:
     # Let Excel compute and cache every formula, so other tools (and build_proposal checks) can read values.
     subprocess.run(["osascript", "-e", f'''
 with timeout of 300 seconds

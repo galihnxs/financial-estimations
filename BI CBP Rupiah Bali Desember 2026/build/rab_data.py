@@ -13,7 +13,10 @@ Two numbers per line:
 PKP = False            # Teman Journey is Non-PKP, so no PPN is charged
 PPH23 = 0.02           # PPh 23 withheld by BI, treated as a cost (conservative)
 KOMISI = 0.0           # no commission: TJ handles this project directly (Galih 1 Des 2026). Was 10%.
-MGMT_FEE = 0.10        # management fee on the price subtotal, kept from the draft RAB
+MGMT_FEE = 0.10        # management fee rate of the draft RAB; now only used for the draft comparison
+CONTRACT_PRICE = 150_000_000   # price agreed with BI (Galih 4 Des 2026). The management fee is the balancing figure:
+                               # fee = contract price - line prices, so the RAB always adds up to the agreed price.
+TERMIN_1 = 21_516_000  # stage 1 instalment, unchanged from rev 4 (stage 1 scope did not change). Termin 2 is the rest.
 GALIH_FEE = 0.02       # internal cost: 2% of the contract value paid to Galih as management fee (Galih 1 Des 2026).
                        # Cost side only, never shown to BI.
 MARGIN_FLOOR, MARGIN_TARGET = 0.20, 0.26   # 26% = net margin in the TJ 2027 model v15
@@ -99,30 +102,35 @@ LINES = [
     ("C4", "C", "Honorarium narasumber kementerian/lembaga", "Sesi 8: Praktik baik program publik berskala nasional",
      1, "orang", 1, "kegiatan", 5_000_000, 0.40,
      "Ulfah Mahmudah (Kemendikdasmen): honor Rp5jt (Galih 3 Des, naik dari Rp3jt) + transportasi lokal Rp600rb di D4. Harga dikunci. Awalnya Markup 40% karena ASN (pagu batas tertinggi SBM)."),
+    ("C5", "C", "Honorarium fasilitator pendamping Sesi 7", "Strategy associate pendamping narasumber brand strategist",
+     1, "orang", 1, "kegiatan", 4_000_000, 0.30,
+     "BARU (Galih 4 Des). Ribka Lemuel, Strategy Associate, membantu sesi Danton. Honor Rp4jt + transportasi lokal "
+     "Rp500rb di D4 + tiket PP maks Rp4jt di D2. Markup 30% seperti Danton."),
     ("D1", "D", "Uang harian tim inti Teman Journey", "10-12 Desember 2026",
      3, "orang", 3, "hari", 250_000, 0.40,
      "Tim sendiri, markup 40%. Harga Rp350rb per orang per hari."),
-    ("D2", "D", "Tiket pesawat pulang-pergi Jakarta-Bali", "3 tim Teman Journey dan 3 narasumber",
-     6, "orang", 1, "PP", 4_000_000, 0.10,
-     "Markup hati-hati 10% (Rp4,4jt per PP), cadangan jika tarif musim liburan naik. Pelajaran BI KPW Batam: tiket menggerus margin."),
+    ("D2", "D", "Tiket pesawat pulang-pergi Jakarta-Bali", "3 tim Teman Journey, 1 fasilitator pendamping Sesi 7, dan 3 narasumber",
+     7, "orang", 1, "PP", 4_000_000, 0.10,
+     "Batas tiket Rp4jt per PP, termasuk Ribka (Galih 4 Des, 6 jadi 7 orang). Markup hati-hati 10% (Rp4,4jt per PP), "
+     "cadangan jika tarif musim liburan naik. Pelajaran BI KPW Batam: tiket menggerus margin."),
     ("D3", "D", "Koordinator proyek", "Logistik narasumber, tiket, jadwal, dan administrasi",
      1, "orang", 1, "kegiatan", 3_000_000, 0.50,
      "BARU. Fee PM per proyek yang benar-benar dibayar: Rp3jt (ExpenditureAnalysis, temuan 3). Markup 50%."),
-    ("D4", "D", "Transportasi lokal Bali", "Bandara Ngurah Rai - Movenpick Jimbaran",
-     6, "orang", 1, "PP", 475_000, 0.10,
-     "Rata-rata Rp475rb = (3 narasumber x Rp600rb + 3 tim x Rp350rb) / 6 (Galih 3 Des). Narasumber dan Rizkitta menerima "
-     "transportasi lokal di honornya; Riskia dan Vania dibayarkan ke taksi/rental. Harga dikunci Rp385rb per orang."),
+    ("D4", "D", "Transportasi lokal Bali", "Bandara Ngurah Rai - Movenpick Jimbaran, 7 orang pulang-pergi",
+     1, "paket", 1, "kali", 3_350_000, 0.10,
+     "7 orang: 3 narasumber x Rp600rb + Ribka Rp500rb + 3 tim x Rp350rb = Rp3,35jt (Galih 3 dan 4 Des). Ditulis per paket "
+     "karena tarif per orang berbeda. Narasumber, Ribka, dan Rizkitta menerima transportasi lokal di honornya; Riskia dan "
+     "Vania dibayarkan ke taksi/rental. Markup 10%."),
 ]
 
 # Internal payout per person (the draft's "SDM INTERNAL" block), for checking only.
 TEAM_PAYOUT = {"Riskia": 1_750_000, "Rizkita": 1_750_000, "Vania": 1_000_000}
 
 
-# Lines priced as a fixed amount: stage 1 team work (no cost to TJ yet), and lines whose cost rose after the price
-# was sent to BI.
-FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000,
-               # Locked at the rev 4 price (proposal sent to BI 3 Des 2026); only the cost changed after that.
-               "C1": 6_000_000, "C2": 9_750_000, "C3": 6_500_000, "C4": 4_200_000, "D4": 385_000}
+# Lines priced as a fixed amount: stage 1 team work (no cost to TJ yet).
+# Rev 5 (4 Des 2026): the price locks on C1-C4 and D4 are lifted. They were only there because the Rp119.977.000 price
+# had gone out; with the price renegotiated to Rp150jt every narasumber line is back on Galih's markups.
+FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000}
 
 
 def unit_price(line):
@@ -132,14 +140,15 @@ def unit_price(line):
 
 
 def stage_price(stage):
-    """Price of one stage including its share of the management fee (used for the payment instalments)."""
+    """Price of one stage including its share of the management fee (for reference)."""
     groups = next(st[3] for st in STAGES if st[0] == stage)
     sub = sum(total(l, "price") for l in LINES if l[1] in groups)
-    return sub + round(sub * MGMT_FEE)
+    s = summary()
+    return sub + round(sub * s["fee"] / s["subtotal"])
 
 
 def instalments():
-    first = stage_price("Tahap 1")
+    first = TERMIN_1
     return [("Termin 1", "Setelah laporan sintesis survei dan FGD diserahkan (9 Des 2026)", first),
             ("Termin 2", "Setelah laporan akhir diserahkan (23 Des 2026)", summary()["price"] - first)]
 
@@ -152,14 +161,16 @@ def total(line, which):
 def summary():
     line_cost = sum(total(l, "cost") for l in LINES)
     sub = sum(total(l, "price") for l in LINES)
-    fee = round(sub * MGMT_FEE)
-    price = sub + fee
+    price = CONTRACT_PRICE
+    fee = price - sub
+    assert fee >= 0, "line prices exceed the agreed contract price"
     galih = round(price * GALIH_FEE)
     cost = line_cost + galih
     after_tax = price * (1 - PPH23)
     gross = after_tax - cost
     net = gross * (1 - KOMISI)
-    return dict(cost=cost, line_cost=line_cost, galih=galih, subtotal=sub, fee=fee, price=price, pph23=price * PPH23,
+    return dict(cost=cost, line_cost=line_cost, galih=galih, subtotal=sub, fee=fee, fee_rate=fee / sub, price=price,
+                pph23=price * PPH23,
                 after_tax=after_tax, gross=gross, komisi=gross * KOMISI, net=net, margin=net / price)
 
 
@@ -189,7 +200,7 @@ COMPONENTS = [
     ("D12", "Sabtu, 12 Desember 2026: Masukan Bottom-Up dari KPwDN",
      "Luaran: laporan sintesis survei 46 KPwDN dan FGD, serta laporan hasil diskusi"),
 ]
-ALLOC = {"D2": "OPS", "D4": "OPS", "C1": "D11", "C2": "D11", "C3": "D11", "C4": "D11",
+ALLOC = {"D2": "OPS", "D4": "OPS", "C1": "D11", "C2": "D11", "C3": "D11", "C4": "D11", "C5": "D11",
          "P1": "D12", "P2": "D12", "P3": "D12", "P4": "D12", "P5": "D12", "P6": "D12", "P7": "D12", "B1": "D12",
          "A1": "SPLIT", "A2": "SPLIT", "A3": "SPLIT", "A4": "SPLIT", "D1": "SPLIT", "D3": "PM"}
 # How split lines read in the proposal, per day.
@@ -203,13 +214,14 @@ DAY_ITEMS = {
 }
 # Head counts shown next to single-line items so each figure is easy to justify.
 VOL_LABEL = {
-    "D2": "6 orang (3 tim Teman Journey dan 3 narasumber), pulang-pergi",
-    "D4": "6 orang, bandara ke hotel pulang-pergi",
-    "C1": "1 orang", "C2": "1 orang", "C4": "1 orang",
+    "D2": "7 orang (3 tim Teman Journey, 1 fasilitator pendamping, dan 3 narasumber), pulang-pergi",
+    "D4": "7 orang, bandara ke hotel pulang-pergi",
+    "C1": "1 orang", "C2": "1 orang", "C4": "1 orang", "C5": "1 orang",
     "P3": "2 fasilitator x 2 sesi",
 }
 # Everyone the price pays for, for the budget note.
-PERSONNEL = [("narasumber Diskusi Tenaga Ahli", 3), ("fasilitator psikolog", 3), ("koordinator proyek", 1)]
+PERSONNEL = [("narasumber Diskusi Tenaga Ahli", 3), ("fasilitator pendamping Sesi 7", 1), ("fasilitator psikolog", 3),
+             ("koordinator proyek", 1)]
 
 
 def item_label(line):
@@ -227,7 +239,7 @@ def proposal_allocation():
         elif a != "PM":
             rows.append((code, l[2], a, amt))
     pm_lines = [(l[0], l[2], total(l, "price")) for l in LINES if ALLOC[l[0]] == "PM"]
-    pm_lines.append(("FEE", "Biaya manajemen dan koordinasi 10%", summary()["fee"]))
+    pm_lines.append(("FEE", "Biaya manajemen dan koordinasi", summary()["fee"]))
     base = {k: sum(r[3] for r in rows if r[2] == k) for k in ("D11", "D12")}
     share11 = base["D11"] / (base["D11"] + base["D12"])
     for code, name, amt in pm_lines:
@@ -253,7 +265,8 @@ def proposal_components():
 if __name__ == "__main__":
     s, ds = summary(), draft_summary()
     print("cost", s["cost"], "| draft fixed price", ds["price"], f"margin {ds['margin']:.1%}")
-    print("proposal price", s["price"], f"net {s['net']:,.0f} margin {s['margin']:.1%}", "galih fee", s["galih"])
+    print("proposal price", s["price"], f"net {s['net']:,.0f} margin {s['margin']:.1%}", "galih fee", s["galih"],
+          f"| subtotal {s['subtotal']:,} fee {s['fee']:,} ({s['fee_rate']:.1%})", "| cost", s["cost"])
     nf = (s["subtotal"] * (1 - PPH23) - s["cost"]) * (1 - KOMISI)
     print("without fee", s["subtotal"], f"margin {nf / s['subtotal']:.1%}")
     for l in LINES:
@@ -291,10 +304,13 @@ PAYOUTS = [
     ("Danton Sihombing", "D4", 600_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp15,6jt"),
     ("Ulfah Mahmudah", "C4", "line", 0.15, "25-30 Des 2026 (SoW)", "PPh 21 ASN final: Gol. III 5%, Gol. IV 15%. Cek golongan"),
     ("Ulfah Mahmudah", "D4", 600_000, 0.15, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp5,6jt"),
+    ("Ribka Lemuel", "C5", "line", 0.025, "25-30 Des 2026 (SoW)",
+     "Fasilitator pendamping Sesi 7. PPh 21 bukan pegawai, perkiraan 2,5%. Total SoW Rp4,5jt"),
+    ("Ribka Lemuel", "D4", 500_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp4,5jt"),
     ("Riskia", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Rizkita", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Vania", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
-    ("Maskapai / agen perjalanan", "D2", "line", 0.0, "Segera, sebelum 4 Des", "6 tiket PP. Talangan terbesar"),
+    ("Maskapai / agen perjalanan", "D2", "line", 0.0, "Segera, sebelum 4 Des", "7 tiket PP (termasuk Ribka), maks Rp4jt per PP. Talangan terbesar"),
     ("Koordinator proyek (nama dikonfirmasi)", "D3", "line", 0.0, "Setelah BI membayar", "Tarif PM per proyek"),
     ("Rizkita", "D4", 350_000, 0.0, "Sebelum 10 Des",
      "Transportasi lokal Bali masuk ke honor, seperti SoW Dicky (Galih 3 Des). Tarif tim Rp350rb PP"),
