@@ -1,9 +1,12 @@
-"""Scope of Work for Ribka Lemuel (Strategy Associate), fasilitator pendamping Sesi 7, CBP Rupiah evaluation (4 Des 2026).
+"""Scope of Work for Ribka Lemuel (Strategy Associate), narasumber pendamping Sesi 7, CBP Rupiah evaluation (5 Des 2026).
 
-Ribka was added after the contract was agreed at Rp150jt (Galih 4 Des 2026) to help Danton Sihombing run Sesi 7 (Brand
-Audit dan Strategi). Layout follows the narasumber SoWs (sow_common). Session text follows the final proposal sent to
-BI. Fee is her lines in rab_data.PAYOUTS (C5 honor Rp4jt + D4 local transport Rp500rb). Her flight is paid by Teman
-Journey (D2, max Rp4jt) and is not part of the fee.
+Ribka was added after the contract was agreed at Rp150jt (Galih 4 Des 2026). She is a narasumber pendamping, not a
+facilitator (Galih 5 Des): her skills complement Danton Sihombing's in Sesi 7 (Brand Audit dan Strategi), and Danton
+stays the lead for the topic. Danton brings visual communication, brand identity and design; Ribka brings brand
+strategy from the business and consumer side (15 years agency and corporate: Landor, Publicis, McCann, FKS; national
+consumer brands; MA Design Management). Layout follows the narasumber SoWs (sow_common). Fee is her lines in
+rab_data.PAYOUTS (C5 honor Rp3,5jt + D4 local transport Rp500rb = Rp4jt). Her flight is paid by Teman Journey (D2, max
+Rp4jt) and is not part of the fee.
 
 usage: python build_sow_ribka.py <out.docx>
 """
@@ -16,9 +19,9 @@ from sow_common import d, para, heading, bullets, table, rupiah, terbilang  # no
 
 OUT = sys.argv[1]
 PAYEE = "Ribka Lemuel"
-ROLE = "Fasilitator Pendamping Sesi 7"
+ROLE = "Narasumber Pendamping Sesi 7"
 LINES = {l[0]: l for l in R.LINES}
-FEE_TEXT = {"C5": ("Honorarium fasilitator pendamping", "Persiapan, pendampingan Sesi 7, dan catatan pasca-sesi"),
+FEE_TEXT = {"C5": ("Honorarium narasumber pendamping", "Penyelarasan materi, paparan pendamping Sesi 7, dan catatan rekomendasi"),
             "D4": ("Transportasi lokal", "Bandara Ngurah Rai - Hotel Movenpick Jimbaran, pulang-pergi")}
 
 
@@ -53,29 +56,45 @@ para("Kami memahami bahwa pendidikan bukan hanya tentang transfer pengetahuan, t
 
 heading("2. Tujuan Pekerjaan")
 para([("Teman Journey mengundang ", ""), ("Ribka Lemuel", "b"),
-      (" (Strategy Associate) sebagai Fasilitator Pendamping pada Sesi 7 kegiatan Evaluasi Implementasi Program Edukasi "
+      (" (Strategy Associate) sebagai Narasumber Pendamping pada Sesi 7 kegiatan Evaluasi Implementasi Program Edukasi "
        "CBP Rupiah 2026, sesi Diskusi Tenaga Ahli dengan tema Perumusan Strategi Edukasi CBP Rupiah, yang diselenggarakan "
-       "bersama Departemen Pengelolaan Uang (DPU) Bank Indonesia. Fasilitator Pendamping mendampingi narasumber Sesi 7, ",
-       ""), ("Danton Sihombing, MFA", "b"),
-      (" (Pakar Branding), agar paparan brand audit dan strategi dapat langsung diolah peserta menjadi masukan bagi "
-       "perumusan strategi komunikasi Program CBP Rupiah ke depannya.", "")])
+       "bersama Departemen Pengelolaan Uang (DPU) Bank Indonesia. Narasumber utama dan pemimpin topik Sesi 7 adalah ", ""),
+      ("Danton Sihombing, MFA", "b"),
+      (" (Pakar Komunikasi Visual dan Branding). Narasumber Pendamping melengkapi paparan tersebut dari sudut keahlian "
+       "yang berbeda, sehingga peserta memperoleh gambaran brand audit dan strategi yang utuh.", "")])
 para([("Topik Sesi: ", "b"), ("“Brand Audit dan Strategi”", "b")])
-heading("Tujuan Penugasan", size=12, before=6)
+heading("Keahlian yang Saling Melengkapi", size=12, before=6)
+table([
+    ("", "Danton Sihombing, MFA\nNarasumber utama", "Ribka Lemuel\nNarasumber pendamping"),
+    ("Latar keahlian", "Komunikasi visual, identitas merek, dan desain grafis. Pendiri Inkara Brand Consulting, "
+                       "konsultan citra Jakarta dan merek BUMN serta korporasi",
+     "Strategi merek dari sisi bisnis dan konsumen. 15 tahun di agensi dan korporasi lokal maupun global (Landor "
+     "Associates, Publicis Groupe, McCann WorldGroup, FKS Group), Master of Arts Design Management"),
+    ("Sudut pandang di Sesi 7", "Kerangka brand audit, identitas, dan arsitektur pesan kampanye (tema besar, pesan "
+                                "kunci, pesan turunan)",
+     "Persepsi dan perilaku audiens lintas segmen, keterkaitan temuan audit dengan tujuan program, dan pesan yang "
+     "terintegrasi di semua titik kontak"),
+    ("Peran", "Memimpin topik dan paparan utama", "Melengkapi paparan dan tanya jawab, di bawah arahan narasumber utama"),
+], widths=[3.6, 6.4, 6.5])
+heading("Tujuan Sesi", size=12, before=6)
 bullets([
-    "Membantu narasumber menyiapkan alur sesi, bahan tayang, dan handout contoh kerangka pesan dan identitas visual, "
-    "sehingga selaras dengan temuan survei dan FGD KPwDN",
-    "Memandu peserta menerapkan kerangka brand audit pada Program CBP Rupiah dan menjaga tanya jawab tetap terfokus",
-    "Merangkum temuan dan masukan peserta dari Sesi 7 menjadi catatan yang siap dipakai Teman Journey dan Tim DPU "
-    "dalam merumuskan tema, pesan kunci, dan pesan turunan",
+    "Peserta memahami kerangka brand audit dan cara mendiagnosis kesenjangan antara identitas Program CBP Rupiah dan "
+    "persepsi publik",
+    "Peserta melihat brand audit dari dua sisi: identitas dan pesan (narasumber utama) serta audiens dan bisnis "
+    "(narasumber pendamping)",
+    "Peserta memperoleh masukan konkret untuk merumuskan tema, pesan kunci, dan pesan turunan yang tepat bagi setiap "
+    "segmen audiens",
 ])
-heading("Pendekatan Fasilitasi", size=12, before=6)
+heading("Pendekatan Penyampaian", size=12, before=6)
+para("Paparan narasumber pendamping diharapkan disampaikan dengan pendekatan yang:", after=2)
 bullets([
-    [("Berbasis data dan bukti: ", "b"), ("diskusi berangkat dari temuan survei dan FGD KPwDN serta paparan "
-                                          "narasumber", "")],
-    [("Aplikatif: ", "b"), ("berujung pada masukan konkret yang dapat diterapkan pada Program CBP Rupiah ke depannya",
-                            "")],
+    [("Berbasis data dan bukti: ", "b"), ("setiap rekomendasi didukung oleh data, kajian, atau pengalaman yang dapat "
+                                          "dirujuk", "")],
+    [("Aplikatif: ", "b"), ("berujung pada rekomendasi konkret yang dapat diterapkan pada Program CBP Rupiah ke "
+                            "depannya", "")],
     [("Kontekstual: ", "b"), ("memperhatikan keragaman segmen audiens (anak, pemuda, masyarakat) dan peran KPwDN", "")],
-    [("Dialogis: ", "b"), ("memberi ruang tanya jawab dan pertukaran perspektif dengan Tim DPU", "")],
+    [("Selaras dengan narasumber utama: ", "b"), ("alur, porsi waktu, dan pembagian materi disepakati bersama "
+                                                  "narasumber utama", "")],
 ])
 
 heading("3. Tentang Kegiatan")
@@ -96,8 +115,8 @@ table([
     ("09.00-10.15", "Sesi 6: Kajian perilaku, literasi, dan edukasi publik terkait Rupiah oleh Dicky C. Pelupessy, "
                     "S.Psi., M.D.S., Ph.D. (akademisi)"),
     ("10.15-10.30", "Coffee break"),
-    ("10.30-11.45", "Sesi 7: Brand audit dan strategi oleh Danton Sihombing, MFA (pakar branding), didampingi Ribka "
-                    "Lemuel (fasilitator pendamping)"),
+    ("10.30-11.45", "Sesi 7: Brand audit dan strategi oleh Danton Sihombing, MFA (pakar branding), bersama Ribka "
+                    "Lemuel (narasumber pendamping)"),
     ("11.45-13.45", "ISHOMA, termasuk Salat Jumat"),
     ("13.45-15.15", "Sesi 8: Best practice kampanye dan program publik berskala nasional oleh Ulfah Mahmudah, M.Psi. "
                     "(Kemendikdasmen)"),
@@ -113,7 +132,7 @@ para([("Deskripsi: ", "b"),
        "konsisten dan mudah dikenali, serta tepat berdasarkan pemetaan segmen audiens. Pengalaman membangun merek BUMN, "
        "korporasi, dan citra kota menjadi rujukan tentang cara menjaga konsistensi pesan antara kantor pusat dan KPwDN "
        "sambil memberi ruang adaptasi lokal.", "")])
-para([("Pokok Bahasan:", "b")], after=2)
+para([("Pokok Bahasan Narasumber Utama:", "b")], after=2)
 bullets([
     [("Esensi dan kerangka kerja ", ""), ("brand audit", "i"),
      (": mendiagnosis kesenjangan antara identitas merek dan persepsi publik", "")],
@@ -124,57 +143,67 @@ bullets([
     "Kaitan brand audit dengan membangun identitas dan arsitektur pesan kampanye: tema besar, pesan kunci, dan pesan "
     "turunan",
 ])
-para([("Deliverables Fasilitator Pendamping: ", "b"),
-      ("masukan atas alur sesi, bahan tayang, dan handout; pendampingan Sesi 7 secara luring; dan 1 catatan pasca-sesi "
-       "berisi rangkuman temuan brand audit dan masukan peserta (3-5 poin rekomendasi)", "")])
+para([("Pokok Bahasan Narasumber Pendamping (dapat disesuaikan bersama narasumber utama):", "b")], after=2)
+bullets([
+    "Membaca persepsi dan perilaku audiens: apa yang dirasakan dan dilakukan anak, pemuda, dan masyarakat terhadap "
+    "Rupiah, dan apa artinya bagi pesan CBP Rupiah",
+    "Menghubungkan temuan brand audit dengan tujuan program dan indikator yang dapat diukur",
+    "Menjaga pesan tetap terintegrasi di semua titik kontak, dengan contoh kampanye merek konsumen berskala nasional",
+])
+para([("Deliverables Narasumber Pendamping: ", "b"),
+      ("1 bagian bahan tayang yang disepakati bersama narasumber utama, masukan untuk handout contoh kerangka pesan, "
+       "1 catatan rekomendasi kunci untuk Program CBP Rupiah (3-5 poin), dan profil singkat/CV untuk pengantar "
+       "moderator", "")])
+para([("Metode Penyampaian: ", "b"), ("Paparan pendamping setelah paparan narasumber utama dan tanya jawab bersama. "
+                                      "Porsi waktu ditentukan bersama narasumber utama.", "")])
 
 heading("4. Ruang Lingkup Pekerjaan")
 table([
     ("Komponen Pekerjaan", "Deskripsi Deliverable", "Tenggat Waktu"),
-    ("Persiapan Sesi", "Mengikuti rapat persiapan bersama narasumber dan Teman Journey, memberi masukan atas alur sesi, "
-                       "bahan tayang, dan handout contoh kerangka pesan dan identitas visual", "Draf: 7 Desember 2026\n"
-                                                                                               "Final: 9 Desember 2026"),
-    ("Pendampingan Sesi 7", "Mendampingi narasumber selama sesi secara luring, memandu peserta menerapkan kerangka brand "
-                            "audit, dan menjaga tanya jawab tetap terfokus", "11 Desember 2026, Hotel Movenpick "
-                                                                             "Jimbaran, Bali"),
-    ("Catatan Pasca-Sesi", "Rangkuman temuan brand audit dan masukan peserta (3-5 poin rekomendasi) untuk laporan "
-                           "Teman Journey kepada Bank Indonesia", "14 Desember 2026"),
-], widths=[4.2, 7.8, 4.5])
+    ("Penyelarasan Materi", "Rapat persiapan bersama narasumber utama dan Teman Journey untuk menyepakati alur, porsi "
+                            "waktu, dan pembagian materi Sesi 7", "7 Desember 2026"),
+    ("Penyusunan Bahan Paparan", "Menyusun bagian bahan tayang yang disepakati dan memberi masukan untuk handout "
+                                 "contoh kerangka pesan", "Draf: 7 Desember 2026\nFinal: 9 Desember 2026"),
+    ("Penyampaian Materi sebagai Narasumber Pendamping", "Menyampaikan paparan pendamping Sesi 7 secara luring dan "
+                                                         "menjawab pertanyaan peserta bersama narasumber utama",
+     "11 Desember 2026, Hotel Movenpick Jimbaran, Bali"),
+    ("Catatan Rekomendasi", "Catatan rekomendasi kunci untuk Program CBP Rupiah (3-5 poin)", "14 Desember 2026"),
+], widths=[4.4, 7.6, 4.5])
 
 heading("5. Biaya & Jadwal Pembayaran")
 para([("Total Biaya:", "b")], after=2)
 bullets([[(f"{rupiah(TOTAL)},- ({terbilang(TOTAL)} rupiah)", "b"),
-          (" untuk 1 (satu) kegiatan, mencakup persiapan sesi, pendampingan Sesi 7, catatan pasca-sesi, dan "
-           "transportasi lokal, dengan rincian berikut.", "")]])
+          (" untuk 1 (satu) kegiatan, mencakup penyelarasan materi, penyusunan bahan paparan, penyampaian materi "
+           "sebagai narasumber pendamping, catatan rekomendasi, dan transportasi lokal, dengan rincian berikut.", "")]])
 table([("Komponen", "Keterangan", "Nilai")] + [(n, k, rupiah(a)) for n, k, a in FEES] + [("TOTAL", "", rupiah(TOTAL))],
       widths=[5.2, 7.8, 3.5], right=(2,))
 para([("Biaya Perjalanan:", "b")], after=2)
 bullets([
     "Tiket pesawat pulang-pergi Jakarta-Bali diatur dan ditanggung terpisah oleh Teman Journey, tidak termasuk dalam "
     "nilai di atas.",
-    "Transportasi lokal di Bali masuk ke dalam total biaya yang diterima Fasilitator Pendamping.",
+    "Transportasi lokal di Bali masuk ke dalam total biaya yang diterima Narasumber Pendamping.",
     "Akomodasi hotel dan konsumsi selama kegiatan disediakan oleh panitia Bank Indonesia di Hotel Movenpick Jimbaran.",
 ])
 para([("Jadwal Pembayaran:", "b")], after=2)
 bullets(["Tanggal 25 atau paling lambat tanggal 30 pada bulan kegiatan (Desember 2026), setelah sesi terlaksana, catatan "
-         "pasca-sesi diterima, dan dokumen administrasi pembayaran diterima"])
-para([("Revisi: ", "b"), ("Fasilitator Pendamping bersedia melakukan penyesuaian yang wajar terhadap catatan pasca-sesi "
+         "rekomendasi diterima, dan dokumen administrasi pembayaran diterima"])
+para([("Revisi: ", "b"), ("Narasumber Pendamping bersedia melakukan penyesuaian yang wajar terhadap bahan paparan dan catatan "
                           "berdasarkan masukan dari Teman Journey, sepanjang masih berada dalam ruang lingkup pekerjaan "
                           "yang telah disepakati.", "")])
 para([("Penyelesaian Pekerjaan: ", "b"), ("Pekerjaan dianggap selesai setelah Sesi 7 terlaksana sesuai jadwal dan "
-                                          "catatan pasca-sesi diterima Teman Journey dalam versi final.", "")])
+                                          "catatan rekomendasi diterima Teman Journey dalam versi final.", "")])
 para([("Kerahasiaan Data: ", "b"), ("Seluruh data dan materi dari Bank Indonesia, termasuk hasil survei KPwDN dan "
                                     "notulensi diskusi, hanya digunakan untuk kegiatan ini dan tidak dibagikan kepada "
                                     "pihak lain.", "")])
 para([("Pajak dan Administrasi: ", "b"), ("Honorarium dikenakan pajak sesuai ketentuan perpajakan yang berlaku di "
-                                          "Indonesia. Fasilitator Pendamping menyediakan dokumen administrasi yang "
+                                          "Indonesia. Narasumber Pendamping menyediakan dokumen administrasi yang "
                                           "diperlukan untuk proses pembayaran (identitas/NPWP dan informasi rekening).",
                                           "")])
 
 # ---------------------------------------------------------------- annex
-p = heading("Annex 1: Referensi Pelaksanaan", before=0)
+p = heading("Annex 1: Referensi Penyusunan Materi", before=0)
 p.paragraph_format.page_break_before = True
-para("Agar pendampingan selaras dengan kebutuhan kegiatan dan nilai-nilai Teman Journey, Fasilitator Pendamping "
+para("Agar paparan selaras dengan kebutuhan kegiatan dan nilai-nilai Teman Journey, Narasumber Pendamping "
      "diharapkan meninjau informasi berikut.")
 heading("A. Profil Peserta", size=12, before=6)
 bullets(["Tim Departemen Pengelolaan Uang (DPU) Bank Indonesia yang menyusun dan mengelola Program CBP Rupiah",
@@ -201,10 +230,10 @@ bullets([
 # ---------------------------------------------------------------- signature
 p = heading("Penandatanganan Scope of Work", before=0)
 p.paragraph_format.page_break_before = True
-para("Dokumen ini menjelaskan tugas, tanggung jawab, deliverable, dan ekspektasi bagi Fasilitator Pendamping. Dengan "
+para("Dokumen ini menjelaskan tugas, tanggung jawab, deliverable, dan ekspektasi bagi Narasumber Pendamping. Dengan "
      "menandatangani dokumen ini, kedua belah pihak setuju untuk bekerja sesuai dengan ketentuan yang telah ditetapkan.")
 para("")
-para("Jumat, 4 Desember 2026", align=0)
+para("Sabtu, 5 Desember 2026", align=0)
 t = d.add_table(rows=3, cols=2)
 for j, (org, name, title) in enumerate((("Teman Journey", "Rina Erithrina", "Direktur IMR - Teman Journey"),
                                         (ROLE, PAYEE, "Strategy Associate"))):

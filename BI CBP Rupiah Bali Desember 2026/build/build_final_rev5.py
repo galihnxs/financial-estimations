@@ -1,11 +1,13 @@
-"""Final proposal, rev 5 (4 Des 2026): contract agreed at Rp150jt and Ribka Lemuel added as fasilitator pendamping Sesi 7.
+"""Final proposal, rev 5 (4-5 Des 2026): contract agreed at Rp150jt and Ribka Lemuel added as narasumber pendamping
+for Sesi 7 (her skills complement Danton's; Danton stays the lead for the topic, Galih 5 Des).
 
 Patches the two Final proposals in place instead of rebuilding them, because the Final files carry hand edits that
 build_proposal.py does not reproduce (budget bullets such as "Modul Narasumber Sesi 6", the refreshed table of contents).
 
 Both versions:   Sesi 7 row of the narasumber table, Sesi 7 row of the 11 Des agenda, and a new page after the Sesi 7
-                 page ("Sesi 7: Fasilitator Pendamping") with Ribka's role and profile card.
-Priced only:     price card, Tim Pelaksana row, budget (Komponen 1 head counts, Ribka bullet, subtotals, total),
+                 page ("Sesi 7: Narasumber Pendamping") with how her skills complement Danton's, her topics and her card.
+                 She is a narasumber, so like the other narasumber she is not on the Tim Pelaksana page.
+Priced only:     price card, budget (Komponen 1 head counts, Ribka bullet, subtotals, total),
                  personnel note, termin, Ketentuan.
 All amounts come from rab_data, so the proposal matches the RAB workbooks.
 
@@ -23,7 +25,7 @@ import rab_data as R  # noqa: E402
 from build_final import add_runs, find_table, find_table_with, new_par, page_break_before, par, set_cell  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
-CARD = HERE / "fasilitator_sesi7_ribka.png"
+CARD = HERE / "narasumber_pendamping_sesi7_ribka.png"
 
 
 def rupiah(n):
@@ -62,12 +64,12 @@ def both(d):
     # narasumber table: Ribka under Danton
     t = find_table(d, "Sesi")
     cell = next(r.cells[2] for r in t.rows if "Danton" in r.cells[2].text)
-    clone_after(cell_par(cell, "Tenaga ahli brand strategist"), "Didampingi Ribka Lemuel (Strategy Associate)")
+    clone_after(cell_par(cell, "Tenaga ahli brand strategist"), "Didampingi Ribka Lemuel (Strategy Associate), narasumber pendamping")
 
     # 11 Des agenda: Sesi 7 role
     t = find_table_with(d, "Waktu", "Sesi 7:")
     row = next(r for r in t.rows if r.cells[1].text.startswith("Sesi 7:"))
-    set_cell(row.cells[2], "Narasumber dan fasilitator pendamping dari kami, notulensi")
+    set_cell(row.cells[2], "Narasumber utama dan pendamping dari kami, notulensi")
 
     # A page of its own right after Danton's Sesi 7 page, in the same format as the Sesi 6-8 pages. The Sesi 7 page
     # itself stays exactly as sent to BI.
@@ -77,26 +79,31 @@ def both(d):
     body_t = par(d, "Program Cinta, Bangga, Paham (CBP) Rupiah 2027 perlu")   # justified blue body text
     head_t = par(d, "Tahap 1: survei dan FGD KPwDN")                            # bold blue sub-heading
     h = new_par(img._p, head_t)
-    add_runs(h, [("Sesi 7: Fasilitator Pendamping", "b")], size=16)
+    add_runs(h, [("Sesi 7: Narasumber Pendamping", "b")], size=16)
     page_break_before(h)
     anchor = h._p
     for runs in (
         [("Waktu: ", "b"), ("Jumat, 11 Desember 2026, 10.30-11.45 WITA", "")],
-        [("Deskripsi: ", "b"), ("Sesi 7 didampingi ", ""), ("Ribka Lemuel", "b"),
-         (" (Strategy Associate) sebagai fasilitator pendamping narasumber. Dengan pengalaman 15 tahun di sisi agensi "
-          "dan korporasi, lokal maupun global, antara lain di Landor Associates, Publicis Groupe, dan McCann WorldGroup, "
-          "ia membantu peserta menerjemahkan kerangka brand audit dari narasumber menjadi masukan yang konkret bagi "
-          "Program CBP Rupiah.", "")],
-        [("Peran Fasilitator Pendamping:", "b")],
+        [("Deskripsi: ", "b"), ("Sesi 7 dipimpin oleh ", ""), ("Danton Sihombing, MFA", "b"),
+         (" sebagai narasumber utama, didampingi ", ""), ("Ribka Lemuel", "b"),
+         (" (Strategy Associate) sebagai narasumber pendamping yang melengkapi keahlian narasumber utama dari sisi yang "
+          "berbeda. Danton membawa perspektif komunikasi visual dan identitas merek, sedangkan Ribka membawa perspektif "
+          "strategi merek dari sisi bisnis dan konsumen, berbekal 15 tahun pengalaman di agensi dan korporasi lokal maupun "
+          "global (Landor Associates, Publicis Groupe, McCann WorldGroup, dan FKS Group) dalam menangani merek konsumen "
+          "berskala nasional. Dengan dua sudut pandang ini, peserta memperoleh gambaran brand audit dan strategi yang "
+          "utuh, dari identitas dan pesan hingga audiens yang dituju. Alur dan pembagian materi disepakati bersama "
+          "narasumber utama.", "")],
+        [("Pokok Bahasan Narasumber Pendamping (dapat disesuaikan bersama narasumber utama):", "b")],
     ):
         p = new_par(anchor, body_t)
         p.paragraph_format.space_before, p.paragraph_format.space_after = Pt(4), Pt(6)
         add_runs(p, runs, size=11)
         anchor = p._p
     for i, item in enumerate([
-        "Menyiapkan alur sesi, bahan tayang, dan handout bersama narasumber, selaras dengan temuan survei dan FGD KPwDN",
-        "Memandu peserta menerapkan kerangka brand audit pada Program CBP Rupiah selama sesi berlangsung",
-        "Merangkum temuan dan masukan peserta sebagai bahan rumusan tema, pesan kunci, dan pesan turunan",
+        "Membaca persepsi dan perilaku audiens lintas segmen (anak, pemuda, masyarakat) terhadap Rupiah, dan apa "
+        "artinya bagi pesan CBP Rupiah",
+        "Menghubungkan temuan brand audit dengan tujuan program dan indikator yang dapat diukur",
+        "Menjaga pesan tetap terintegrasi di semua titik kontak, dengan contoh kampanye merek konsumen berskala nasional",
     ], 1):
         p = new_par(anchor, body_t)
         pf = p.paragraph_format
@@ -119,31 +126,20 @@ def priced(d):
     cell = find_table(d, "KEGIATAN").rows[0].cells[4]
     set_cell(cell, price, par=1)
 
-    # Tim Pelaksana: Ribka after Vania (copy of Rizkitta's row so the row shading keeps alternating)
-    t = find_table(d, "Nama")
-    rows = {r.cells[0].paragraphs[0].text: r for r in t.rows}
-    new = copy.deepcopy(rows["Rizkitta Amanda"]._tr)
-    rows["Vania"]._tr.addnext(new)
-    row = t.rows[-1]
-    assert row._tr is new
-    set_cell(row.cells[0], "Ribka Lemuel", par=0)
-    set_cell(row.cells[0], "Strategy Associate", par=1)
-    set_cell(row.cells[1], "Fasilitator pendamping Sesi 7 bersama narasumber brand strategist")
-
     # budget
     t = find_table(d, "Komponen")
     comps = R.proposal_components()
     assert [c[0] for c in comps] == ["OPS", "D11", "D12"] and len(t.rows) == 5
     c1 = t.rows[1].cells[1]
     set_runs(cell_par(c1, "•  Tiket pesawat"), "•  Tiket pesawat pulang-pergi Jakarta-Bali: 7 orang (3 tim Teman Journey, "
-             "1 fasilitator pendamping, dan 3 narasumber), pulang-pergi", keep=0)
+             "3 narasumber, dan 1 narasumber pendamping), pulang-pergi", keep=0)
     set_runs(cell_par(c1, "•  Transportasi lokal"), "•  Transportasi lokal Bali: 7 orang, bandara ke hotel pulang-pergi",
              keep=0)
     c2 = t.rows[2].cells[1]
     src = cell_par(c2, "•  Narasumber tenaga ahli")   # Danton's bullet: "•  " run, then the text runs
     el = copy.deepcopy(src._p)
     cell_par(c2, "Modul Narasumber Sesi 7")._p.addnext(el)
-    set_runs(docx.text.paragraph.Paragraph(el, src._parent), "Fasilitator pendamping Sesi 7 (strategy associate): 1 orang",
+    set_runs(docx.text.paragraph.Paragraph(el, src._parent), "Narasumber pendamping Sesi 7 (strategy associate): 1 orang",
              keep=1)
     for i, (_k, _t, _n, _items, amt) in enumerate(comps, start=1):
         set_cell(t.rows[i].cells[2], rupiah(amt))
@@ -154,7 +150,7 @@ def priced(d):
     set_runs(p, f"Total personel yang dibiayai: {n_people} orang, terdiri dari "
              + ", ".join(f"{n} {who}" for who, n in R.PERSONNEL[:-1]) + f", dan {R.PERSONNEL[-1][1]} "
              f"{R.PERSONNEL[-1][0]}. Tiket pesawat dan transportasi lokal mencakup 7 orang yang berangkat ke Bali, yaitu "
-             "3 fasilitator, 1 fasilitator pendamping, dan 3 narasumber.", keep=0)
+             "3 fasilitator, 3 narasumber, dan 1 narasumber pendamping.", keep=0)
 
     # termin
     t = find_table(d, "Termin")
@@ -163,13 +159,13 @@ def priced(d):
     set_cell(t.rows[3].cells[2], price)
 
     replace(par(d, "Tiket pesawat pulang-pergi Jakarta-Bali dan transportasi lokal"),
-            "untuk 3 tim Teman Journey dan 3 narasumber", "untuk 3 tim Teman Journey, 1 fasilitator pendamping, dan 3 "
-                                                         "narasumber")
+            "untuk 3 tim Teman Journey dan 3 narasumber", "untuk 3 tim Teman Journey, 3 narasumber, dan 1 "
+                                                         "narasumber pendamping")
 
 
 def check(d, censored):
     text = "\n".join([p.text for p in d.paragraphs] + [c.text for t in d.tables for r in t.rows for c in r.cells])
-    assert "Ribka Lemuel" in text
+    assert "Ribka Lemuel" in text and "asilitator pendamping Sesi 7" not in text
     assert "119.977.000" not in text and "98.461.000" not in text
     if not censored:
         assert rupiah(R.CONTRACT_PRICE) in text and "Rp128.484.000" in text

@@ -102,14 +102,16 @@ LINES = [
     ("C4", "C", "Honorarium narasumber kementerian/lembaga", "Sesi 8: Praktik baik program publik berskala nasional",
      1, "orang", 1, "kegiatan", 5_000_000, 0.40,
      "Ulfah Mahmudah (Kemendikdasmen): honor Rp5jt (Galih 3 Des, naik dari Rp3jt) + transportasi lokal Rp600rb di D4. Harga dikunci. Awalnya Markup 40% karena ASN (pagu batas tertinggi SBM)."),
-    ("C5", "C", "Honorarium fasilitator pendamping Sesi 7", "Strategy associate pendamping narasumber brand strategist",
-     1, "orang", 1, "kegiatan", 4_000_000, 0.30,
-     "BARU (Galih 4 Des). Ribka Lemuel, Strategy Associate, membantu sesi Danton. Honor Rp4jt + transportasi lokal "
-     "Rp500rb di D4 + tiket PP maks Rp4jt di D2. Markup 30% seperti Danton."),
+    ("C5", "C", "Honorarium narasumber pendamping Sesi 7", "Strategi merek dari sisi bisnis dan konsumen, melengkapi narasumber utama",
+     1, "orang", 1, "kegiatan", 3_500_000, 0.30,
+     "BARU (Galih 4-5 Des). Ribka Lemuel, Strategy Associate, narasumber pendamping Sesi 7: melengkapi keahlian Danton "
+     "(komunikasi visual dan identitas) dengan strategi merek dari sisi bisnis dan konsumen. Lead topik tetap Danton. "
+     "Honor Rp3,5jt (Galih 5 Des, turun dari Rp4jt) + transportasi lokal Rp500rb di D4 + tiket PP maks Rp4jt di D2. "
+     "Markup 30% seperti Danton."),
     ("D1", "D", "Uang harian tim inti Teman Journey", "10-12 Desember 2026",
      3, "orang", 3, "hari", 250_000, 0.40,
      "Tim sendiri, markup 40%. Harga Rp350rb per orang per hari."),
-    ("D2", "D", "Tiket pesawat pulang-pergi Jakarta-Bali", "3 tim Teman Journey, 1 fasilitator pendamping Sesi 7, dan 3 narasumber",
+    ("D2", "D", "Tiket pesawat pulang-pergi Jakarta-Bali", "3 tim Teman Journey, 3 narasumber, dan 1 narasumber pendamping Sesi 7",
      7, "orang", 1, "PP", 4_000_000, 0.10,
      "Batas tiket Rp4jt per PP, termasuk Ribka (Galih 4 Des, 6 jadi 7 orang). Markup hati-hati 10% (Rp4,4jt per PP), "
      "cadangan jika tarif musim liburan naik. Pelajaran BI KPW Batam: tiket menggerus margin."),
@@ -214,13 +216,13 @@ DAY_ITEMS = {
 }
 # Head counts shown next to single-line items so each figure is easy to justify.
 VOL_LABEL = {
-    "D2": "7 orang (3 tim Teman Journey, 1 fasilitator pendamping, dan 3 narasumber), pulang-pergi",
+    "D2": "7 orang (3 tim Teman Journey, 3 narasumber, dan 1 narasumber pendamping), pulang-pergi",
     "D4": "7 orang, bandara ke hotel pulang-pergi",
     "C1": "1 orang", "C2": "1 orang", "C4": "1 orang", "C5": "1 orang",
     "P3": "2 fasilitator x 2 sesi",
 }
 # Everyone the price pays for, for the budget note.
-PERSONNEL = [("narasumber Diskusi Tenaga Ahli", 3), ("fasilitator pendamping Sesi 7", 1), ("fasilitator psikolog", 3),
+PERSONNEL = [("narasumber Diskusi Tenaga Ahli", 3), ("narasumber pendamping Sesi 7", 1), ("fasilitator psikolog", 3),
              ("koordinator proyek", 1)]
 
 
@@ -305,8 +307,8 @@ PAYOUTS = [
     ("Ulfah Mahmudah", "C4", "line", 0.15, "25-30 Des 2026 (SoW)", "PPh 21 ASN final: Gol. III 5%, Gol. IV 15%. Cek golongan"),
     ("Ulfah Mahmudah", "D4", 600_000, 0.15, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp5,6jt"),
     ("Ribka Lemuel", "C5", "line", 0.025, "25-30 Des 2026 (SoW)",
-     "Fasilitator pendamping Sesi 7. PPh 21 bukan pegawai, perkiraan 2,5%. Total SoW Rp4,5jt"),
-    ("Ribka Lemuel", "D4", 500_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp4,5jt"),
+     "Narasumber pendamping Sesi 7. PPh 21 bukan pegawai, perkiraan 2,5%. Total SoW Rp4jt"),
+    ("Ribka Lemuel", "D4", 500_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp4jt"),
     ("Riskia", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Rizkita", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Vania", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),

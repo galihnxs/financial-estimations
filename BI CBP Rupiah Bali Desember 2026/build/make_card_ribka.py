@@ -1,10 +1,10 @@
-"""Profile card for Ribka Lemuel (fasilitator pendamping Sesi 7), in the same layout as the narasumber cards.
+"""Profile card for Ribka Lemuel (narasumber pendamping Sesi 7), in the same layout as the narasumber cards.
 
-Starts from narasumber_sesi7.png (Danton's card), keeps its background, banner and logo, and replaces the banner word,
+Starts from narasumber_sesi7.png (Danton's card), keeps its background, "Narasumber" banner and logo, and replaces the
 photo, caption and text. Photo and bio come from source/photos/ribka_lemuel_profil.jpg (her profile, 4 Des 2026).
 Uses PyMuPDF only (no Pillow).
 
-usage: python make_card_ribka.py   -> writes fasilitator_sesi7_ribka.png
+usage: python make_card_ribka.py   -> writes narasumber_pendamping_sesi7_ribka.png
 """
 from pathlib import Path
 
@@ -13,7 +13,7 @@ import pymupdf
 HERE = Path(__file__).resolve().parent
 BASE = HERE / "narasumber_sesi7.png"
 PHOTO = HERE.parent / "source" / "photos" / "ribka_lemuel_profil.jpg"
-OUT = HERE / "fasilitator_sesi7_ribka.png"
+OUT = HERE / "narasumber_pendamping_sesi7_ribka.png"
 FONTS = Path(r"C:\Windows\Fonts")
 REG, BOLD = pymupdf.Font(fontfile=str(FONTS / "arial.ttf")), pymupdf.Font(fontfile=str(FONTS / "arialbd.ttf"))
 
@@ -30,13 +30,11 @@ pg.insert_image(pg.rect, filename=str(BASE))
 pg.insert_font(fontname="reg", fontfile=str(FONTS / "arial.ttf"))
 pg.insert_font(fontname="bold", fontfile=str(FONTS / "arialbd.ttf"))
 
-# clear Danton's content: banner word, photo, caption, text columns
+# clear Danton's content: photo, caption, text columns
 # (flat background everywhere except the banner and the logo, so no patch edges show on the faint texture)
-pg.draw_rect(pymupdf.Rect(28, 84, 505, 178), color=None, fill=BANNER)
 for r in ((0, 0, 1772, 62), (2000, 0, 2032, 196), (0, 196, 2032, 1108), (572, 62, 1772, 196)):
     pg.draw_rect(pymupdf.Rect(*r), color=None, fill=BG)
 
-pg.insert_text((38, 152), "Fasilitator", fontname="bold", fontsize=66, color=(1, 1, 1))
 
 # photo: circle crop of her profile picture inside the slate ring, as on the narasumber cards
 pg.draw_circle((330, 476), 192, color=None, fill=RING)
@@ -62,11 +60,11 @@ def centered(y, text, size, font, name):
     pg.insert_text((x, y), text, fontname=name, fontsize=size, color=HEAD)
 
 
-centered(740, "Fasilitator Pendamping Sesi 7", 29, BOLD, "bold")
+centered(740, "Narasumber Pendamping Sesi 7", 29, BOLD, "bold")
 centered(786, "Jumat, 11 Desember 2026", 29, BOLD, "bold")
 
 pg.insert_text((650, 315), "Ribka Lemuel", fontname="bold", fontsize=50, color=NAME)
-pg.insert_text((651, 370), "Strategy Associate, Fasilitator Pendamping Sesi 7", fontname="reg", fontsize=31,
+pg.insert_text((651, 370), "Strategy Associate, Narasumber Pendamping Sesi 7", fontname="reg", fontsize=31,
                color=(85 / 255, 85 / 255, 85 / 255))
 
 
@@ -101,7 +99,7 @@ column(649, 497, [("Pengalaman", [
     "Landor Associates (kantor Sydney)",
     "Publicis Groupe (Thailand dan Indonesia)",
     "McCann WorldGroup dan FKS Group",
-    "Memandang brand dan bisnis secara holistik, dengan keyakinan bahwa kunci pertumbuhan berkelanjutan adalah tetap "
+    "Strategi merek dari sisi bisnis dan konsumen, dengan keyakinan bahwa kunci pertumbuhan berkelanjutan adalah tetap "
     "terintegrasi",
 ])], 590)
 column(1297, 497, [

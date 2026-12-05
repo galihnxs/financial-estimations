@@ -198,8 +198,8 @@ for i, m in enumerate([0.064, 0.20, 0.26, 0.319, 0.354, 0.419]):
         mg.cell(row=rr, column=col).border = BOX
 n0 = q0 + 10
 notes = [
-    "CATATAN (revisi 5, 4 Des 2026: nilai kontrak disepakati Rp150jt, Ribka Lemuel ditambahkan sebagai fasilitator pendamping Sesi 7)",
-    "R5. Kontrak Rp150jt. Baris dihargai dengan markup arahan Galih, management fee = selisih ke Rp150jt. Kunci harga C1-C4 dan D4 dilepas. Ribka: honor Rp4jt (C5), transportasi lokal Rp500rb (D4), tiket maks Rp4jt (D2, kini 7 orang). Termin 1 tetap Rp21.516.000.",
+    "CATATAN (revisi 5, 4 Des 2026: nilai kontrak disepakati Rp150jt, Ribka Lemuel ditambahkan sebagai narasumber pendamping Sesi 7)",
+    "R5. Kontrak Rp150jt. Baris dihargai dengan markup arahan Galih, management fee = selisih ke Rp150jt. Kunci harga C1-C4 dan D4 dilepas. Ribka (narasumber pendamping, lead topik tetap Danton): honor Rp3,5jt (C5), transportasi lokal Rp500rb (D4), tiket maks Rp4jt (D2, kini 7 orang). Termin 1 tetap Rp21.516.000.",
     "00. Biaya termasuk management fee Galih 2% dari nilai kontrak (Rp3jt), dibayar setelah Termin 2. Biaya internal, tidak tampil di proposal.",
     "0. Tahap 1 (P1-P7, Rp21,5jt termasuk fee) sudah disepakati dengan DPU. Biaya tim Tahap 1 sementara Rp0 (Galih 1 Des), jadi margin naik. Jika tim dibayar tambahan, isi kolom Biaya satuan baris P.",
     "1. Draf melewatkan 4 biaya nyata: desain sesi (A3), bahan diskusi (A4), koordinator proyek Rp3jt (D3, tarif PM yang benar-benar dibayar) dan transport lokal (D4). Biaya naik Rp8,1jt.",
