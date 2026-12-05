@@ -103,11 +103,11 @@ LINES = [
      1, "orang", 1, "kegiatan", 5_000_000, 0.40,
      "Ulfah Mahmudah (Kemendikdasmen): honor Rp5jt (Galih 3 Des, naik dari Rp3jt) + transportasi lokal Rp600rb di D4. Harga dikunci. Awalnya Markup 40% karena ASN (pagu batas tertinggi SBM)."),
     ("C5", "C", "Honorarium narasumber pendamping Sesi 7", "Strategi merek dari sisi bisnis dan konsumen, melengkapi narasumber utama",
-     1, "orang", 1, "kegiatan", 3_500_000, 0.30,
+     1, "orang", 1, "kegiatan", 5_000_000, 0.30,
      "BARU (Galih 4-5 Des). Ribka Lemuel, Strategy Associate, narasumber pendamping Sesi 7: melengkapi keahlian Danton "
      "(komunikasi visual dan identitas) dengan strategi merek dari sisi bisnis dan konsumen. Lead topik tetap Danton. "
-     "Honor Rp3,5jt (Galih 5 Des, turun dari Rp4jt) + transportasi lokal Rp500rb di D4 + tiket PP maks Rp4jt di D2. "
-     "Markup 30% seperti Danton."),
+     "Honor Rp5jt (Galih 5 Des malam, naik dari Rp3,5jt) + transportasi lokal Rp600rb di D4 (sama dengan Danton) + "
+     "tiket PP maks Rp4jt di D2. Harga dikunci Rp4.550.000 (harga rev 5) agar komponen proposal tidak berubah."),
     ("D1", "D", "Uang harian tim inti Teman Journey", "10-12 Desember 2026",
      3, "orang", 3, "hari", 250_000, 0.40,
      "Tim sendiri, markup 40%. Harga Rp350rb per orang per hari."),
@@ -119,8 +119,9 @@ LINES = [
      1, "orang", 1, "kegiatan", 3_000_000, 0.50,
      "BARU. Fee PM per proyek yang benar-benar dibayar: Rp3jt (ExpenditureAnalysis, temuan 3). Markup 50%."),
     ("D4", "D", "Transportasi lokal Bali", "Bandara Ngurah Rai - Movenpick Jimbaran, 7 orang pulang-pergi",
-     1, "paket", 1, "kali", 3_350_000, 0.10,
-     "7 orang: 3 narasumber x Rp600rb + Ribka Rp500rb + 3 tim x Rp350rb = Rp3,35jt (Galih 3 dan 4 Des). Ditulis per paket "
+     1, "paket", 1, "kali", 3_450_000, 0.10,
+     "7 orang: 3 narasumber x Rp600rb + Ribka Rp600rb + 3 tim x Rp350rb = Rp3,45jt (Galih 3, 4 dan 5 Des). Harga dikunci "
+     "Rp3.685.000 (harga rev 5). Ditulis per paket "
      "karena tarif per orang berbeda. Narasumber, Ribka, dan Rizkitta menerima transportasi lokal di honornya; Riskia dan "
      "Vania dibayarkan ke taksi/rental. Markup 10%."),
 ]
@@ -132,7 +133,10 @@ TEAM_PAYOUT = {"Riskia": 1_750_000, "Rizkita": 1_750_000, "Vania": 1_000_000}
 # Lines priced as a fixed amount: stage 1 team work (no cost to TJ yet).
 # Rev 5 (4 Des 2026): the price locks on C1-C4 and D4 are lifted. They were only there because the Rp119.977.000 price
 # had gone out; with the price renegotiated to Rp150jt every narasumber line is back on Galih's markups.
-FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000}
+FIXED_PRICE = {"P1": 3_000_000, "P2": 4_500_000, "P3": 1_050_000, "P4": 750_000, "P5": 5_000_000, "P6": 1_000_000,
+               # 5 Des 2026: Ribka raised to Rp5jt + Rp600rb after the rev 5 budget went into the proposal. Prices stay
+               # at rev 5 so the proposal components do not move; only the cost (and the margin) changes.
+               "C5": 4_550_000, "D4": 3_685_000}
 
 
 def unit_price(line):
@@ -307,8 +311,8 @@ PAYOUTS = [
     ("Ulfah Mahmudah", "C4", "line", 0.15, "25-30 Des 2026 (SoW)", "PPh 21 ASN final: Gol. III 5%, Gol. IV 15%. Cek golongan"),
     ("Ulfah Mahmudah", "D4", 600_000, 0.15, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp5,6jt"),
     ("Ribka Lemuel", "C5", "line", 0.025, "25-30 Des 2026 (SoW)",
-     "Narasumber pendamping Sesi 7. PPh 21 bukan pegawai, perkiraan 2,5%. Total SoW Rp4jt"),
-    ("Ribka Lemuel", "D4", 500_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp4jt"),
+     "Pendamping Sesi 7. PPh 21 bukan pegawai, perkiraan 2,5%. Total SoW Rp5,6jt (Galih 5 Des)"),
+    ("Ribka Lemuel", "D4", 600_000, 0.025, "25-30 Des 2026 (SoW)", "Transportasi lokal, masuk total honor Rp5,6jt"),
     ("Riskia", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Rizkita", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),
     ("Vania", "D1", "unit", 0.0, "Sebelum 10 Des", "Uang harian 3 hari"),

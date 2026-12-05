@@ -1,10 +1,10 @@
-"""Profile card for Ribka Lemuel (narasumber pendamping Sesi 7), in the same layout as the narasumber cards.
+"""Profile card for Ribka Lemuel (narasumber pendamping Sesi 8, since the 5 Des swap), in the same layout as the narasumber cards.
 
 Starts from narasumber_sesi7.png (Danton's card), keeps its background, "Narasumber" banner and logo, and replaces the
 photo, caption and text. Photo and bio come from source/photos/ribka_lemuel_profil.jpg (her profile, 4 Des 2026).
 Uses PyMuPDF only (no Pillow).
 
-usage: python make_card_ribka.py   -> writes narasumber_pendamping_sesi7_ribka.png
+usage: python make_card_ribka.py   -> writes narasumber_pendamping_sesi8_ribka.png
 """
 from pathlib import Path
 
@@ -13,7 +13,7 @@ import pymupdf
 HERE = Path(__file__).resolve().parent
 BASE = HERE / "narasumber_sesi7.png"
 PHOTO = HERE.parent / "source" / "photos" / "ribka_lemuel_profil.jpg"
-OUT = HERE / "narasumber_pendamping_sesi7_ribka.png"
+OUT = HERE / "narasumber_pendamping_sesi8_ribka.png"
 FONTS = Path(r"C:\Windows\Fonts")
 REG, BOLD = pymupdf.Font(fontfile=str(FONTS / "arial.ttf")), pymupdf.Font(fontfile=str(FONTS / "arialbd.ttf"))
 
@@ -60,11 +60,11 @@ def centered(y, text, size, font, name):
     pg.insert_text((x, y), text, fontname=name, fontsize=size, color=HEAD)
 
 
-centered(740, "Narasumber Pendamping Sesi 7", 29, BOLD, "bold")
+centered(740, "Narasumber Pendamping Sesi 8", 29, BOLD, "bold")
 centered(786, "Jumat, 11 Desember 2026", 29, BOLD, "bold")
 
 pg.insert_text((650, 315), "Ribka Lemuel", fontname="bold", fontsize=50, color=NAME)
-pg.insert_text((651, 370), "Strategy Associate, Narasumber Pendamping Sesi 7", fontname="reg", fontsize=31,
+pg.insert_text((651, 370), "Strategy Associate, Narasumber Pendamping Sesi 8", fontname="reg", fontsize=31,
                color=(85 / 255, 85 / 255, 85 / 255))
 
 
